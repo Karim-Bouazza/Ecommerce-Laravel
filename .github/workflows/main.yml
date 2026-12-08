@@ -1,0 +1,14 @@
+name: Deploy Workflow
+
+on:
+  push: 
+    branches:
+      - main
+
+jobs:
+  exemple-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Print a welcome message
+        run: echo "Welcome Karim first actions"
