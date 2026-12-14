@@ -4,13 +4,13 @@ on:
     branches:
       - main
     paths:
-      - "src/**"
+      - "backend/app**"
 
   pull_request:
     branches:
       - main
     paths:
-      - "src/**"
+      - "backend/app**"
 
 jobs:
   test:

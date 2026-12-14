@@ -6,6 +6,8 @@ use App\Support\PermissionRegistry;
 use Illuminate\Console\Command;
 use Spatie\Permission\Models\Permission;
 use Spatie\Permission\Models\Role;
+
+
 use Spatie\Permission\PermissionRegistrar;
 
 class SyncPermissions extends Command
