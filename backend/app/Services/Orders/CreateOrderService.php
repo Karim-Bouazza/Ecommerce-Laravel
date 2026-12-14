@@ -23,9 +23,6 @@ class CreateOrderService
     public function execute(array $data): Order
     {
         $order = $this->createOrder($data);
-
-        // Notifying admins is a side effect of order creation, not part of
-        // its consistency guarantees, so it runs after the transaction commits.
         Notification::send(User::all(), new NewOrderPlaced($order));
 
         return $order;

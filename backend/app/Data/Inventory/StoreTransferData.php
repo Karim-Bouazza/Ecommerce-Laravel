@@ -2,6 +2,7 @@
 
 namespace App\Data\Inventory;
 
+use App\Models\Catalog\ProductVariant;
 use App\Models\Inventory\Stock;
 use Illuminate\Contracts\Validation\Validator;
 use Spatie\LaravelData\Attributes\DataCollectionOf;
@@ -45,6 +46,15 @@ class StoreTransferData extends Data
                 $quantity = (int) ($item['quantity'] ?? 0);
 
                 if (! $productId) {
+                    continue;
+                }
+
+                if (ProductVariant::query()->where('product_id', $productId)->exists()) {
+                    $validator->errors()->add(
+                        "items.{$index}.product_id",
+                        'Les produits avec variantes ne peuvent pas encore être transférés.'
+                    );
+
                     continue;
                 }
 

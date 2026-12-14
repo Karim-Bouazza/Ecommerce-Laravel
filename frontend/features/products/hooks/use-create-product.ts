@@ -30,6 +30,7 @@ export function useCreateProduct(onSuccess?: () => void) {
       is_active: true,
       is_new: false,
       specs: [],
+      has_variants: false,
       variants: [],
       image_1: null,
       image_2: null,

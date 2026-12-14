@@ -1,7 +1,14 @@
 "use client"
 
 import * as React from "react"
-import { type ColumnDef, flexRender, getCoreRowModel, useReactTable } from "@tanstack/react-table"
+import {
+  type ColumnDef,
+  type Row,
+  flexRender,
+  getCoreRowModel,
+  getExpandedRowModel,
+  useReactTable,
+} from "@tanstack/react-table"
 import { RotateCw, Search } from "lucide-react"
 import { cn } from "cn"
 
@@ -71,6 +78,9 @@ type DataTableProps<TData, TValue> = {
   onRefresh?: () => void
   pagination?: DataTablePaginationProps
   className?: string
+  getRowId?: (row: TData) => string
+  getRowCanExpand?: (row: Row<TData>) => boolean
+  renderSubComponent?: (row: Row<TData>) => React.ReactNode
 }
 
 export function DataTable<TData, TValue>({
@@ -83,11 +93,17 @@ export function DataTable<TData, TValue>({
   onRefresh,
   pagination,
   className,
+  getRowId,
+  getRowCanExpand,
+  renderSubComponent,
 }: DataTableProps<TData, TValue>) {
   const table = useReactTable({
     data,
     columns,
+    getRowId,
+    getRowCanExpand,
     getCoreRowModel: getCoreRowModel(),
+    getExpandedRowModel: getExpandedRowModel(),
   })
 
   const showToolbar = Boolean(search || toolbarActions || onRefresh)
@@ -183,7 +199,8 @@ export function DataTable<TData, TValue>({
                 </TableRow>
               ) : table.getRowModel().rows.length ? (
                 table.getRowModel().rows.map((row) => (
-                  <TableRow key={row.id}>
+                  <React.Fragment key={row.id}>
+                  <TableRow className={row.getIsExpanded() ? "border-b-0" : undefined}>
                     {row.getVisibleCells().map((cell, index) => {
                       const meta = cell.column.columnDef.meta
                       const isSticky = meta?.sticky === "right"
@@ -211,6 +228,14 @@ export function DataTable<TData, TValue>({
                       )
                     })}
                   </TableRow>
+                  {renderSubComponent && row.getIsExpanded() && (
+                    <TableRow id={`expanded-row-${row.id}`} className="bg-muted/30 hover:bg-muted/30">
+                      <TableCell colSpan={columns.length} className="p-0">
+                        <div className="sticky left-0 w-[100cqw]">{renderSubComponent(row)}</div>
+                      </TableCell>
+                    </TableRow>
+                  )}
+                  </React.Fragment>
                 ))
               ) : (
                 <TableRow className="hover:bg-transparent">

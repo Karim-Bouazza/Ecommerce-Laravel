@@ -21,6 +21,17 @@ export async function getStock(params: GetStockParams): Promise<PaginatedRespons
   }
 }
 
+export async function getStockDetail(productId: number, warehouseId?: number): Promise<StockItem> {
+  try {
+    const { data } = await api.get<StockItem>(`/api/v1/stock/${productId}`, {
+      params: { warehouse_id: warehouseId },
+    })
+    return data
+  } catch (error) {
+    throw toApiError(error)
+  }
+}
+
 export type GetStockStatsParams = Omit<GetStockParams, "page" | "per_page">
 
 export async function getStockStats(params: GetStockStatsParams): Promise<StockStats> {
@@ -35,6 +46,15 @@ export async function getStockStats(params: GetStockStatsParams): Promise<StockS
 export type AdjustStockPayload = {
   warehouse_id: number
   adjustment: number
+}
+
+export async function adjustStockRow(stockId: number, payload: { adjustment: number }): Promise<StockItem> {
+  try {
+    const { data } = await api.post<{ data: StockItem }>(`/api/v1/stock/rows/${stockId}/adjust`, payload)
+    return data.data
+  } catch (error) {
+    throw toApiError(error)
+  }
 }
 
 export async function adjustStock(productId: number, payload: AdjustStockPayload): Promise<StockItem> {

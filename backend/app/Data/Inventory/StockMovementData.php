@@ -12,6 +12,7 @@ class StockMovementData extends Data
     public function __construct(
         public int $id,
         public string|Optional $product_name,
+        public string|null|Optional $variant_label,
         public WarehouseRefData|Optional $warehouse,
         public int $quantity,
         public int $signed_quantity,
@@ -26,9 +27,14 @@ class StockMovementData extends Data
     {
         return new self(
             id: $movement->id,
-            product_name: $movement->relationLoaded('product') ? $movement->product->name : new Optional(),
-            warehouse: $movement->relationLoaded('warehouse')
-                ? WarehouseRefData::fromWarehouse($movement->warehouse)
+            product_name: $movement->relationLoaded('stock') && $movement->stock->relationLoaded('product')
+                ? $movement->stock->product->name
+                : new Optional(),
+            variant_label: $movement->relationLoaded('stock') && $movement->stock->relationLoaded('variant')
+                ? $movement->stock->variant?->label
+                : new Optional(),
+            warehouse: $movement->relationLoaded('stock') && $movement->stock->relationLoaded('warehouse')
+                ? WarehouseRefData::fromWarehouse($movement->stock->warehouse)
                 : new Optional(),
             quantity: $movement->quantity,
             signed_quantity: $movement->signedQuantity(),

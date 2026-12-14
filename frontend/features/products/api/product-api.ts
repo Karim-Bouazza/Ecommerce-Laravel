@@ -1,5 +1,9 @@
 import { api, toApiError } from "@/lib/api";
-import type { PaginatedResponse, Product } from "@/features/products/types";
+import type {
+  PaginatedResponse,
+  Product,
+  ProductListItem,
+} from "@/features/products/types";
 
 export type GetProductsParams = {
   page?: number;
@@ -9,9 +13,9 @@ export type GetProductsParams = {
 
 export async function getProducts(
   params: GetProductsParams,
-): Promise<PaginatedResponse<Product>> {
+): Promise<PaginatedResponse<ProductListItem>> {
   try {
-    const { data } = await api.get<PaginatedResponse<Product>>(
+    const { data } = await api.get<PaginatedResponse<ProductListItem>>(
       "/api/v1/products",
       { params },
     );
@@ -21,9 +25,23 @@ export async function getProducts(
   }
 }
 
+export async function getProduct(id: number): Promise<Product> {
+  try {
+    const { data } = await api.get<Product>(`/api/v1/products/${id}`);
+    return data;
+  } catch (error) {
+    throw toApiError(error);
+  }
+}
+
 type ProductSpecPayload = {
   label: string;
   value: string;
+};
+
+type ProductVariantPayload = {
+  label: string;
+  stock: number;
 };
 
 type BaseProductPayload = {
@@ -38,7 +56,8 @@ type BaseProductPayload = {
   is_active: boolean;
   is_new: boolean;
   specs: ProductSpecPayload[];
-  variants: string[];
+  has_variants: boolean;
+  variants: ProductVariantPayload[];
   remove_images?: number[];
 };
 
@@ -90,21 +109,21 @@ function toProductFormData(
       formData.append(`specs[${index}][label]`, spec.label.trim());
       formData.append(`specs[${index}][value]`, spec.value.trim());
     });
-  payload.variants
-    .map((variant) => variant.trim())
-    .filter((variant) => variant !== "")
-    .forEach((variant) => {
-      formData.append("variants[]", variant);
-    });
   return formData;
 }
 
 export async function createProduct(payload: ProductPayload): Promise<Product> {
   try {
-    const { data } = await api.post<Product>(
-      "/api/v1/products",
-      toProductFormData(payload),
-    );
+    const formData = toProductFormData(payload);
+    if (payload.has_variants) {
+      payload.variants
+        .filter((variant) => variant.label.trim() !== "")
+        .forEach((variant, index) => {
+          formData.append(`variants[${index}][label]`, variant.label.trim());
+          formData.append(`variants[${index}][stock]`, String(variant.stock));
+        });
+    }
+    const { data } = await api.post<Product>("/api/v1/products", formData);
     return data;
   } catch (error) {
     throw toApiError(error);
@@ -117,6 +136,12 @@ export async function updateProduct(
 ): Promise<Product> {
   try {
     const formData = toProductFormData(payload);
+    payload.variants
+      .map((variant) => variant.label.trim())
+      .filter((label) => label !== "")
+      .forEach((label) => {
+        formData.append("variants[]", label);
+      });
     formData.append("_method", "PUT");
     const { data } = await api.post<Product>(
       `/api/v1/products/${id}`,

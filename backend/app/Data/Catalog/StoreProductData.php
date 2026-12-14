@@ -25,6 +25,7 @@ class StoreProductData extends Data
         public ?UploadedFile $image_4 = null,
         #[DataCollectionOf(ProductSpecInputData::class)]
         public array $specs = [],
+        #[DataCollectionOf(ProductVariantInputData::class)]
         public array $variants = [],
     ) {}
 
@@ -49,7 +50,8 @@ class StoreProductData extends Data
             'specs.*.label' => ['required_with:specs', 'string', 'max:255'],
             'specs.*.value' => ['required_with:specs', 'string', 'max:255'],
             'variants' => ['array'],
-            'variants.*' => ['required', 'string', 'max:255'],
+            'variants.*.label' => ['required', 'string', 'max:255', 'distinct:ignore_case'],
+            'variants.*.stock' => ['sometimes', 'integer', 'min:0'],
         ];
     }
 }

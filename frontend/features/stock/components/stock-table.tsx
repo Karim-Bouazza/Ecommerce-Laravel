@@ -7,6 +7,7 @@ import { Tabs, TabsList, TabsTab } from "@/components/ui/tabs"
 import { useDebouncedValue } from "@/hooks/use-debounced-value"
 import { getStockColumns } from "@/features/stock/components/stock-columns"
 import type { StockFiltersValue } from "@/features/stock/components/stock-filters-sheet"
+import { StockVariantsPanel } from "@/features/stock/components/stock-variants-panel"
 import { StockStatsCards } from "@/features/stock/components/stock-stats-cards"
 import { StockToolbarActions } from "@/features/stock/components/stock-toolbar-actions"
 import { useStock } from "@/features/stock/hooks/use-stock"
@@ -66,6 +67,15 @@ export function StockTable() {
       <DataTable
         columns={columns}
         data={data?.data ?? []}
+        getRowId={(row) => String(row.id)}
+        getRowCanExpand={(row) => row.original.has_variants}
+        renderSubComponent={(row) => (
+          <StockVariantsPanel
+            productId={row.original.id}
+            productName={row.original.name}
+            warehouseId={warehouseId ?? undefined}
+          />
+        )}
         isLoading={isPending || warehouseId === null}
         emptyMessage="Aucun produit en stock."
         search={{

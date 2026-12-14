@@ -38,7 +38,11 @@ export function useUpdateProduct(product: Product, onSuccess?: () => void) {
         label: spec.label,
         value: spec.value,
       })),
-      variants: (product.variants ?? []).map((variant) => variant.label),
+      has_variants: (product.variants ?? []).length > 0,
+      variants: (product.variants ?? []).map((variant) => ({
+        label: variant.label,
+        stock: 0,
+      })),
       image_1: null,
       image_2: null,
       image_3: null,

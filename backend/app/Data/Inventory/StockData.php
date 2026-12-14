@@ -4,6 +4,7 @@ namespace App\Data\Inventory;
 
 use App\Models\Catalog\Product;
 use Spatie\LaravelData\Data;
+use Spatie\LaravelData\Optional;
 
 class StockData extends Data
 {
@@ -20,9 +21,11 @@ class StockData extends Data
         public mixed $purchase_price,
         public int|float|null $valeur_du_stock,
         public int|float $valeur_en_livraison,
+        public bool $has_variants,
+        public array|Optional $variants = new Optional(),
     ) {}
 
-    public static function fromProduct(Product $product): self
+    public static function fromProduct(Product $product, array|Optional $variants = new Optional()): self
     {
         return new self(
             id: $product->id,
@@ -37,6 +40,8 @@ class StockData extends Data
             purchase_price: $product->purchase_price,
             valeur_du_stock: $product->valeur_du_stock,
             valeur_en_livraison: $product->valeur_en_livraison,
+            has_variants: $product->hasVariants(),
+            variants: $variants,
         );
     }
 }

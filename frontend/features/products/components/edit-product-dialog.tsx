@@ -12,82 +12,80 @@ import {
   DialogTitle,
   DialogTrigger,
 } from "@/components/ui/dialog";
+import { useProduct } from "@/features/products/hooks/use-product";
 import { useUpdateProduct } from "@/features/products/hooks/use-update-product";
 import { ProductFormFields } from "@/features/products/components/product-form-fields";
-import type { Product } from "@/features/products/types";
+import type { Product, ProductListItem } from "@/features/products/types";
 
 type EditProductDialogProps = {
-  product: Product;
+  product: ProductListItem;
 };
+
+type EditProductFormProps = {
+  product: Product;
+  onClose: () => void;
+};
+
+function EditProductForm({ product, onClose }: EditProductFormProps) {
+  const { form, onSubmit, isSubmitting } = useUpdateProduct(product, onClose);
+
+  return (
+    <form onSubmit={onSubmit} noValidate>
+      <DialogHeader>
+        <DialogTitle>Modifier le produit</DialogTitle>
+      </DialogHeader>
+
+      <ProductFormFields
+        form={form}
+        idPrefix="edit-product"
+        currentImageUrls={product.images}
+      />
+
+      <DialogFooter>
+        <Button type="button" variant="outline" onClick={onClose}>
+          Fermer
+        </Button>
+        <Button type="submit" disabled={isSubmitting}>
+          {isSubmitting ? "Enregistrement…" : "Enregistrer"}
+        </Button>
+      </DialogFooter>
+    </form>
+  );
+}
 
 export function EditProductDialog({ product }: EditProductDialogProps) {
   const [open, setOpen] = React.useState(false);
-  const { form, onSubmit, isSubmitting } = useUpdateProduct(product, () =>
-    setOpen(false),
-  );
-  const { reset } = form;
+  const { data, isFetching, isError } = useProduct(product.id, open);
 
   return (
-    <Dialog
-      open={open}
-      onOpenChange={(nextOpen) => {
-        setOpen(nextOpen);
-        if (nextOpen) {
-          reset({
-            name: product.name,
-            sku: product.sku,
-            description: product.description,
-            short_description: product.short_description,
-            category_id: product.category_id,
-            purchase_price: product.purchase_price,
-            price: product.price,
-            compare_price: product.compare_price,
-            is_active: product.is_active,
-            is_new: product.is_new,
-            specs: product.specs.map((spec) => ({
-              label: spec.label,
-              value: spec.value,
-            })),
-            variants: (product.variants ?? []).map((variant) => variant.label),
-            image_1: null,
-            image_2: null,
-            image_3: null,
-            image_4: null,
-            remove_images: [],
-          });
-        }
-      }}
-    >
+    <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger
         render={<Button variant="ghost" size="icon" aria-label="Modifier" />}
       >
         <Pencil className="size-4" />
       </DialogTrigger>
       <DialogContent className="sm:max-w-2xl">
-        <form onSubmit={onSubmit} noValidate>
-          <DialogHeader>
-            <DialogTitle>Modifier le produit</DialogTitle>
-          </DialogHeader>
-
-          <ProductFormFields
-            form={form}
-            idPrefix="edit-product"
-            currentImageUrls={product.images}
-          />
-
-          <DialogFooter>
-            <Button
-              type="button"
-              variant="outline"
-              onClick={() => setOpen(false)}
-            >
-              Fermer
-            </Button>
-            <Button type="submit" disabled={isSubmitting}>
-              {isSubmitting ? "Enregistrement…" : "Enregistrer"}
-            </Button>
-          </DialogFooter>
-        </form>
+        {data && !isFetching ? (
+          <EditProductForm product={data} onClose={() => setOpen(false)} />
+        ) : (
+          <>
+            <DialogHeader>
+              <DialogTitle>Modifier le produit</DialogTitle>
+            </DialogHeader>
+            <p className="py-8 text-center text-sm text-muted-foreground">
+              {isError ? "Impossible de charger le produit." : "Chargement…"}
+            </p>
+            <DialogFooter>
+              <Button
+                type="button"
+                variant="outline"
+                onClick={() => setOpen(false)}
+              >
+                Fermer
+              </Button>
+            </DialogFooter>
+          </>
+        )}
       </DialogContent>
     </Dialog>
   );

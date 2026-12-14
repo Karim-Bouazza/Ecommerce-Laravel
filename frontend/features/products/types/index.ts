@@ -29,6 +29,18 @@ export type Product = {
   images: (string | null)[];
 };
 
+export type ProductListItem = Pick<
+  Product,
+  | "id"
+  | "image"
+  | "category"
+  | "name"
+  | "sku"
+  | "purchase_price"
+  | "price"
+  | "is_active"
+> & { has_variants: boolean };
+
 export type PaginatedResponse<T> = {
   data: T[];
   meta: {

@@ -14,10 +14,11 @@ import {
 } from "@/components/ui/dialog"
 import { cn } from "cn"
 import { formatPrice } from "@/shared/lib/format-price"
-import type { Product } from "@/features/products/types"
+import { useProduct } from "@/features/products/hooks/use-product"
+import type { ProductListItem } from "@/features/products/types"
 
 type ViewProductDialogProps = {
-  product: Product
+  product: ProductListItem
 }
 
 function DetailField({ label, value }: { label: string; value: React.ReactNode }) {
@@ -29,8 +30,11 @@ function DetailField({ label, value }: { label: string; value: React.ReactNode }
   )
 }
 
-export function ViewProductDialog({ product }: ViewProductDialogProps) {
+export function ViewProductDialog({ product: listItem }: ViewProductDialogProps) {
   const [open, setOpen] = React.useState(false)
+  const { data: detail, isError } = useProduct(listItem.id, open)
+  const product = detail ?? { ...listItem, specs: [], variants: [], short_description: null, description: "", total_stock: 0, is_new: false }
+  const isLoaded = !!detail
 
   return (
     <Dialog open={open} onOpenChange={setOpen}>
@@ -94,7 +98,10 @@ export function ViewProductDialog({ product }: ViewProductDialogProps) {
               label="SKU"
               value={product.sku ?? <span className="text-muted-foreground">—</span>}
             />
-            <DetailField label="Stock total" value={product.total_stock} />
+            <DetailField
+              label="Stock total"
+              value={isLoaded ? product.total_stock : <span className="text-muted-foreground">…</span>}
+            />
             <DetailField
               label="Prix d'achat"
               value={formatPrice(product.purchase_price) ?? <span className="text-muted-foreground">—</span>}
@@ -143,7 +150,13 @@ export function ViewProductDialog({ product }: ViewProductDialogProps) {
             <DetailField label="Description courte" value={product.short_description} />
           )}
 
-          <DetailField label="Description" value={product.description} />
+          {isLoaded ? (
+            <DetailField label="Description" value={product.description} />
+          ) : (
+            <p className="text-sm text-muted-foreground">
+              {isError ? "Impossible de charger les détails." : "Chargement…"}
+            </p>
+          )}
         </div>
 
         <DialogFooter>

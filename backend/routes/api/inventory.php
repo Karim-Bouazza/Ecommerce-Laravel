@@ -57,6 +57,16 @@ Route::controller(StockController::class)
             ->middleware('can:stock.view')
             ->name('stats');
 
+        Route::get('/{product}', 'show')
+            ->middleware('can:stock.view')
+            ->whereNumber('product')
+            ->name('show');
+
+        Route::post('/rows/{stock}/adjust', 'adjustRow')
+            ->middleware('can:stock.view')
+            ->whereNumber('stock')
+            ->name('rows.adjust');
+
         Route::post('/{product}/adjust', 'adjust')
             ->middleware('can:stock.view')
             ->name('adjust');

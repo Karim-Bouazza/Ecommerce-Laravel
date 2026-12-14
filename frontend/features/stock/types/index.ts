@@ -11,6 +11,15 @@ export type StockItem = {
   purchase_price: number | null
   valeur_du_stock: number | null
   valeur_en_livraison: number
+  has_variants: boolean
+  variants?: StockVariant[]
+}
+
+export type StockVariant = {
+  id: number
+  label: string
+  stock_interne: number
+  stock_id: number | null
 }
 
 export type StockStats = {

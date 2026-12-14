@@ -13,10 +13,10 @@ import {
   DialogTrigger,
 } from "@/components/ui/dialog"
 import { useDeleteProduct } from "@/features/products/hooks/use-delete-product"
-import type { Product } from "@/features/products/types"
+import type { ProductListItem } from "@/features/products/types"
 
 type DeleteProductDialogProps = {
-  product: Product
+  product: ProductListItem
 }
 
 export function DeleteProductDialog({ product }: DeleteProductDialogProps) {

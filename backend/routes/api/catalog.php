@@ -11,6 +11,10 @@ Route::controller(ProductController::class)
     ->group(function () {
         Route::get('/', 'index')->name('index');
 
+        Route::get('/{product}', 'show')
+            ->whereNumber('product')
+            ->name('show');
+
         Route::post('/', 'store')
             ->middleware('can:products.create')
             ->name('store');

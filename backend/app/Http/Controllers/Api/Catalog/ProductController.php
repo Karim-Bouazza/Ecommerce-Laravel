@@ -3,6 +3,7 @@
 namespace App\Http\Controllers\Api\Catalog;
 
 use App\Data\Catalog\ProductData;
+use App\Data\Catalog\ProductListData;
 use App\Data\Catalog\StoreProductData;
 use App\Data\Catalog\UpdateProductData;
 use App\Http\Controllers\Controller;
@@ -23,7 +24,7 @@ class ProductController extends Controller
     public function index(Request $request): PaginatedDataCollection
     {
         $products = QueryBuilder::for(
-            Product::query()->with(['category', 'specs', 'variants', 'media']),
+            Product::query()->with(['category', 'variants', 'media']),
             ListQuery::request($request, ['search']),
         )
             ->allowedFilters(AllowedFilter::custom('search', new SearchFilter(['name'])))
@@ -31,9 +32,14 @@ class ProductController extends Controller
             ->paginate(ListQuery::perPage($request, 20))
             ->withQueryString();
 
-        $products->through(fn (Product $product) => ProductData::fromProduct($product));
+        $products->through(fn (Product $product) => ProductListData::fromProduct($product));
 
-        return ProductData::collect($products, PaginatedDataCollection::class);
+        return ProductListData::collect($products, PaginatedDataCollection::class);
+    }
+
+    public function show(Product $product): ProductData
+    {
+        return ProductData::fromProduct($product->load(['category', 'specs', 'variants', 'media']));
     }
 
     public function store(StoreProductData $data): ProductData

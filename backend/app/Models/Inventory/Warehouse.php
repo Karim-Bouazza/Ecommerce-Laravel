@@ -7,6 +7,7 @@ use App\Models\Delivery\Wilaya;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsToMany;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Database\Eloquent\Relations\HasManyThrough;
 
 class Warehouse extends Model
 {
@@ -33,12 +34,12 @@ class Warehouse extends Model
 
     public function products(): BelongsToMany
     {
-        return $this->belongsToMany(Product::class, 'warehouse_product');
+        return $this->belongsToMany(Product::class, 'stocks');
     }
 
-    public function stockMovements(): HasMany
+    public function stockMovements(): HasManyThrough
     {
-        return $this->hasMany(WarehouseStockMovement::class);
+        return $this->hasManyThrough(WarehouseStockMovement::class, Stock::class, 'warehouse_id', 'stock_id');
     }
 
     public function outgoingTransfers(): HasMany

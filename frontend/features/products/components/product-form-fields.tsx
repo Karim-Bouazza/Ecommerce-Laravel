@@ -29,6 +29,7 @@ type ProductFormFieldsProps<TOutput> = {
   form: UseFormReturn<ProductFormInput, unknown, TOutput>;
   idPrefix: string;
   currentImageUrls?: (string | null)[];
+  withVariantStock?: boolean;
 };
 
 type ProductImageFieldName = "image_1" | "image_2" | "image_3" | "image_4";
@@ -37,6 +38,7 @@ export function ProductFormFields<TOutput>({
   form,
   idPrefix,
   currentImageUrls = [],
+  withVariantStock = false,
 }: ProductFormFieldsProps<TOutput>) {
   const {
     register,
@@ -46,6 +48,17 @@ export function ProductFormFields<TOutput>({
   } = form;
 
   const { fields, append, remove } = useFieldArray({ control, name: "specs" });
+  const {
+    fields: variantFields,
+    append: appendVariant,
+    remove: removeVariant,
+  } = useFieldArray({ control, name: "variants" });
+  const hasVariants = useWatch({ control, name: "has_variants" });
+  const variantValues = useWatch({ control, name: "variants" });
+  const totalVariantStock = (variantValues ?? []).reduce(
+    (sum, variant) => sum + (Number(variant?.stock) || 0),
+    0,
+  );
   const [pendingImage, setPendingImage] = useState<{
     fieldName: ProductImageFieldName;
     src: string;
@@ -73,9 +86,8 @@ export function ProductFormFields<TOutput>({
   const specsErrorMessage = !Array.isArray(errors.specs)
     ? errors.specs?.message
     : undefined;
-  const variantsErrorMessage = !Array.isArray(errors.variants)
-    ? errors.variants?.message
-    : undefined;
+  const variantsErrorMessage =
+    errors.variants?.message ?? errors.variants?.root?.message;
 
   function handleImageChange(
     fieldName: ProductImageFieldName,
@@ -455,28 +467,135 @@ export function ProductFormFields<TOutput>({
           )}
         </Field>
 
-        <Field data-invalid={!!errors.variants}>
-          <FieldLabel>Variantes</FieldLabel>
-          <p className="text-xs text-muted-foreground">
-            Le client pourra choisir une de ces options lors de la commande.
-            Tapez un libellé (ex: Rouge / 42) puis appuyez sur Entrée pour
-            l&rsquo;ajouter.
-          </p>
-          <Controller
-            control={control}
-            name="variants"
-            render={({ field }) => (
-              <TagsInput
-                value={field.value}
-                onChange={field.onChange}
-                placeholder="Ex: Rouge / 42"
+        {withVariantStock ? (
+          <Field data-invalid={!!errors.variants}>
+            <div className="flex items-center justify-between">
+              <FieldLabel htmlFor={`${idPrefix}-has-variants`}>
+                Ce produit a des variantes
+              </FieldLabel>
+              <Controller
+                control={control}
+                name="has_variants"
+                render={({ field }) => (
+                  <Switch
+                    id={`${idPrefix}-has-variants`}
+                    checked={field.value}
+                    onCheckedChange={(checked) => {
+                      field.onChange(checked);
+                      if (checked && variantFields.length === 0) {
+                        appendVariant({ label: "", stock: 0 });
+                      }
+                    }}
+                  />
+                )}
               />
+            </div>
+
+            {hasVariants && (
+              <>
+                <p className="text-xs text-muted-foreground">
+                  Saisissez chaque variante (ex: Rouge / 42) avec son stock
+                  initial. Le stock total du produit est la somme des variantes.
+                </p>
+                <div className="flex flex-col gap-2">
+                  {variantFields.map((fieldItem, index) => {
+                    const labelError = errors.variants?.[index]?.label;
+                    const stockError = errors.variants?.[index]?.stock;
+
+                    return (
+                      <div key={fieldItem.id} className="flex flex-col gap-1">
+                        <div className="flex items-center gap-2">
+                          <Input
+                            placeholder="Ex: Rouge / 42"
+                            aria-label="Libellé de la variante"
+                            aria-invalid={!!labelError}
+                            {...register(`variants.${index}.label` as const)}
+                          />
+                          <Input
+                            type="number"
+                            min={0}
+                            placeholder="Stock"
+                            aria-label="Stock initial de la variante"
+                            aria-invalid={!!stockError}
+                            className="w-28 shrink-0"
+                            {...register(`variants.${index}.stock` as const, {
+                              setValueAs: (value) =>
+                                value === "" ? 0 : Number(value),
+                            })}
+                          />
+                          <Button
+                            type="button"
+                            variant="ghost"
+                            size="icon"
+                            aria-label="Supprimer la variante"
+                            className="shrink-0 text-destructive hover:text-destructive"
+                            disabled={variantFields.length === 1}
+                            onClick={() => removeVariant(index)}
+                          >
+                            <Trash2 className="size-4" />
+                          </Button>
+                        </div>
+                        <FieldError
+                          errors={
+                            labelError
+                              ? [labelError]
+                              : stockError
+                                ? [stockError]
+                                : undefined
+                          }
+                        />
+                      </div>
+                    );
+                  })}
+                </div>
+                <div className="flex items-center justify-between">
+                  <Button
+                    type="button"
+                    variant="outline"
+                    size="sm"
+                    onClick={() => appendVariant({ label: "", stock: 0 })}
+                  >
+                    <Plus className="size-4" />
+                    Ajouter une variante
+                  </Button>
+                  <p className="text-xs text-muted-foreground">
+                    Stock total : {totalVariantStock}
+                  </p>
+                </div>
+              </>
             )}
-          />
-          {variantsErrorMessage && (
-            <FieldError errors={[{ message: variantsErrorMessage }]} />
-          )}
-        </Field>
+            {variantsErrorMessage && (
+              <FieldError errors={[{ message: variantsErrorMessage }]} />
+            )}
+          </Field>
+        ) : (
+          <Field data-invalid={!!errors.variants}>
+            <FieldLabel>Variantes</FieldLabel>
+            <p className="text-xs text-muted-foreground">
+              Le client pourra choisir une de ces options lors de la commande.
+              Tapez un libellé (ex: Rouge / 42) puis appuyez sur Entrée pour
+              l&rsquo;ajouter.
+            </p>
+            <Controller
+              control={control}
+              name="variants"
+              render={({ field }) => (
+                <TagsInput
+                  value={field.value.map((variant) => variant.label)}
+                  onChange={(labels) =>
+                    field.onChange(
+                      labels.map((label) => ({ label, stock: 0 })),
+                    )
+                  }
+                  placeholder="Ex: Rouge / 42"
+                />
+              )}
+            />
+            {variantsErrorMessage && (
+              <FieldError errors={[{ message: variantsErrorMessage }]} />
+            )}
+          </Field>
+        )}
       </FieldGroup>
     </div>
   );

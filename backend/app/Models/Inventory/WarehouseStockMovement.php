@@ -3,7 +3,6 @@
 namespace App\Models\Inventory;
 
 use App\Enums\Stock\StockMovementType;
-use App\Models\Catalog\Product;
 use App\Models\Users\User;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -11,8 +10,7 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 class WarehouseStockMovement extends Model
 {
     protected $fillable = [
-        'warehouse_id',
-        'product_id',
+        'stock_id',
         'type',
         'quantity',
         'created_by',
@@ -30,14 +28,9 @@ class WarehouseStockMovement extends Model
         });
     }
 
-    public function warehouse(): BelongsTo
+    public function stock(): BelongsTo
     {
-        return $this->belongsTo(Warehouse::class);
-    }
-
-    public function product(): BelongsTo
-    {
-        return $this->belongsTo(Product::class);
+        return $this->belongsTo(Stock::class);
     }
 
     public function creator(): BelongsTo

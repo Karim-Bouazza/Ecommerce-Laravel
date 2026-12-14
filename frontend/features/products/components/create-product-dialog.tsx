@@ -37,7 +37,11 @@ export function CreateProductDialog() {
             <DialogTitle>Nouveau produit</DialogTitle>
           </DialogHeader>
 
-          <ProductFormFields form={form} idPrefix="create-product" />
+          <ProductFormFields
+            form={form}
+            idPrefix="create-product"
+            withVariantStock
+          />
 
           <DialogFooter>
             <Button type="button" variant="outline" onClick={() => setOpen(false)}>

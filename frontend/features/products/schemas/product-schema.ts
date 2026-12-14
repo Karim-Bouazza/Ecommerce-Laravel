@@ -5,6 +5,11 @@ const specSchema = z.object({
   value: z.string(),
 });
 
+const variantSchema = z.object({
+  label: z.string(),
+  stock: z.number().int().min(0, "Le stock doit être positif."),
+});
+
 const baseProductFields = {
   name: z.string().min(1, "Le nom est requis.").max(255),
   sku: z.string().max(100).nullable(),
@@ -17,7 +22,8 @@ const baseProductFields = {
   is_active: z.boolean(),
   is_new: z.boolean(),
   specs: z.array(specSchema),
-  variants: z.array(z.string()),
+  has_variants: z.boolean(),
+  variants: z.array(variantSchema),
   remove_images: z.array(z.number()).optional(),
 };
 
@@ -34,6 +40,41 @@ function checkComparePrice(
   }
 }
 
+function checkVariants(
+  values: { has_variants: boolean; variants: { label: string }[] },
+  ctx: z.RefinementCtx,
+) {
+  if (!values.has_variants) return;
+
+  if (values.variants.length === 0) {
+    ctx.addIssue({
+      code: z.ZodIssueCode.custom,
+      path: ["variants"],
+      message: "Ajoutez au moins une variante.",
+    });
+    return;
+  }
+
+  const seen = new Set<string>();
+  values.variants.forEach((variant, index) => {
+    const label = variant.label.trim().toLowerCase();
+    if (label === "") {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["variants", index, "label"],
+        message: "Le libellé est requis.",
+      });
+    } else if (seen.has(label)) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["variants", index, "label"],
+        message: "Cette variante existe déjà.",
+      });
+    }
+    seen.add(label);
+  });
+}
+
 export const productSchema = z
   .object({
     ...baseProductFields,
@@ -45,7 +86,8 @@ export const productSchema = z
     image_3: z.instanceof(File).nullable(),
     image_4: z.instanceof(File).nullable(),
   })
-  .superRefine(checkComparePrice);
+  .superRefine(checkComparePrice)
+  .superRefine(checkVariants);
 
 export const productUpdateSchema = z
   .object({

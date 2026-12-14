@@ -10,6 +10,7 @@ use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Casts\Attribute;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Database\Eloquent\Relations\HasManyThrough;
 use Illuminate\Support\Facades\DB;
 use Spatie\MediaLibrary\HasMedia;
 
@@ -86,6 +87,15 @@ class Product extends Model implements HasMedia
         return $this->hasMany(ProductVariant::class)->orderBy('sort_order');
     }
 
+    public function hasVariants(): bool
+    {
+        if ($this->relationLoaded('variants')) {
+            return $this->variants->isNotEmpty();
+        }
+
+        return $this->variants()->exists();
+    }
+
     public function orderItems(): HasMany
     {
         return $this->hasMany(OrderItem::class);
@@ -96,9 +106,9 @@ class Product extends Model implements HasMedia
         return $this->hasMany(ProductAdSpend::class);
     }
 
-    public function stockMovements(): HasMany
+    public function stockMovements(): HasManyThrough
     {
-        return $this->hasMany(WarehouseStockMovement::class);
+        return $this->hasManyThrough(WarehouseStockMovement::class, Stock::class, 'product_id', 'stock_id');
     }
 
     public function totalStock(): int
@@ -108,7 +118,7 @@ class Product extends Model implements HasMedia
 
     public function scopeWithStockSums(Builder $query, ?int $warehouseId = null): Builder
     {
-        $internal = DB::table('warehouse_product')
+        $internal = DB::table('stocks')
             ->when($warehouseId, fn ($query) => $query->where('warehouse_id', $warehouseId))
             ->groupBy('product_id')
             ->selectRaw('product_id, SUM(quantite_interne) AS quantite_interne');

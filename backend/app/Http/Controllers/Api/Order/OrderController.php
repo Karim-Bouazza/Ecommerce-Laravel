@@ -55,14 +55,13 @@ class OrderController extends Controller
             ->where('created_at', '>=', now()->subDay())
             ->exists();
 
-        $order =$this->createOrderService->execute(
+        $order = $this->createOrderService->execute(
             [
                 ...$data,
                 'ip_address' => $request->ip(),
             ]
         );
 
-        // Observe-only: records the attempt and scores it; never throws or blocks.
         $this->fraudDetection->handleCreatedOrder($order, $request, $request->validated());
 
         SendOrderToTelegram::dispatchAfterResponse($order);
@@ -85,7 +84,7 @@ class OrderController extends Controller
             ? [$status]
             : $groupStatuses;
 
-        $latestActivitySort = fn ($query, bool $descending) => $query->orderBy(
+        $latestActivitySort = fn($query, bool $descending) => $query->orderBy(
             DB::raw('coalesce((' . OrderStatusHistory::select('created_at')
                 ->whereColumn('order_id', 'orders.id')
                 ->latest('created_at')
@@ -105,8 +104,8 @@ class OrderController extends Controller
         )
             ->allowedFilters(
                 AllowedFilter::custom('search', new SearchFilter(['reference'], ['client' => ['first_name', 'last_name', 'phone_number']])),
-                AllowedFilter::callback('status', fn () => null),
-                AllowedFilter::callback('status_group', fn () => null),
+                AllowedFilter::callback('status', fn() => null),
+                AllowedFilter::callback('status_group', fn() => null),
             )
             ->allowedSorts($latestActivity, 'created_at', 'reference')
             ->defaultSort(AllowedSort::callback('-latest_activity', $latestActivitySort))
@@ -116,14 +115,14 @@ class OrderController extends Controller
         $counts = $groupStatuses === []
             ? collect()
             : Order::query()
-                ->whereIn('status', array_column($groupStatuses, 'value'))
-                ->selectRaw('status, count(*) as total')
-                ->groupBy('status')
-                ->pluck('total', 'status');
+            ->whereIn('status', array_column($groupStatuses, 'value'))
+            ->selectRaw('status, count(*) as total')
+            ->groupBy('status')
+            ->pluck('total', 'status');
 
         $canViewFraud = (bool) $request->user()?->hasPermission('fraud.view');
 
-        $orders->through(fn (Order $order) => OrderData::fromOrder($order, $canViewFraud));
+        $orders->through(fn(Order $order) => OrderData::fromOrder($order, $canViewFraud));
 
         return response()->json([
             ...OrderData::collect($orders, PaginatedDataCollection::class)->toArray(),

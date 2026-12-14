@@ -7,9 +7,9 @@ import { formatPrice } from "@/shared/lib/format-price"
 import { DeleteProductDialog } from "@/features/products/components/delete-product-dialog"
 import { EditProductDialog } from "@/features/products/components/edit-product-dialog"
 import { ViewProductDialog } from "@/features/products/components/view-product-dialog"
-import type { Product } from "@/features/products/types"
+import type { ProductListItem } from "@/features/products/types"
 
-export const productColumns: ColumnDef<Product>[] = [
+export const productColumns: ColumnDef<ProductListItem>[] = [
   {
     accessorKey: "image",
     header: "Image",
@@ -66,15 +66,15 @@ export const productColumns: ColumnDef<Product>[] = [
     ),
   },
   {
-    accessorKey: "is_new",
-    header: "Nouveau",
+    accessorKey: "has_variants",
+    header: "Variantes",
     cell: ({ row }) =>
-      row.original.is_new ? (
-        <span className="inline-flex items-center rounded-full bg-amber-500/10 px-2.5 py-0.5 text-xs font-medium text-amber-600 dark:text-amber-400">
-          Nouveau
+      row.original.has_variants ? (
+        <span className="inline-flex items-center rounded-full bg-blue-500/10 px-2.5 py-0.5 text-xs font-medium text-blue-600 dark:text-blue-400">
+          Oui
         </span>
       ) : (
-        <span className="text-muted-foreground">—</span>
+        <span className="text-muted-foreground">Non</span>
       ),
   },
   {
