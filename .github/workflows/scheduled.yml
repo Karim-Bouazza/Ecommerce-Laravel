@@ -1,0 +1,14 @@
+on:
+  schedule:
+    - cron: "0 9 * * *" # This cron expression runs the workflow every day at 9:00 AM UTC
+jobs:
+  daily-task:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Run daily task
+        run: |
+          echo "Running daily task..."
+          # Add your task commands here
