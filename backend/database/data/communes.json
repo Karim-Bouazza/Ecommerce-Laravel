@@ -1,10787 +1,9246 @@
 ﻿[
   {
     "id": 1,
-    "post_code": "01001",
     "name": "Adrar",
     "wilaya_id": 1,
     "ar_name": "أدرار"
   },
   {
     "id": 2,
-    "post_code": "01002",
     "name": "Tamest",
     "wilaya_id": 1,
     "ar_name": "تأماست"
   },
   {
     "id": 3,
-    "post_code": "01003",
     "name": "Charouine",
     "wilaya_id": 49,
     "ar_name": "شروين"
   },
   {
     "id": 4,
-    "post_code": "01004",
     "name": "Reggane",
     "wilaya_id": 1,
     "ar_name": "رڨان"
   },
   {
     "id": 5,
-    "post_code": "01005",
     "name": "In Zghmir",
     "wilaya_id": 1,
     "ar_name": "ان زغمير"
   },
   {
     "id": 6,
-    "post_code": "01006",
     "name": "Tit",
     "wilaya_id": 1,
     "ar_name": "تــيـــت"
   },
   {
     "id": 7,
-    "post_code": "01007",
     "name": "Ksar Kaddour",
     "wilaya_id": 49,
     "ar_name": "قصر قدور"
   },
   {
     "id": 8,
-    "post_code": "01008",
     "name": "Tsabit",
     "wilaya_id": 1,
     "ar_name": "تسابيت"
   },
   {
     "id": 9,
-    "post_code": "01009",
     "name": "Timimoun",
     "wilaya_id": 49,
     "ar_name": "تيميمون"
   },
   {
     "id": 10,
-    "post_code": "01010",
     "name": "Ouled Saïd",
     "wilaya_id": 49,
     "ar_name": "أولاد سعيد"
   },
   {
     "id": 11,
-    "post_code": "01011",
     "name": "Zaouiet Kounta",
     "wilaya_id": 1,
     "ar_name": "زاوية كنتة"
   },
   {
     "id": 12,
-    "post_code": "01012",
     "name": "Aoulef",
     "wilaya_id": 1,
     "ar_name": "أولف"
   },
   {
     "id": 13,
-    "post_code": "01013",
     "name": "Tamekten",
     "wilaya_id": 1,
     "ar_name": null
   },
   {
     "id": 14,
-    "post_code": "01014",
     "name": "Tamantit",
     "wilaya_id": 1,
     "ar_name": null
   },
   {
     "id": 15,
-    "post_code": "01015",
     "name": "Fenoughil",
     "wilaya_id": 1,
     "ar_name": "فنوغيل"
   },
   {
     "id": 16,
-    "post_code": "01016",
     "name": "Tinerkouk",
     "wilaya_id": 49,
     "ar_name": "زاوية دباغ"
   },
   {
     "id": 17,
-    "post_code": "01017",
     "name": "Deldoul",
     "wilaya_id": 49,
     "ar_name": "دﻟﺪول"
   },
   {
     "id": 18,
-    "post_code": "01018",
     "name": "Sali",
     "wilaya_id": 1,
     "ar_name": "سالى"
   },
   {
     "id": 19,
-    "post_code": "01019",
     "name": "Akabli",
     "wilaya_id": 1,
     "ar_name": "أقبلي"
   },
   {
     "id": 20,
-    "post_code": "01020",
     "name": "Metarfa",
     "wilaya_id": 49,
     "ar_name": "المطارفة"
   },
   {
     "id": 21,
-    "post_code": "01021",
     "name": "Ouled Ahmed Tammi",
     "wilaya_id": 1,
     "ar_name": "أولاد أحمد تيمى"
   },
   {
     "id": 22,
-    "post_code": "01022",
     "name": "Bouda",
     "wilaya_id": 1,
     "ar_name": "بودة"
   },
   {
     "id": 23,
-    "post_code": "01023",
     "name": "Aougrout",
     "wilaya_id": 49,
     "ar_name": "أوقروت"
   },
   {
     "id": 24,
-    "post_code": "01024",
     "name": "Talmine",
     "wilaya_id": 49,
     "ar_name": ""
   },
   {
     "id": 25,
-    "post_code": "01025",
     "name": "Bordj Badji Mokhtar",
     "wilaya_id": 50,
     "ar_name": "برج باجي مختار"
   },
   {
     "id": 26,
-    "post_code": "01026",
     "name": "Sebaa",
     "wilaya_id": 1,
     "ar_name": null
   },
   {
     "id": 27,
-    "post_code": "01027",
     "name": "Ouled Aïssa",
     "wilaya_id": 49,
     "ar_name": "أولاد عيسى"
   },
   {
     "id": 28,
-    "post_code": "01028",
     "name": "Timiaouine",
     "wilaya_id": 50,
     "ar_name": "تيمياوين"
   },
   {
     "id": 29,
-    "post_code": "02001",
     "name": "Chlef",
     "wilaya_id": 2,
     "ar_name": "الشلف"
   },
   {
     "id": 30,
-    "post_code": "02002",
     "name": "Ténès",
     "wilaya_id": 2,
     "ar_name": "تنس"
   },
   {
     "id": 31,
-    "post_code": "02003",
     "name": "Bénairia",
     "wilaya_id": 2,
     "ar_name": "بنايرية"
   },
   {
     "id": 32,
-    "post_code": "02004",
     "name": "El Karimia",
     "wilaya_id": 2,
     "ar_name": "الكريمية"
   },
   {
     "id": 33,
-    "post_code": "02005",
     "name": "Tadjena",
     "wilaya_id": 2,
     "ar_name": null
   },
   {
     "id": 34,
-    "post_code": "02006",
     "name": "Taougrite",
     "wilaya_id": 2,
     "ar_name": "تاوقريت"
   },
   {
     "id": 35,
-    "post_code": "02007",
     "name": "Beni Haoua",
     "wilaya_id": 2,
     "ar_name": "بني حواء"
   },
   {
     "id": 36,
-    "post_code": "02008",
     "name": "Sobha",
     "wilaya_id": 2,
     "ar_name": "صبحة"
   },
   {
     "id": 37,
-    "post_code": "02009",
     "name": "Harchoun",
     "wilaya_id": 2,
     "ar_name": "حرشون"
   },
   {
     "id": 38,
-    "post_code": "02010",
     "name": "Ouled Fares",
     "wilaya_id": 2,
     "ar_name": "أولاد فارس"
   },
   {
     "id": 39,
-    "post_code": "02011",
     "name": "Sidi Akkacha",
     "wilaya_id": 2,
     "ar_name": null
   },
   {
     "id": 40,
-    "post_code": "02012",
     "name": "Boukadir",
     "wilaya_id": 2,
     "ar_name": "بوقدير"
   },
   {
     "id": 41,
-    "post_code": "02013",
     "name": "Beni Rached",
     "wilaya_id": 2,
     "ar_name": "بني راشد"
   },
   {
     "id": 42,
-    "post_code": "02014",
     "name": "Talassa",
     "wilaya_id": 2,
     "ar_name": "تلعصة"
   },
   {
     "id": 43,
-    "post_code": "02015",
     "name": "Harenfa",
     "wilaya_id": 2,
     "ar_name": null
   },
   {
     "id": 44,
-    "post_code": "02016",
     "name": "Oued Goussine",
     "wilaya_id": 2,
     "ar_name": "واد ڨوسين"
   },
   {
     "id": 45,
-    "post_code": "02017",
     "name": "Dahra",
     "wilaya_id": 2,
     "ar_name": "الظهرة"
   },
   {
     "id": 46,
-    "post_code": "02018",
     "name": "Ouled Abbes",
     "wilaya_id": 2,
     "ar_name": "أولاد عباس"
   },
   {
     "id": 47,
-    "post_code": "02019",
     "name": "Sendjas",
     "wilaya_id": 2,
     "ar_name": "سنجاس"
   },
   {
     "id": 48,
-    "post_code": "02020",
     "name": "Zeboudja",
     "wilaya_id": 2,
     "ar_name": "الزبوجة"
   },
   {
     "id": 49,
-    "post_code": "02021",
     "name": "Oued Sly",
     "wilaya_id": 2,
     "ar_name": "واد سلي"
   },
   {
     "id": 50,
-    "post_code": "02022",
     "name": "Abou El Hassan",
     "wilaya_id": 2,
     "ar_name": null
   },
   {
     "id": 51,
-    "post_code": "02023",
     "name": "El Marsa",
     "wilaya_id": 2,
     "ar_name": "المرصى"
   },
   {
     "id": 52,
-    "post_code": "02024",
     "name": "Chettia",
     "wilaya_id": 2,
     "ar_name": "الشطية"
   },
   {
     "id": 53,
-    "post_code": "02025",
     "name": "Sidi Abderahmane",
     "wilaya_id": 2,
     "ar_name": null
   },
   {
     "id": 54,
-    "post_code": "02026",
     "name": "Moussadek",
     "wilaya_id": 2,
     "ar_name": "مصدق"
   },
   {
     "id": 55,
-    "post_code": "02027",
     "name": "El Hadjadj",
     "wilaya_id": 2,
     "ar_name": "الحجاج"
   },
   {
     "id": 56,
-    "post_code": "02028",
     "name": "Labiod Medjadja",
     "wilaya_id": 2,
     "ar_name": "الأبيض مجاجة"
   },
   {
     "id": 57,
-    "post_code": "02029",
     "name": "Oued Fodda",
     "wilaya_id": 2,
     "ar_name": "واد الفضة"
   },
   {
     "id": 58,
-    "post_code": "02030",
     "name": "Ouled Ben Abdelkader",
     "wilaya_id": 2,
     "ar_name": "أولاد بن عبد القادر"
   },
   {
     "id": 59,
-    "post_code": "02031",
     "name": "Bouzeghaia",
     "wilaya_id": 2,
     "ar_name": null
   },
   {
     "id": 60,
-    "post_code": "02032",
     "name": "Aïn Merane",
     "wilaya_id": 2,
     "ar_name": "عين مران"
   },
   {
     "id": 61,
-    "post_code": "02033",
     "name": "Oum Drou",
     "wilaya_id": 2,
     "ar_name": "أم الذروع"
   },
   {
     "id": 62,
-    "post_code": "02034",
     "name": "Breira",
     "wilaya_id": 2,
     "ar_name": "بريرة"
   },
   {
     "id": 63,
-    "post_code": "02035",
     "name": "Beni Bouateb",
     "wilaya_id": 2,
     "ar_name": "بني بوعتاب"
   },
   {
     "id": 64,
-    "post_code": "03001",
     "name": "Laghouat",
     "wilaya_id": 3,
     "ar_name": "الأغواط"
   },
   {
     "id": 65,
-    "post_code": "03002",
     "name": "Ksar El Hirane",
     "wilaya_id": 3,
     "ar_name": "قصر الحيران"
   },
   {
     "id": 66,
-    "post_code": "03003",
     "name": "Bennasser Benchohra",
     "wilaya_id": 3,
     "ar_name": null
   },
   {
     "id": 67,
-    "post_code": "03004",
     "name": "Sidi Makhlouf",
     "wilaya_id": 3,
     "ar_name": "سيدي مخلوف"
   },
   {
     "id": 68,
-    "post_code": "03005",
     "name": "Hassi Delaa",
     "wilaya_id": 3,
     "ar_name": "حاسي دلاعة"
   },
   {
     "id": 69,
-    "post_code": "03006",
     "name": "Hassi R'Mel",
     "wilaya_id": 3,
     "ar_name": "حاسي الرمل"
   },
   {
     "id": 70,
-    "post_code": "03007",
     "name": "Aïn Madhi",
     "wilaya_id": 3,
     "ar_name": null
   },
   {
     "id": 71,
-    "post_code": "03008",
     "name": "Tadjemout",
     "wilaya_id": 3,
     "ar_name": null
   },
   {
     "id": 72,
-    "post_code": "03009",
     "name": "Kheneg",
     "wilaya_id": 3,
     "ar_name": null
   },
   {
     "id": 73,
-    "post_code": "03010",
     "name": "Gueltat Sidi Saad",
     "wilaya_id": 3,
     "ar_name": null
   },
   {
     "id": 74,
-    "post_code": "03011",
     "name": "Aïn Sidi Ali",
     "wilaya_id": 3,
     "ar_name": null
   },
   {
     "id": 75,
-    "post_code": "03012",
     "name": "Beidha",
     "wilaya_id": 3,
     "ar_name": null
   },
   {
     "id": 76,
-    "post_code": "03013",
     "name": "Brida",
     "wilaya_id": 3,
     "ar_name": null
   },
   {
     "id": 77,
-    "post_code": "03014",
     "name": "El Ghicha",
     "wilaya_id": 3,
     "ar_name": null
   },
   {
     "id": 78,
-    "post_code": "03015",
     "name": "Hadj Mechri",
     "wilaya_id": 3,
     "ar_name": "الحاج المشري"
   },
   {
     "id": 79,
-    "post_code": "03016",
     "name": "Sebgag",
     "wilaya_id": 3,
     "ar_name": null
   },
   {
     "id": 80,
-    "post_code": "03017",
     "name": "Taouiala",
     "wilaya_id": 3,
     "ar_name": "تاويالة"
   },
   {
     "id": 81,
-    "post_code": "03018",
     "name": "Tadjrouna",
     "wilaya_id": 3,
     "ar_name": "تاجرونة"
   },
   {
     "id": 82,
-    "post_code": "03019",
     "name": "Aflou",
     "wilaya_id": 3,
     "ar_name": null
   },
   {
     "id": 83,
-    "post_code": "03020",
     "name": "El Assafia",
     "wilaya_id": 3,
     "ar_name": "العسافية"
   },
   {
     "id": 84,
-    "post_code": "03021",
     "name": "Oued Morra",
     "wilaya_id": 3,
     "ar_name": null
   },
   {
     "id": 85,
-    "post_code": "03022",
     "name": "Oued M'Zi",
     "wilaya_id": 3,
     "ar_name": "وادي مزي"
   },
   {
     "id": 86,
-    "post_code": "03023",
     "name": "El Houaita",
     "wilaya_id": 3,
     "ar_name": null
   },
   {
     "id": 87,
-    "post_code": "03024",
     "name": "Sidi Bouzid",
     "wilaya_id": 3,
     "ar_name": null
   },
   {
     "id": 88,
-    "post_code": "04001",
     "name": "Oum El Bouaghi",
     "wilaya_id": 4,
     "ar_name": "أم البواقي"
   },
   {
     "id": 89,
-    "post_code": "04002",
     "name": "Aïn Beïda",
     "wilaya_id": 4,
     "ar_name": "عين البيضاء"
   },
   {
     "id": 90,
-    "post_code": "04003",
     "name": "Aïn M'lila",
     "wilaya_id": 4,
     "ar_name": "عين مليلة"
   },
   {
     "id": 91,
-    "post_code": "04004",
     "name": "Behir Chergui",
     "wilaya_id": 4,
     "ar_name": "بحير الشرڨي"
   },
   {
     "id": 92,
-    "post_code": "04005",
     "name": "El Amiria",
     "wilaya_id": 4,
     "ar_name": "العامرية"
   },
   {
     "id": 93,
-    "post_code": "04006",
     "name": "Sigus",
     "wilaya_id": 4,
     "ar_name": "سيقوس"
   },
   {
     "id": 94,
-    "post_code": "04007",
     "name": "El Belala",
     "wilaya_id": 4,
     "ar_name": "البلالة"
   },
   {
     "id": 95,
-    "post_code": "04008",
     "name": "Aïn Babouche",
     "wilaya_id": 4,
     "ar_name": "عين بابوش"
   },
   {
     "id": 96,
-    "post_code": "04009",
     "name": "Berriche",
     "wilaya_id": 4,
     "ar_name": "بريش"
   },
   {
     "id": 97,
-    "post_code": "04010",
     "name": "Ouled Hamla",
     "wilaya_id": 4,
     "ar_name": "أولاد حملة"
   },
   {
     "id": 98,
-    "post_code": "04011",
     "name": "Dhalaa",
     "wilaya_id": 4,
     "ar_name": null
   },
   {
     "id": 99,
-    "post_code": "04012",
     "name": "Aïn Kercha",
     "wilaya_id": 4,
     "ar_name": "عين كرشة"
   },
   {
     "id": 100,
-    "post_code": "04013",
     "name": "Hanchir Toumghani",
     "wilaya_id": 4,
     "ar_name": "هنشير تومغني"
   },
   {
     "id": 101,
-    "post_code": "04014",
     "name": "El Djazia",
     "wilaya_id": 4,
     "ar_name": "الجازيـــــــة"
   },
   {
     "id": 102,
-    "post_code": "04015",
     "name": "Aïn Diss",
     "wilaya_id": 4,
     "ar_name": "عين الديس"
   },
   {
     "id": 103,
-    "post_code": "04016",
     "name": "Fkirina",
     "wilaya_id": 4,
     "ar_name": "فكرينة"
   },
   {
     "id": 104,
-    "post_code": "04017",
     "name": "Souk Naamane",
     "wilaya_id": 4,
     "ar_name": "سوق نعمان"
   },
   {
     "id": 105,
-    "post_code": "04018",
     "name": "Zorg",
     "wilaya_id": 4,
     "ar_name": "الزرڨ"
   },
   {
     "id": 106,
-    "post_code": "04019",
     "name": "El Fedjoudj Boughrara Saoudi",
     "wilaya_id": 4,
     "ar_name": "الفجوج بوغرارة سعودى"
   },
   {
     "id": 107,
-    "post_code": "04020",
     "name": "Ouled Zouaï",
     "wilaya_id": 4,
     "ar_name": "أولاد زواي"
   },
   {
     "id": 108,
-    "post_code": "04021",
     "name": "Bir Chouhada",
     "wilaya_id": 4,
     "ar_name": "بئر الشهداء"
   },
   {
     "id": 109,
-    "post_code": "04022",
     "name": "Ksar Sbahi",
     "wilaya_id": 4,
     "ar_name": "قصر صباحي"
   },
   {
     "id": 110,
-    "post_code": "04023",
     "name": "Oued Nini",
     "wilaya_id": 4,
     "ar_name": "وادي نيني"
   },
   {
     "id": 111,
-    "post_code": "04024",
     "name": "Meskiana",
     "wilaya_id": 4,
     "ar_name": "مسكيانة"
   },
   {
     "id": 112,
-    "post_code": "04025",
     "name": "Aïn Fakroun",
     "wilaya_id": 4,
     "ar_name": null
   },
   {
     "id": 113,
-    "post_code": "04026",
     "name": "Rahia",
     "wilaya_id": 4,
     "ar_name": "الراحية"
   },
   {
     "id": 114,
-    "post_code": "04027",
     "name": "Aïn Zitoun",
     "wilaya_id": 4,
     "ar_name": "عين الزيتون"
   },
   {
     "id": 115,
-    "post_code": "04028",
     "name": "Ouled Gacem",
     "wilaya_id": 4,
     "ar_name": "أولاد ڨاسم"
   },
   {
     "id": 116,
-    "post_code": "04029",
     "name": "El Harmilia",
     "wilaya_id": 4,
     "ar_name": "الحرملية"
   },
   {
     "id": 117,
-    "post_code": "05001",
     "name": "Batna",
     "wilaya_id": 5,
     "ar_name": "باتنة"
   },
   {
     "id": 118,
-    "post_code": "05002",
     "name": "Ghassira",
     "wilaya_id": 5,
     "ar_name": "غسيرة"
   },
   {
     "id": 119,
-    "post_code": "05003",
     "name": "M'doukel",
     "wilaya_id": 5,
     "ar_name": "أمدوكال"
   },
   {
     "id": 120,
-    "post_code": "05004",
     "name": "Menaa",
     "wilaya_id": 5,
     "ar_name": "منعة"
   },
   {
     "id": 121,
-    "post_code": "05005",
     "name": "Seriana",
     "wilaya_id": 5,
     "ar_name": "سريانة"
   },
   {
     "id": 122,
-    "post_code": "05006",
     "name": "Maafa",
     "wilaya_id": 5,
     "ar_name": "معافة"
   },
   {
     "id": 123,
-    "post_code": "05007",
     "name": "El Madher",
     "wilaya_id": 5,
     "ar_name": null
   },
   {
     "id": 124,
-    "post_code": "05008",
     "name": "Taxlent",
     "wilaya_id": 5,
     "ar_name": "تاكسلانت"
   },
   {
     "id": 125,
-    "post_code": "05009",
     "name": "N'Gaous",
     "wilaya_id": 5,
     "ar_name": null
   },
   {
     "id": 126,
-    "post_code": "05010",
     "name": "Guigba",
     "wilaya_id": 5,
     "ar_name": "قيقبة"
   },
   {
     "id": 127,
-    "post_code": "05011",
     "name": "Inoughissen",
     "wilaya_id": 5,
     "ar_name": "إينوغيسن"
   },
   {
     "id": 128,
-    "post_code": "05012",
     "name": "Ouyoun El Assafir",
     "wilaya_id": 5,
     "ar_name": "عيون العصافير"
   },
   {
     "id": 129,
-    "post_code": "05013",
     "name": "Djerma",
     "wilaya_id": 5,
     "ar_name": null
   },
   {
     "id": 130,
-    "post_code": "05014",
     "name": "Bitam",
     "wilaya_id": 5,
     "ar_name": null
   },
   {
     "id": 131,
-    "post_code": "05015",
     "name": "Merouana",
     "wilaya_id": 5,
     "ar_name": "مروانة"
   },
   {
     "id": 132,
-    "post_code": "05016",
     "name": "Arris",
     "wilaya_id": 5,
     "ar_name": "اريس"
   },
   {
     "id": 133,
-    "post_code": "05017",
     "name": "Kimmel",
     "wilaya_id": 5,
     "ar_name": "كيمل"
   },
   {
     "id": 134,
-    "post_code": "05018",
     "name": "Tigherghar",
     "wilaya_id": 5,
     "ar_name": "تيغرغار"
   },
   {
     "id": 135,
-    "post_code": "05019",
     "name": "Aïn Djasser",
     "wilaya_id": 5,
     "ar_name": "عين جاسر"
   },
   {
     "id": 136,
-    "post_code": "05020",
     "name": "Ouled Sellam",
     "wilaya_id": 5,
     "ar_name": null
   },
   {
     "id": 137,
-    "post_code": "05021",
     "name": "Tighanimine",
     "wilaya_id": 5,
     "ar_name": "تيغانمين"
   },
   {
     "id": 138,
-    "post_code": "05022",
     "name": "Aïn Yagout",
     "wilaya_id": 5,
     "ar_name": "عين ياقوت"
   },
   {
     "id": 139,
-    "post_code": "05023",
     "name": "Fesdis",
     "wilaya_id": 5,
     "ar_name": "فسديس"
   },
   {
     "id": 140,
-    "post_code": "05024",
     "name": "Sefiane",
     "wilaya_id": 5,
     "ar_name": "سفيان"
   },
   {
     "id": 141,
-    "post_code": "05025",
     "name": "Rahbat",
     "wilaya_id": 5,
     "ar_name": "الرحبات"
   },
   {
     "id": 142,
-    "post_code": "05026",
     "name": "Teniet El Abed",
     "wilaya_id": 5,
     "ar_name": "نية العابد"
   },
   {
     "id": 143,
-    "post_code": "05027",
     "name": "Lemsane",
     "wilaya_id": 5,
     "ar_name": "لمسان"
   },
   {
     "id": 144,
-    "post_code": "05028",
     "name": "Ksar Bellezma",
     "wilaya_id": 5,
     "ar_name": null
   },
   {
     "id": 145,
-    "post_code": "05029",
     "name": "Seggana",
     "wilaya_id": 5,
     "ar_name": null
   },
   {
     "id": 146,
-    "post_code": "05030",
     "name": "Ichmoul",
     "wilaya_id": 5,
     "ar_name": "ايشمول"
   },
   {
     "id": 147,
-    "post_code": "05031",
     "name": "Foum Toub",
     "wilaya_id": 5,
     "ar_name": "فم الطوب"
   },
   {
     "id": 148,
-    "post_code": "05032",
     "name": "Ben Foudhala El Hakania",
     "wilaya_id": 5,
     "ar_name": null
   },
   {
     "id": 149,
-    "post_code": "05033",
     "name": "Oued El Ma",
     "wilaya_id": 5,
     "ar_name": "واد الماء"
   },
   {
     "id": 150,
-    "post_code": "05034",
     "name": "T'Kout",
     "wilaya_id": 5,
     "ar_name": null
   },
   {
     "id": 151,
-    "post_code": "05035",
     "name": "Bouzina",
     "wilaya_id": 5,
     "ar_name": "بوزينة"
   },
   {
     "id": 152,
-    "post_code": "05036",
     "name": "Chemora",
     "wilaya_id": 5,
     "ar_name": "الشمرة"
   },
   {
     "id": 153,
-    "post_code": "05037",
     "name": "Oued Chaaba",
     "wilaya_id": 5,
     "ar_name": "واد الشعبة"
   },
   {
     "id": 154,
-    "post_code": "05038",
     "name": "Talkhamt",
     "wilaya_id": 5,
     "ar_name": "تالخمت"
   },
   {
     "id": 155,
-    "post_code": "05039",
     "name": "Gosbat",
     "wilaya_id": 5,
     "ar_name": "القصبات"
   },
   {
     "id": 156,
-    "post_code": "05040",
     "name": "Ouled Aouf",
     "wilaya_id": 5,
     "ar_name": "أولاد عوف"
   },
   {
     "id": 157,
-    "post_code": "05041",
     "name": "Boumagueur",
     "wilaya_id": 5,
     "ar_name": "بــومقر"
   },
   {
     "id": 158,
-    "post_code": "05042",
     "name": "Barika",
     "wilaya_id": 5,
     "ar_name": null
   },
   {
     "id": 159,
-    "post_code": "05043",
     "name": "Djezar",
     "wilaya_id": 5,
     "ar_name": null
   },
   {
     "id": 160,
-    "post_code": "05044",
     "name": "Timgad",
     "wilaya_id": 5,
     "ar_name": "تيمقاد"
   },
   {
     "id": 161,
-    "post_code": "05045",
     "name": "Aïn Touta",
     "wilaya_id": 5,
     "ar_name": "عين التوتة"
   },
   {
     "id": 162,
-    "post_code": "05046",
     "name": "Hidoussa",
     "wilaya_id": 5,
     "ar_name": "حيدوسة"
   },
   {
     "id": 163,
-    "post_code": "05047",
     "name": "Tazoult",
     "wilaya_id": 5,
     "ar_name": "تازولت"
   },
   {
     "id": 164,
-    "post_code": "05048",
     "name": "Oued Taga",
     "wilaya_id": 5,
     "ar_name": "وادي الطاقة"
   },
   {
     "id": 165,
-    "post_code": "05049",
     "name": "Ouled Fadel",
     "wilaya_id": 5,
     "ar_name": "أولاد فاضل"
   },
   {
     "id": 166,
-    "post_code": "05050",
     "name": "Tilatou",
     "wilaya_id": 5,
     "ar_name": "تيلاطو"
   },
   {
     "id": 167,
-    "post_code": "05051",
     "name": "Ras El Aioun",
     "wilaya_id": 5,
     "ar_name": "رأس العيون"
   },
   {
     "id": 168,
-    "post_code": "05052",
     "name": "Chir",
     "wilaya_id": 5,
     "ar_name": "شير"
   },
   {
     "id": 169,
-    "post_code": "05053",
     "name": "Ouled Si Slimane",
     "wilaya_id": 5,
     "ar_name": "أولاد سي سليمان"
   },
   {
     "id": 170,
-    "post_code": "05054",
     "name": "Zanat El Beida",
     "wilaya_id": 5,
     "ar_name": "زانة البيضاء"
   },
   {
     "id": 171,
-    "post_code": "05055",
     "name": "Abdelkader Azil",
     "wilaya_id": 5,
     "ar_name": null
   },
   {
     "id": 172,
-    "post_code": "05056",
     "name": "Ouled Ammar",
     "wilaya_id": 5,
     "ar_name": null
   },
   {
     "id": 173,
-    "post_code": "05057",
     "name": "El Hassi",
     "wilaya_id": 5,
     "ar_name": "الحاسي"
   },
   {
     "id": 174,
-    "post_code": "05058",
     "name": "Lazrou",
     "wilaya_id": 5,
     "ar_name": "لازرو"
   },
   {
     "id": 175,
-    "post_code": "05059",
     "name": "Boumia (Batna)",
     "wilaya_id": 5,
     "ar_name": null
   },
   {
     "id": 176,
-    "post_code": "05060",
     "name": "Boulhilat",
     "wilaya_id": 5,
     "ar_name": "بولهيلات"
   },
   {
     "id": 177,
-    "post_code": "05061",
     "name": "Larbaâ",
     "wilaya_id": 5,
     "ar_name": "الاربعاء"
   },
   {
     "id": 178,
-    "post_code": "06001",
     "name": "Béjaïa",
     "wilaya_id": 6,
     "ar_name": "بجاية"
   },
   {
     "id": 179,
-    "post_code": "06002",
     "name": "Amizour",
     "wilaya_id": 6,
     "ar_name": "اميزور"
   },
   {
     "id": 180,
-    "post_code": "06003",
     "name": "Ferraoun",
     "wilaya_id": 6,
     "ar_name": "فرعون"
   },
   {
     "id": 181,
-    "post_code": "06004",
     "name": "Taourirt Ighil",
     "wilaya_id": 6,
     "ar_name": "تاوريرت اغيل"
   },
   {
     "id": 182,
-    "post_code": "06005",
     "name": "Chellata",
     "wilaya_id": 6,
     "ar_name": null
   },
   {
     "id": 183,
-    "post_code": "06006",
     "name": "Tamokra",
     "wilaya_id": 6,
     "ar_name": "تامقرة"
   },
   {
     "id": 184,
-    "post_code": "06007",
     "name": "Timezrit",
     "wilaya_id": 6,
     "ar_name": null
   },
   {
     "id": 185,
-    "post_code": "06008",
     "name": "Souk El Ténine",
     "wilaya_id": 6,
     "ar_name": null
   },
   {
     "id": 186,
-    "post_code": "06009",
     "name": "M'cisna",
     "wilaya_id": 6,
     "ar_name": "مسيسنة"
   },
   {
     "id": 187,
-    "post_code": "06010",
     "name": "Tinabdher",
     "wilaya_id": 6,
     "ar_name": null
   },
   {
     "id": 188,
-    "post_code": "06011",
     "name": "Tichy",
     "wilaya_id": 6,
     "ar_name": null
   },
   {
     "id": 189,
-    "post_code": "06012",
     "name": "Semaoun",
     "wilaya_id": 6,
     "ar_name": "سمعون"
   },
   {
     "id": 190,
-    "post_code": "06013",
     "name": "Kendira",
     "wilaya_id": 6,
     "ar_name": "كنديرة"
   },
   {
     "id": 191,
-    "post_code": "06014",
     "name": "Tifra",
     "wilaya_id": 6,
     "ar_name": "تيفرة"
   },
   {
     "id": 192,
-    "post_code": "06015",
     "name": "Ighram",
     "wilaya_id": 6,
     "ar_name": "إغرم"
   },
   {
     "id": 193,
-    "post_code": "06016",
     "name": "Amalou",
     "wilaya_id": 6,
     "ar_name": "امالو"
   },
   {
     "id": 194,
-    "post_code": "06017",
     "name": "Ighil Ali",
     "wilaya_id": 6,
     "ar_name": "إغيل على"
   },
   {
     "id": 195,
-    "post_code": "06018",
     "name": "Fenaïa Ilmaten",
     "wilaya_id": 6,
     "ar_name": null
   },
   {
     "id": 196,
-    "post_code": "06019",
     "name": "Toudja",
     "wilaya_id": 6,
     "ar_name": "توجة"
   },
   {
     "id": 197,
-    "post_code": "06020",
     "name": "Darguina",
     "wilaya_id": 6,
     "ar_name": "درقينة"
   },
   {
     "id": 198,
-    "post_code": "06021",
     "name": "Sidi Ayad",
     "wilaya_id": 6,
     "ar_name": "سيدي عياد"
   },
   {
     "id": 199,
-    "post_code": "06022",
     "name": "Aokas",
     "wilaya_id": 6,
     "ar_name": "أوقاس"
   },
   {
     "id": 200,
-    "post_code": "06023",
     "name": "Ait Djellil",
     "wilaya_id": 6,
     "ar_name": "آيث جليل"
   },
   {
     "id": 201,
-    "post_code": "06024",
     "name": "Adekar",
     "wilaya_id": 6,
     "ar_name": "آدكار"
   },
   {
     "id": 202,
-    "post_code": "06025",
     "name": "Akbou",
     "wilaya_id": 6,
     "ar_name": "أقبو"
   },
   {
     "id": 203,
-    "post_code": "06026",
     "name": "Seddouk",
     "wilaya_id": 6,
     "ar_name": "صدوق"
   },
   {
     "id": 204,
-    "post_code": "06027",
     "name": "Tazmalt",
     "wilaya_id": 6,
     "ar_name": "تازمالت"
   },
   {
     "id": 205,
-    "post_code": "06028",
     "name": "Aït R'zine",
     "wilaya_id": 6,
     "ar_name": "آيت أرزين"
   },
   {
     "id": 206,
-    "post_code": "06029",
     "name": "Chemini",
     "wilaya_id": 6,
     "ar_name": "شميني"
   },
   {
     "id": 207,
-    "post_code": "06030",
     "name": "Souk Oufella",
     "wilaya_id": 6,
     "ar_name": "سوق أوفلة"
   },
   {
     "id": 208,
-    "post_code": "06031",
     "name": "Taskriout",
     "wilaya_id": 6,
     "ar_name": "تاسقريوت"
   },
   {
     "id": 209,
-    "post_code": "06032",
     "name": "Tibane",
     "wilaya_id": 6,
     "ar_name": "طيبان"
   },
   {
     "id": 210,
-    "post_code": "06033",
     "name": "Tala Hamza",
     "wilaya_id": 6,
     "ar_name": "ثالة حمزة"
   },
   {
     "id": 211,
-    "post_code": "06034",
     "name": "Barbacha",
     "wilaya_id": 6,
     "ar_name": "برباشة"
   },
   {
     "id": 212,
-    "post_code": "06035",
     "name": "Aït Ksila",
     "wilaya_id": 6,
     "ar_name": null
   },
   {
     "id": 213,
-    "post_code": "06036",
     "name": "Ouzellaguen",
     "wilaya_id": 6,
     "ar_name": null
   },
   {
     "id": 214,
-    "post_code": "06037",
     "name": "Bouhamza",
     "wilaya_id": 6,
     "ar_name": "بوحمزة"
   },
   {
     "id": 215,
-    "post_code": "06038",
     "name": "Aït Mellikeche",
     "wilaya_id": 6,
     "ar_name": null
   },
   {
     "id": 216,
-    "post_code": "06039",
     "name": "Sidi Aïch",
     "wilaya_id": 6,
     "ar_name": "سيدي عيش"
   },
   {
     "id": 217,
-    "post_code": "06040",
     "name": "El Kseur",
     "wilaya_id": 6,
     "ar_name": "القصر"
   },
   {
     "id": 218,
-    "post_code": "06041",
     "name": "Melbou",
     "wilaya_id": 6,
     "ar_name": "ملبو"
   },
   {
     "id": 219,
-    "post_code": "06042",
     "name": "Akfadou",
     "wilaya_id": 6,
     "ar_name": "اكفادو"
   },
   {
     "id": 220,
-    "post_code": "06043",
     "name": "Leflaye",
     "wilaya_id": 6,
     "ar_name": "لفلاى"
   },
   {
     "id": 221,
-    "post_code": "06044",
     "name": "Kherrata",
     "wilaya_id": 6,
     "ar_name": "خراطة"
   },
   {
     "id": 222,
-    "post_code": "06045",
     "name": "Draâ El Kaïd",
     "wilaya_id": 6,
     "ar_name": null
   },
   {
     "id": 223,
-    "post_code": "06046",
     "name": "Tamridjet",
     "wilaya_id": 6,
     "ar_name": "تامريجت"
   },
   {
     "id": 224,
-    "post_code": "06047",
     "name": "Aït Smail",
     "wilaya_id": 6,
     "ar_name": "آيت سماعيل"
   },
   {
     "id": 225,
-    "post_code": "06048",
     "name": "Boukhelifa",
     "wilaya_id": 6,
     "ar_name": "بوخليفة"
   },
   {
     "id": 226,
-    "post_code": "06049",
     "name": "Tizi N'Berber",
     "wilaya_id": 6,
     "ar_name": "تيزى نبربر"
   },
   {
     "id": 227,
-    "post_code": "06050",
     "name": "Aït Maouche",
     "wilaya_id": 6,
     "ar_name": null
   },
   {
     "id": 228,
-    "post_code": "06051",
     "name": "Oued Ghir",
     "wilaya_id": 6,
     "ar_name": "وادي غير"
   },
   {
     "id": 229,
-    "post_code": "06052",
     "name": "Boudjellil",
     "wilaya_id": 6,
     "ar_name": "بوجليل"
   },
   {
     "id": 230,
-    "post_code": "07001",
     "name": "Biskra",
     "wilaya_id": 7,
     "ar_name": "بسكرة"
   },
   {
     "id": 231,
-    "post_code": "07002",
     "name": "Oumache",
     "wilaya_id": 7,
     "ar_name": "أوماش"
   },
   {
     "id": 232,
-    "post_code": "07003",
     "name": "Branis",
     "wilaya_id": 7,
     "ar_name": null
   },
   {
     "id": 233,
-    "post_code": "07004",
     "name": "Chetma",
     "wilaya_id": 7,
     "ar_name": "شتمة"
   },
   {
     "id": 234,
-    "post_code": "07005",
     "name": "Ouled Djellal",
     "wilaya_id": 51,
     "ar_name": "أولاد جلال"
   },
   {
     "id": 235,
-    "post_code": "07006",
     "name": "Ras El Miaad",
     "wilaya_id": 51,
     "ar_name": "راس الميعاد"
   },
   {
     "id": 236,
-    "post_code": "07007",
     "name": "Besbes",
     "wilaya_id": 51,
     "ar_name": "البسباس"
   },
   {
     "id": 237,
-    "post_code": "07008",
     "name": "Sidi Khaled",
     "wilaya_id": 51,
     "ar_name": "سيدي خالد"
   },
   {
     "id": 238,
-    "post_code": "07009",
     "name": "Doucen",
     "wilaya_id": 51,
     "ar_name": "الدوسن"
   },
   {
     "id": 239,
-    "post_code": "07010",
     "name": "Ech Chaïba",
     "wilaya_id": 51,
     "ar_name": null
   },
   {
     "id": 240,
-    "post_code": "07011",
     "name": "Sidi Okba",
     "wilaya_id": 7,
     "ar_name": "سيدي عقبة"
   },
   {
     "id": 241,
-    "post_code": "07012",
     "name": "M'Chouneche",
     "wilaya_id": 7,
     "ar_name": null
   },
   {
     "id": 242,
-    "post_code": "07013",
     "name": "El Haouch",
     "wilaya_id": 7,
     "ar_name": "الحوش"
   },
   {
     "id": 243,
-    "post_code": "07014",
     "name": "Aïn Naga",
     "wilaya_id": 7,
     "ar_name": "عين الناقة"
   },
   {
     "id": 244,
-    "post_code": "07015",
     "name": "Zeribet El Oued",
     "wilaya_id": 7,
     "ar_name": "زريبة الوادي"
   },
   {
     "id": 245,
-    "post_code": "07016",
     "name": "El Feidh",
     "wilaya_id": 7,
     "ar_name": "الفيض"
   },
   {
     "id": 246,
-    "post_code": "07017",
     "name": "El Kantara",
     "wilaya_id": 7,
     "ar_name": null
   },
   {
     "id": 247,
-    "post_code": "07018",
     "name": "Aïn Zaatout",
     "wilaya_id": 7,
     "ar_name": null
   },
   {
     "id": 248,
-    "post_code": "07019",
     "name": "El Outaya",
     "wilaya_id": 7,
     "ar_name": null
   },
   {
     "id": 249,
-    "post_code": "07020",
     "name": "Djemorah",
     "wilaya_id": 7,
     "ar_name": "جمورة"
   },
   {
     "id": 250,
-    "post_code": "07021",
     "name": "Tolga",
     "wilaya_id": 7,
     "ar_name": "طولقة"
   },
   {
     "id": 251,
-    "post_code": "07022",
     "name": "Lioua",
     "wilaya_id": 7,
     "ar_name": "لواء"
   },
   {
     "id": 252,
-    "post_code": "07023",
     "name": "Lichana",
     "wilaya_id": 7,
     "ar_name": "لشانة"
   },
   {
     "id": 253,
-    "post_code": "07024",
     "name": "Ourlal",
     "wilaya_id": 7,
     "ar_name": "أورلال"
   },
   {
     "id": 254,
-    "post_code": "07025",
     "name": "M'Lili",
     "wilaya_id": 7,
     "ar_name": "مليلي"
   },
   {
     "id": 255,
-    "post_code": "07026",
     "name": "Foughala",
     "wilaya_id": 7,
     "ar_name": "فوغالة"
   },
   {
     "id": 256,
-    "post_code": "07027",
     "name": "Bordj Ben Azzouz",
     "wilaya_id": 7,
     "ar_name": "برج بن عزوز"
   },
   {
     "id": 257,
-    "post_code": "07028",
     "name": "El Mizaraa",
     "wilaya_id": 7,
     "ar_name": null
   },
   {
     "id": 258,
-    "post_code": "07029",
     "name": "Bouchagroune",
     "wilaya_id": 7,
     "ar_name": null
   },
   {
     "id": 259,
-    "post_code": "07030",
     "name": "Mekhadma",
     "wilaya_id": 7,
     "ar_name": "مخادمة"
   },
   {
     "id": 260,
-    "post_code": "07031",
     "name": "El Ghrous",
     "wilaya_id": 7,
     "ar_name": "الغروس"
   },
   {
     "id": 261,
-    "post_code": "07032",
     "name": "El Hadjeb",
     "wilaya_id": 7,
     "ar_name": null
   },
   {
     "id": 262,
-    "post_code": "07033",
     "name": "Khenguet Sidi Nadji",
     "wilaya_id": 7,
     "ar_name": null
   },
   {
     "id": 263,
-    "post_code": "08001",
     "name": "Béchar",
     "wilaya_id": 8,
     "ar_name": "بشار"
   },
   {
     "id": 264,
-    "post_code": "08002",
     "name": "Erg Ferradj",
     "wilaya_id": 8,
     "ar_name": "عرق فراج"
   },
   {
     "id": 265,
-    "post_code": "08003",
     "name": "Ouled Khoudir",
     "wilaya_id": 52,
     "ar_name": "أولاد خدير"
   },
   {
     "id": 266,
-    "post_code": "08004",
     "name": "Meridja",
     "wilaya_id": 8,
     "ar_name": "مريجة"
   },
   {
     "id": 267,
-    "post_code": "08005",
     "name": "Timoudi",
     "wilaya_id": 52,
     "ar_name": "تيمودى"
   },
   {
     "id": 268,
-    "post_code": "08006",
     "name": "Lahmar",
     "wilaya_id": 8,
     "ar_name": "لحمر"
   },
   {
     "id": 269,
-    "post_code": "08007",
     "name": "Béni Abbès",
     "wilaya_id": 52,
     "ar_name": "بني عباس"
   },
   {
     "id": 270,
-    "post_code": "08008",
     "name": "Beni Ikhlef",
     "wilaya_id": 52,
     "ar_name": "بني يخلف"
   },
   {
     "id": 271,
-    "post_code": "08009",
     "name": "Mechraa Houari Boumedienne",
     "wilaya_id": 8,
     "ar_name": "مشرع ھوارى بومدين"
   },
   {
     "id": 272,
-    "post_code": "08010",
     "name": "Kenadsa",
     "wilaya_id": 8,
     "ar_name": null
   },
   {
     "id": 273,
-    "post_code": "08011",
     "name": "Igli",
     "wilaya_id": 52,
     "ar_name": "إقلي"
   },
   {
     "id": 274,
-    "post_code": "08012",
     "name": "Tabelbala",
     "wilaya_id": 52,
     "ar_name": "تبلبلة"
   },
   {
     "id": 275,
-    "post_code": "08013",
     "name": "Taghit",
     "wilaya_id": 8,
     "ar_name": "تــــاغـيــث"
   },
   {
     "id": 276,
-    "post_code": "08014",
     "name": "El Ouata",
     "wilaya_id": 52,
     "ar_name": "الوطى"
   },
   {
     "id": 277,
-    "post_code": "08015",
     "name": "Boukais",
     "wilaya_id": 8,
     "ar_name": "بوكايس"
   },
   {
     "id": 278,
-    "post_code": "08016",
     "name": "Mougheul",
     "wilaya_id": 8,
     "ar_name": null
   },
   {
     "id": 279,
-    "post_code": "08017",
     "name": "Abadla",
     "wilaya_id": 8,
     "ar_name": "العبادلة"
   },
   {
     "id": 280,
-    "post_code": "08018",
     "name": "Kerzaz",
     "wilaya_id": 52,
     "ar_name": "كرزاز"
   },
   {
     "id": 281,
-    "post_code": "08019",
     "name": "Ksabi",
     "wilaya_id": 52,
     "ar_name": "قصابى"
   },
   {
     "id": 282,
-    "post_code": "08020",
     "name": "Tamtert",
     "wilaya_id": 52,
     "ar_name": "تامترت"
   },
   {
     "id": 283,
-    "post_code": "08021",
     "name": "Beni Ounif",
     "wilaya_id": 8,
     "ar_name": "بني ونيف"
   },
   {
     "id": 284,
-    "post_code": "09001",
     "name": "Blida",
     "wilaya_id": 9,
     "ar_name": "البليدة‎"
   },
   {
     "id": 285,
-    "post_code": "09002",
     "name": "Chebli",
     "wilaya_id": 9,
     "ar_name": "الشبلي"
   },
   {
     "id": 286,
-    "post_code": "09003",
     "name": "Bouinan",
     "wilaya_id": 9,
     "ar_name": "بوعينان"
   },
   {
     "id": 287,
-    "post_code": "09004",
     "name": "Oued Alleug",
     "wilaya_id": 9,
     "ar_name": null
   },
   {
     "id": 288,
-    "post_code": "09007",
     "name": "Ouled Yaïch",
     "wilaya_id": 9,
     "ar_name": "اولاد يعيش"
   },
   {
     "id": 289,
-    "post_code": "09008",
     "name": "Chréa",
     "wilaya_id": 9,
     "ar_name": "الشريعة"
   },
   {
     "id": 290,
-    "post_code": "09010",
     "name": "El Affroun",
     "wilaya_id": 9,
     "ar_name": "العفرون"
   },
   {
     "id": 291,
-    "post_code": "09011",
     "name": "Chiffa",
     "wilaya_id": 9,
     "ar_name": "الشفة"
   },
   {
     "id": 292,
-    "post_code": "09012",
     "name": "Hammam Melouane",
     "wilaya_id": 9,
     "ar_name": "حمام ملوان"
   },
   {
     "id": 293,
-    "post_code": "09013",
     "name": "Benkhelil",
     "wilaya_id": 9,
     "ar_name": null
   },
   {
     "id": 294,
-    "post_code": "09014",
     "name": "Soumaa",
     "wilaya_id": 9,
     "ar_name": "صومعة"
   },
   {
     "id": 295,
-    "post_code": "09016",
     "name": "Mouzaia",
     "wilaya_id": 9,
     "ar_name": "موزاية"
   },
   {
     "id": 296,
-    "post_code": "09017",
     "name": "Souhane",
     "wilaya_id": 9,
     "ar_name": "صوحان"
   },
   {
     "id": 297,
-    "post_code": "09018",
     "name": "Meftah",
     "wilaya_id": 9,
     "ar_name": "مفتاح"
   },
   {
     "id": 298,
-    "post_code": "09019",
     "name": "Ouled Slama",
     "wilaya_id": 9,
     "ar_name": null
   },
   {
     "id": 299,
-    "post_code": "09020",
     "name": "Boufarik",
     "wilaya_id": 9,
     "ar_name": "بوفاريك"
   },
   {
     "id": 300,
-    "post_code": "09021",
     "name": "Larbaa",
     "wilaya_id": 9,
     "ar_name": "الاربعاء"
   },
   {
     "id": 301,
-    "post_code": "09022",
     "name": "Oued Djer",
     "wilaya_id": 9,
     "ar_name": "واد جر"
   },
   {
     "id": 302,
-    "post_code": "09023",
     "name": "Beni Tamou",
     "wilaya_id": 9,
     "ar_name": "بني تامو"
   },
   {
     "id": 303,
-    "post_code": "09024",
     "name": "Bouarfa",
     "wilaya_id": 9,
     "ar_name": "بوعرفة"
   },
   {
     "id": 304,
-    "post_code": "09025",
     "name": "Beni Mered",
     "wilaya_id": 9,
     "ar_name": "بني مراد"
   },
   {
     "id": 305,
-    "post_code": "09026",
     "name": "Bougara",
     "wilaya_id": 9,
     "ar_name": "بوڨرة"
   },
   {
     "id": 306,
-    "post_code": "09027",
     "name": "Guerouaou",
     "wilaya_id": 9,
     "ar_name": null
   },
   {
     "id": 307,
-    "post_code": "09028",
     "name": "Aïn Romana",
     "wilaya_id": 9,
     "ar_name": "عين الرمانة"
   },
   {
     "id": 308,
-    "post_code": "09029",
     "name": "Djebabra",
     "wilaya_id": 9,
     "ar_name": "جبابرة"
   },
   {
     "id": 309,
-    "post_code": "10001",
     "name": "Bouira",
     "wilaya_id": 10,
     "ar_name": "البويرة"
   },
   {
     "id": 310,
-    "post_code": "10002",
     "name": "El Asnam",
     "wilaya_id": 10,
     "ar_name": "الأصنام"
   },
   {
     "id": 311,
-    "post_code": "10003",
     "name": "Guerrouma",
     "wilaya_id": 10,
     "ar_name": "قرومة"
   },
   {
     "id": 312,
-    "post_code": "10004",
     "name": "Beni Khellad",
     "wilaya_id": 13,
     "ar_name": null
   },
   {
     "id": 313,
-    "post_code": "10005",
     "name": "Kadiria",
     "wilaya_id": 10,
     "ar_name": "قادرية"
   },
   {
     "id": 314,
-    "post_code": "10006",
     "name": "Hanif",
     "wilaya_id": 10,
     "ar_name": "احنيف"
   },
   {
     "id": 315,
-    "post_code": "10007",
     "name": "Dirrah",
     "wilaya_id": 10,
     "ar_name": null
   },
   {
     "id": 316,
-    "post_code": "10008",
     "name": "Aït Laziz",
     "wilaya_id": 10,
     "ar_name": null
   },
   {
     "id": 317,
-    "post_code": "10009",
     "name": "Taghzout",
     "wilaya_id": 10,
     "ar_name": "تاغزوت"
   },
   {
     "id": 318,
-    "post_code": "10010",
     "name": "Raouraoua",
     "wilaya_id": 10,
     "ar_name": "الروراوة"
   },
   {
     "id": 319,
-    "post_code": "10011",
     "name": "Mezdour",
     "wilaya_id": 10,
     "ar_name": "مسدور"
   },
   {
     "id": 320,
-    "post_code": "10012",
     "name": "Haizer",
     "wilaya_id": 10,
     "ar_name": "حيزر"
   },
   {
     "id": 321,
-    "post_code": "10013",
     "name": "Lakhdaria",
     "wilaya_id": 10,
     "ar_name": "الأخضرية"
   },
   {
     "id": 322,
-    "post_code": "10014",
     "name": "M'Chedallah",
     "wilaya_id": 10,
     "ar_name": null
   },
   {
     "id": 323,
-    "post_code": "10015",
     "name": "El Hachimia",
     "wilaya_id": 10,
     "ar_name": "الھاشمية"
   },
   {
     "id": 324,
-    "post_code": "10016",
     "name": "Aomar",
     "wilaya_id": 10,
     "ar_name": "أعمر"
   },
   {
     "id": 325,
-    "post_code": "10017",
     "name": "Chorfa",
     "wilaya_id": 10,
     "ar_name": "الشرفاء"
   },
   {
     "id": 326,
-    "post_code": "10018",
     "name": "Bordj Okhriss",
     "wilaya_id": 10,
     "ar_name": null
   },
   {
     "id": 327,
-    "post_code": "10019",
     "name": "El Adjiba",
     "wilaya_id": 10,
     "ar_name": "العجيبة"
   },
   {
     "id": 328,
-    "post_code": "10020",
     "name": "El Hakimia",
     "wilaya_id": 10,
     "ar_name": "الحاكمية"
   },
   {
     "id": 329,
-    "post_code": "10021",
     "name": "El Khabouzia",
     "wilaya_id": 10,
     "ar_name": null
   },
   {
     "id": 330,
-    "post_code": "10022",
     "name": "Ahl El Ksar",
     "wilaya_id": 10,
     "ar_name": "أھل القصر"
   },
   {
     "id": 331,
-    "post_code": "10023",
     "name": "Bouderbala",
     "wilaya_id": 10,
     "ar_name": "بودربالة"
   },
   {
     "id": 332,
-    "post_code": "10024",
     "name": "Zbarbar",
     "wilaya_id": 10,
     "ar_name": "زبربر"
   },
   {
     "id": 333,
-    "post_code": "10025",
     "name": "Aïn El Hadjar",
     "wilaya_id": 10,
     "ar_name": "عين الحجر"
   },
   {
     "id": 334,
-    "post_code": "10026",
     "name": "Djebahia",
     "wilaya_id": 10,
     "ar_name": "الجباحية"
   },
   {
     "id": 335,
-    "post_code": "10027",
     "name": "Aghbalou",
     "wilaya_id": 10,
     "ar_name": "أغبالو"
   },
   {
     "id": 336,
-    "post_code": "10028",
     "name": "Taguedit",
     "wilaya_id": 10,
     "ar_name": "تاڨديت"
   },
   {
     "id": 337,
-    "post_code": "10029",
     "name": "Aïn El Turk",
     "wilaya_id": 10,
     "ar_name": null
   },
   {
     "id": 338,
-    "post_code": "10030",
     "name": "Saharidj",
     "wilaya_id": 10,
     "ar_name": "الصهاريج"
   },
   {
     "id": 339,
-    "post_code": "10031",
     "name": "Dechmia",
     "wilaya_id": 10,
     "ar_name": "الدشمية"
   },
   {
     "id": 340,
-    "post_code": "10032",
     "name": "Ridane",
     "wilaya_id": 10,
     "ar_name": "ريدان"
   },
   {
     "id": 341,
-    "post_code": "10033",
     "name": "Bechloul",
     "wilaya_id": 10,
     "ar_name": "بشلول"
   },
   {
     "id": 342,
-    "post_code": "10034",
     "name": "Boukram",
     "wilaya_id": 10,
     "ar_name": "بوكرام"
   },
   {
     "id": 343,
-    "post_code": "10035",
     "name": "Aïn Bessem",
     "wilaya_id": 10,
     "ar_name": null
   },
   {
     "id": 344,
-    "post_code": "10036",
     "name": "Bir Ghbalou",
     "wilaya_id": 10,
     "ar_name": "بئر غبالو"
   },
   {
     "id": 345,
-    "post_code": "10037",
     "name": "Maamora",
     "wilaya_id": 10,
     "ar_name": "المعمورة"
   },
   {
     "id": 346,
-    "post_code": "10038",
     "name": "Sour El Ghouzlane",
     "wilaya_id": 10,
     "ar_name": null
   },
   {
     "id": 347,
-    "post_code": "10039",
     "name": "Maala",
     "wilaya_id": 10,
     "ar_name": "معالة"
   },
   {
     "id": 348,
-    "post_code": "10040",
     "name": "Ouled Rached",
     "wilaya_id": 10,
     "ar_name": "أولاد راشد"
   },
   {
     "id": 349,
-    "post_code": "10041",
     "name": "Aïn Laloui",
     "wilaya_id": 10,
     "ar_name": "عين العلوي"
   },
   {
     "id": 350,
-    "post_code": "10042",
     "name": "Hadjera Zerga",
     "wilaya_id": 10,
     "ar_name": "الحجرة الزرقاء"
   },
   {
     "id": 351,
-    "post_code": "10043",
     "name": "Ath Mansour",
     "wilaya_id": 10,
     "ar_name": "آث منصور"
   },
   {
     "id": 352,
-    "post_code": "10044",
     "name": "El Mokrani",
     "wilaya_id": 10,
     "ar_name": "المقراني"
   },
   {
     "id": 353,
-    "post_code": "10045",
     "name": "Oued El Berdi",
     "wilaya_id": 10,
     "ar_name": "وادى البردي"
   },
   {
     "id": 354,
-    "post_code": "11001",
     "name": "Tamanrasset",
     "wilaya_id": 11,
     "ar_name": null
   },
   {
     "id": 355,
-    "post_code": "11002",
     "name": "Abalessa",
     "wilaya_id": 11,
     "ar_name": "أبلسة"
   },
   {
     "id": 356,
-    "post_code": "11003",
     "name": "In Ghar",
     "wilaya_id": 53,
     "ar_name": "عـيـن غــار"
   },
   {
     "id": 357,
-    "post_code": "11004",
     "name": "In Guezzam",
     "wilaya_id": 54,
     "ar_name": "عين قزام"
   },
   {
     "id": 358,
-    "post_code": "11005",
     "name": "Idles",
     "wilaya_id": 11,
     "ar_name": "إدلس"
   },
   {
     "id": 359,
-    "post_code": "11006",
     "name": "Tazrouk",
     "wilaya_id": 11,
     "ar_name": null
   },
   {
     "id": 360,
-    "post_code": "11007",
     "name": "Tin Zaouatine",
     "wilaya_id": 54,
     "ar_name": "تين زواتين"
   },
   {
     "id": 361,
-    "post_code": "11008",
     "name": "In Salah",
     "wilaya_id": 53,
     "ar_name": "عين صالح"
   },
   {
     "id": 362,
-    "post_code": "11009",
     "name": "In Amguel",
     "wilaya_id": 11,
     "ar_name": "ان أمقل"
   },
   {
     "id": 363,
-    "post_code": "11010",
     "name": "Foggaret Ezzaouia",
     "wilaya_id": 53,
     "ar_name": "فقارة الزوى"
   },
   {
     "id": 364,
-    "post_code": "12001",
     "name": "Tébessa",
     "wilaya_id": 12,
     "ar_name": "تبسة"
   },
   {
     "id": 365,
-    "post_code": "12002",
     "name": "Bir El Ater",
     "wilaya_id": 12,
     "ar_name": null
   },
   {
     "id": 366,
-    "post_code": "12003",
     "name": "Cheria",
     "wilaya_id": 12,
     "ar_name": "الــشــريــعـة"
   },
   {
     "id": 367,
-    "post_code": "12004",
     "name": "Stah Guentis",
     "wilaya_id": 12,
     "ar_name": "سطح قنطيس"
   },
   {
     "id": 368,
-    "post_code": "12005",
     "name": "El Aouinet",
     "wilaya_id": 12,
     "ar_name": "العوينات"
   },
   {
     "id": 369,
-    "post_code": "12006",
     "name": "El Houidjbet",
     "wilaya_id": 12,
     "ar_name": null
   },
   {
     "id": 370,
-    "post_code": "12007",
     "name": "Safsaf El Ouesra",
     "wilaya_id": 12,
     "ar_name": "صفصاف الوسرة"
   },
   {
     "id": 371,
-    "post_code": "12008",
     "name": "Hammamet",
     "wilaya_id": 12,
     "ar_name": "الحمامات"
   },
   {
     "id": 372,
-    "post_code": "12009",
     "name": "Negrine",
     "wilaya_id": 12,
     "ar_name": null
   },
   {
     "id": 373,
-    "post_code": "12010",
     "name": "Bir Mokkadem",
     "wilaya_id": 12,
     "ar_name": null
   },
   {
     "id": 374,
-    "post_code": "12011",
     "name": "El Kouif",
     "wilaya_id": 12,
     "ar_name": "الكويف"
   },
   {
     "id": 375,
-    "post_code": "12012",
     "name": "Morsott",
     "wilaya_id": 12,
     "ar_name": "مرسط"
   },
   {
     "id": 376,
-    "post_code": "12013",
     "name": "El Ogla",
     "wilaya_id": 12,
     "ar_name": "العقلة"
   },
   {
     "id": 377,
-    "post_code": "12014",
     "name": "Bir Dheb",
     "wilaya_id": 12,
     "ar_name": "بٔير الذھب"
   },
   {
     "id": 378,
-    "post_code": "12015",
     "name": "Ogla Melha",
     "wilaya_id": 12,
     "ar_name": null
   },
   {
     "id": 379,
-    "post_code": "12016",
     "name": "Guorriguer",
     "wilaya_id": 12,
     "ar_name": null
   },
   {
     "id": 380,
-    "post_code": "12017",
     "name": "Bekkaria",
     "wilaya_id": 12,
     "ar_name": "بكارية"
   },
   {
     "id": 381,
-    "post_code": "12018",
     "name": "Boukhadra",
     "wilaya_id": 12,
     "ar_name": "بوخضرة"
   },
   {
     "id": 382,
-    "post_code": "12019",
     "name": "Ouenza",
     "wilaya_id": 12,
     "ar_name": "الونزة"
   },
   {
     "id": 383,
-    "post_code": "12020",
     "name": "El Ma Labiodh",
     "wilaya_id": 12,
     "ar_name": null
   },
   {
     "id": 384,
-    "post_code": "12021",
     "name": "Oum Ali",
     "wilaya_id": 12,
     "ar_name": "أم على"
   },
   {
     "id": 385,
-    "post_code": "12022",
     "name": "Tlidjene",
     "wilaya_id": 12,
     "ar_name": "ثليجان"
   },
   {
     "id": 386,
-    "post_code": "12023",
     "name": "Aïn Zerga",
     "wilaya_id": 12,
     "ar_name": "عين الزرقاء"
   },
   {
     "id": 387,
-    "post_code": "12024",
     "name": "El Meridj",
     "wilaya_id": 12,
     "ar_name": "المريج"
   },
   {
     "id": 388,
-    "post_code": "12025",
     "name": "Boulhaf Dir",
     "wilaya_id": 12,
     "ar_name": null
   },
   {
     "id": 389,
-    "post_code": "12026",
     "name": "Bedjene",
     "wilaya_id": 12,
     "ar_name": "بجن"
   },
   {
     "id": 390,
-    "post_code": "12027",
     "name": "El Mezeraa",
     "wilaya_id": 12,
     "ar_name": null
   },
   {
     "id": 391,
-    "post_code": "12028",
     "name": "Ferkane",
     "wilaya_id": 12,
     "ar_name": null
   },
   {
     "id": 392,
-    "post_code": "13001",
     "name": "Tlemcen",
     "wilaya_id": 13,
     "ar_name": "تلمسان"
   },
   {
     "id": 393,
-    "post_code": "13002",
     "name": "Beni Mester",
     "wilaya_id": 13,
     "ar_name": "بني مستار"
   },
   {
     "id": 394,
-    "post_code": "13003",
     "name": "Aïn Tallout",
     "wilaya_id": 13,
     "ar_name": "عين تالوت"
   },
   {
     "id": 395,
-    "post_code": "13004",
     "name": "Remchi",
     "wilaya_id": 13,
     "ar_name": "الرمشي"
   },
   {
     "id": 396,
-    "post_code": "13005",
     "name": "El Fehoul",
     "wilaya_id": 13,
     "ar_name": "الفحول"
   },
   {
     "id": 397,
-    "post_code": "13006",
     "name": "Sabra",
     "wilaya_id": 13,
     "ar_name": "صبرة"
   },
   {
     "id": 398,
-    "post_code": "13007",
     "name": "Ghazaouet",
     "wilaya_id": 13,
     "ar_name": "الغزوات"
   },
   {
     "id": 399,
-    "post_code": "13008",
     "name": "Souani",
     "wilaya_id": 13,
     "ar_name": "السواني"
   },
   {
     "id": 400,
-    "post_code": "13009",
     "name": "Djebala",
     "wilaya_id": 13,
     "ar_name": "جبالة"
   },
   {
     "id": 401,
-    "post_code": "13010",
     "name": "El Gor",
     "wilaya_id": 13,
     "ar_name": null
   },
   {
     "id": 402,
-    "post_code": "13011",
     "name": "Oued Lakhdar",
     "wilaya_id": 13,
     "ar_name": null
   },
   {
     "id": 403,
-    "post_code": "13012",
     "name": "Aïn Fezza",
     "wilaya_id": 13,
     "ar_name": "عين فزّة"
   },
   {
     "id": 404,
-    "post_code": "13013",
     "name": "Ouled Mimoun",
     "wilaya_id": 13,
     "ar_name": "أولاد ميمون"
   },
   {
     "id": 405,
-    "post_code": "13014",
     "name": "Amieur",
     "wilaya_id": 13,
     "ar_name": "عمير"
   },
   {
     "id": 406,
-    "post_code": "13015",
     "name": "Aïn Youcef",
     "wilaya_id": 13,
     "ar_name": "عين يوسف"
   },
   {
     "id": 407,
-    "post_code": "13016",
     "name": "Zenata",
     "wilaya_id": 13,
     "ar_name": "زناتة"
   },
   {
     "id": 408,
-    "post_code": "13017",
     "name": "Beni Snous",
     "wilaya_id": 13,
     "ar_name": "بنى سنوس"
   },
   {
     "id": 409,
-    "post_code": "13018",
     "name": "Bab El Assa",
     "wilaya_id": 13,
     "ar_name": "باب العسة"
   },
   {
     "id": 410,
-    "post_code": "13019",
     "name": "Dar Yaghmouracene",
     "wilaya_id": 13,
     "ar_name": "دار يغمراسن"
   },
   {
     "id": 411,
-    "post_code": "13020",
     "name": "Fellaoucene",
     "wilaya_id": 13,
     "ar_name": "فلاوسن"
   },
   {
     "id": 412,
-    "post_code": "13021",
     "name": "Azails",
     "wilaya_id": 13,
     "ar_name": "العزايل"
   },
   {
     "id": 413,
-    "post_code": "13022",
     "name": "Sebaa Chioukh",
     "wilaya_id": 13,
     "ar_name": null
   },
   {
     "id": 414,
-    "post_code": "13023",
     "name": "Terny Beni Hdiel",
     "wilaya_id": 13,
     "ar_name": null
   },
   {
     "id": 415,
-    "post_code": "13024",
     "name": "Bensekrane",
     "wilaya_id": 13,
     "ar_name": "بن سكران"
   },
   {
     "id": 416,
-    "post_code": "13025",
     "name": "Aïn Nehala",
     "wilaya_id": 13,
     "ar_name": "عين نحالة"
   },
   {
     "id": 417,
-    "post_code": "13026",
     "name": "Hennaya",
     "wilaya_id": 13,
     "ar_name": "الحناية"
   },
   {
     "id": 418,
-    "post_code": "13027",
     "name": "Maghnia",
     "wilaya_id": 13,
     "ar_name": "مغنية"
   },
   {
     "id": 419,
-    "post_code": "13028",
     "name": "Hammam Boughrara",
     "wilaya_id": 13,
     "ar_name": "حمام بوغرارة"
   },
   {
     "id": 420,
-    "post_code": "13029",
     "name": "Souahlia",
     "wilaya_id": 13,
     "ar_name": "تونان"
   },
   {
     "id": 421,
-    "post_code": "13030",
     "name": "Msirda Fouaga",
     "wilaya_id": 13,
     "ar_name": "مسيردة الفواقة"
   },
   {
     "id": 422,
-    "post_code": "13031",
     "name": "Aïn Fetah",
     "wilaya_id": 13,
     "ar_name": "عين فتاح"
   },
   {
     "id": 423,
-    "post_code": "13032",
     "name": "El Aricha",
     "wilaya_id": 13,
     "ar_name": null
   },
   {
     "id": 424,
-    "post_code": "13033",
     "name": "Souk Tlata",
     "wilaya_id": 13,
     "ar_name": null
   },
   {
     "id": 425,
-    "post_code": "13034",
     "name": "Sidi Abdelli",
     "wilaya_id": 13,
     "ar_name": "سيدي العبدلي"
   },
   {
     "id": 426,
-    "post_code": "13035",
     "name": "Sebdou",
     "wilaya_id": 13,
     "ar_name": "سبدو"
   },
   {
     "id": 427,
-    "post_code": "13036",
     "name": "Beni Ouarsous",
     "wilaya_id": 13,
     "ar_name": "برج عريمة"
   },
   {
     "id": 428,
-    "post_code": "13037",
     "name": "Sidi Medjahed",
     "wilaya_id": 13,
     "ar_name": "سيدي مجاهد"
   },
   {
     "id": 429,
-    "post_code": "13038",
     "name": "Beni Boussaid",
     "wilaya_id": 13,
     "ar_name": "بني بوسعيد"
   },
   {
     "id": 430,
-    "post_code": "13039",
     "name": "Marsa Ben M'Hidi",
     "wilaya_id": 13,
     "ar_name": null
   },
   {
     "id": 431,
-    "post_code": "13040",
     "name": "Nedroma",
     "wilaya_id": 13,
     "ar_name": "ندرومة"
   },
   {
     "id": 432,
-    "post_code": "13041",
     "name": "Sidi Djillali",
     "wilaya_id": 13,
     "ar_name": "سيدي الجيلالي"
   },
   {
     "id": 433,
-    "post_code": "13042",
     "name": "Beni Bahdel",
     "wilaya_id": 13,
     "ar_name": "بني بهدل"
   },
   {
     "id": 434,
-    "post_code": "13043",
     "name": "El Bouihi",
     "wilaya_id": 13,
     "ar_name": "البويھي"
   },
   {
     "id": 435,
-    "post_code": "13044",
     "name": "Honaïne",
     "wilaya_id": 13,
     "ar_name": "هنين"
   },
   {
     "id": 436,
-    "post_code": "13045",
     "name": "Tienet",
     "wilaya_id": 13,
     "ar_name": null
   },
   {
     "id": 437,
-    "post_code": "13046",
     "name": "Ouled Riyah",
     "wilaya_id": 13,
     "ar_name": "أولاد رياح"
   },
   {
     "id": 438,
-    "post_code": "13047",
     "name": "Bouhlou",
     "wilaya_id": 13,
     "ar_name": "بوحلو"
   },
   {
     "id": 439,
-    "post_code": "13048",
     "name": "Souk El Khemis",
     "wilaya_id": 10,
     "ar_name": "سوق الخميس"
   },
   {
     "id": 440,
-    "post_code": "13049",
     "name": "Aïn Ghoraba",
     "wilaya_id": 13,
     "ar_name": "عين غرابة"
   },
   {
     "id": 441,
-    "post_code": "13050",
     "name": "Chetouane",
     "wilaya_id": 13,
     "ar_name": "شتوان"
   },
   {
     "id": 442,
-    "post_code": "13051",
     "name": "Mansourah",
     "wilaya_id": 13,
     "ar_name": "المنصورة"
   },
   {
     "id": 443,
-    "post_code": "13052",
     "name": "Beni Semiel",
     "wilaya_id": 13,
     "ar_name": "بني مستار"
   },
   {
     "id": 444,
-    "post_code": "13053",
     "name": "Aïn Kebira",
     "wilaya_id": 13,
     "ar_name": "عين الكبيرة"
   },
   {
     "id": 445,
-    "post_code": "14001",
     "name": "Tiaret",
     "wilaya_id": 14,
     "ar_name": "تيارت‎"
   },
   {
     "id": 446,
-    "post_code": "14002",
     "name": "Medroussa",
     "wilaya_id": 14,
     "ar_name": "مدروسة"
   },
   {
     "id": 447,
-    "post_code": "14003",
     "name": "Aïn Bouchekif",
     "wilaya_id": 14,
     "ar_name": "بوشقيف"
   },
   {
     "id": 448,
-    "post_code": "14004",
     "name": "Sidi Ali Mellal",
     "wilaya_id": 14,
     "ar_name": "سيدي علي ملال"
   },
   {
     "id": 449,
-    "post_code": "14005",
     "name": "Aïn Kermes",
     "wilaya_id": 14,
     "ar_name": "عين كرمس"
   },
   {
     "id": 450,
-    "post_code": "14006",
     "name": "Aïn Deheb",
     "wilaya_id": 14,
     "ar_name": "عين الذهب"
   },
   {
     "id": 451,
-    "post_code": "14007",
     "name": "Sidi Bakhti",
     "wilaya_id": 14,
     "ar_name": "سيدي بختي"
   },
   {
     "id": 452,
-    "post_code": "14008",
     "name": "Medrissa",
     "wilaya_id": 14,
     "ar_name": "مدريسة"
   },
   {
     "id": 453,
-    "post_code": "14009",
     "name": "Zmalet El Emir Abdelkader",
     "wilaya_id": 14,
     "ar_name": null
   },
   {
     "id": 454,
-    "post_code": "14010",
     "name": "Madna",
     "wilaya_id": 14,
     "ar_name": "مادنة"
   },
   {
     "id": 455,
-    "post_code": "14011",
     "name": "Sebt",
     "wilaya_id": 14,
     "ar_name": "السبت"
   },
   {
     "id": 456,
-    "post_code": "14012",
     "name": "Mellakou",
     "wilaya_id": 14,
     "ar_name": "ملاكو"
   },
   {
     "id": 457,
-    "post_code": "14013",
     "name": "Dahmouni",
     "wilaya_id": 14,
     "ar_name": "دحموني"
   },
   {
     "id": 458,
-    "post_code": "14014",
     "name": "Rahouia",
     "wilaya_id": 14,
     "ar_name": "رحوية"
   },
   {
     "id": 459,
-    "post_code": "14015",
     "name": "Mahdia",
     "wilaya_id": 14,
     "ar_name": "المھدية"
   },
   {
     "id": 460,
-    "post_code": "14016",
     "name": "Sougueur",
     "wilaya_id": 14,
     "ar_name": "سوقر"
   },
   {
     "id": 461,
-    "post_code": "14017",
     "name": "Si Abdelghani",
     "wilaya_id": 14,
     "ar_name": null
   },
   {
     "id": 462,
-    "post_code": "14018",
     "name": "Aïn Dzarit",
     "wilaya_id": 14,
     "ar_name": null
   },
   {
     "id": 463,
-    "post_code": "14019",
     "name": "Djillali Ben Amar",
     "wilaya_id": 14,
     "ar_name": "جيلالي بن عمار"
   },
   {
     "id": 464,
-    "post_code": "14020",
     "name": "Naima",
     "wilaya_id": 14,
     "ar_name": "نعيمة"
   },
   {
     "id": 465,
-    "post_code": "14021",
     "name": "Meghila",
     "wilaya_id": 14,
     "ar_name": "مغيلة"
   },
   {
     "id": 466,
-    "post_code": "14022",
     "name": "Guertoufa",
     "wilaya_id": 14,
     "ar_name": "قرطوفة"
   },
   {
     "id": 467,
-    "post_code": "14023",
     "name": "Sidi Hosni",
     "wilaya_id": 14,
     "ar_name": "سيدي حسني"
   },
   {
     "id": 468,
-    "post_code": "14024",
     "name": "Djebilet Rosfa",
     "wilaya_id": 14,
     "ar_name": null
   },
   {
     "id": 469,
-    "post_code": "14025",
     "name": "Sebaine",
     "wilaya_id": 14,
     "ar_name": "سبعين"
   },
   {
     "id": 470,
-    "post_code": "14026",
     "name": "Tousnina",
     "wilaya_id": 14,
     "ar_name": "توسنينة"
   },
   {
     "id": 471,
-    "post_code": "14027",
     "name": "Frenda",
     "wilaya_id": 14,
     "ar_name": "فرندة"
   },
   {
     "id": 472,
-    "post_code": "14028",
     "name": "Aïn El Hadid",
     "wilaya_id": 14,
     "ar_name": "عين الحديد"
   },
   {
     "id": 473,
-    "post_code": "14029",
     "name": "Ksar Chellala",
     "wilaya_id": 14,
     "ar_name": null
   },
   {
     "id": 474,
-    "post_code": "14030",
     "name": "Rechaiga",
     "wilaya_id": 14,
     "ar_name": null
   },
   {
     "id": 475,
-    "post_code": "14031",
     "name": "Nadorah",
     "wilaya_id": 14,
     "ar_name": "ملاكو"
   },
   {
     "id": 476,
-    "post_code": "14032",
     "name": "Tagdemt",
     "wilaya_id": 14,
     "ar_name": "تاقدمت"
   },
   {
     "id": 477,
-    "post_code": "14033",
     "name": "Oued Lilli",
     "wilaya_id": 14,
     "ar_name": "وادى ليلى"
   },
   {
     "id": 478,
-    "post_code": "14034",
     "name": "Mechraa Safa",
     "wilaya_id": 14,
     "ar_name": "مشرع الصفاء"
   },
   {
     "id": 479,
-    "post_code": "14035",
     "name": "Hamadia",
     "wilaya_id": 14,
     "ar_name": null
   },
   {
     "id": 480,
-    "post_code": "14036",
     "name": "Chehaima",
     "wilaya_id": 14,
     "ar_name": "شحيمة"
   },
   {
     "id": 481,
-    "post_code": "14037",
     "name": "Takhemaret",
     "wilaya_id": 14,
     "ar_name": "تاخمرت"
   },
   {
     "id": 482,
-    "post_code": "14038",
     "name": "Sidi Abderrahmane",
     "wilaya_id": 14,
     "ar_name": "سيدي عبدالرحمان"
   },
   {
     "id": 483,
-    "post_code": "14039",
     "name": "Serghine",
     "wilaya_id": 14,
     "ar_name": null
   },
   {
     "id": 484,
-    "post_code": "14040",
     "name": "Bougara",
     "wilaya_id": 14,
     "ar_name": null
   },
   {
     "id": 485,
-    "post_code": "14041",
     "name": "Faidja",
     "wilaya_id": 14,
     "ar_name": "الفايجة"
   },
   {
     "id": 486,
-    "post_code": "14042",
     "name": "Tidda",
     "wilaya_id": 14,
     "ar_name": "تيدة"
   },
   {
     "id": 487,
-    "post_code": "15001",
     "name": "Tizi Ouzou",
     "wilaya_id": 15,
     "ar_name": "تيزي وزو"
   },
   {
     "id": 488,
-    "post_code": "15002",
     "name": "Ain El Hammam",
     "wilaya_id": 15,
     "ar_name": "عين الحمام"
   },
   {
     "id": 489,
-    "post_code": "15003",
     "name": "Akbil",
     "wilaya_id": 15,
     "ar_name": "أقبيل"
   },
   {
     "id": 490,
-    "post_code": "15004",
     "name": "Freha",
     "wilaya_id": 15,
     "ar_name": "فريحة"
   },
   {
     "id": 491,
-    "post_code": "15005",
     "name": "Souamaâ",
     "wilaya_id": 15,
     "ar_name": "صوامع"
   },
   {
     "id": 492,
-    "post_code": "15006",
     "name": "Mechtras",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 493,
-    "post_code": "15007",
     "name": "Irdjen",
     "wilaya_id": 15,
     "ar_name": "إرجن"
   },
   {
     "id": 494,
-    "post_code": "15008",
     "name": "Timizart",
     "wilaya_id": 15,
     "ar_name": "تيميزارت"
   },
   {
     "id": 495,
-    "post_code": "15009",
     "name": "Makouda",
     "wilaya_id": 15,
     "ar_name": "ماكودة"
   },
   {
     "id": 496,
-    "post_code": "15010",
     "name": "Draâ El Mizan",
     "wilaya_id": 15,
     "ar_name": "ذراع الميزان"
   },
   {
     "id": 497,
-    "post_code": "15011",
     "name": "Tizi Gheniff",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 498,
-    "post_code": "15012",
     "name": "Bounouh",
     "wilaya_id": 15,
     "ar_name": "بونوح"
   },
   {
     "id": 499,
-    "post_code": "15013",
     "name": "Aït Chafâa",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 500,
-    "post_code": "15014",
     "name": "Frikat",
     "wilaya_id": 15,
     "ar_name": "فريقات"
   },
   {
     "id": 501,
-    "post_code": "15015",
     "name": "Beni Aïssi",
     "wilaya_id": 15,
     "ar_name": "بني عيسي"
   },
   {
     "id": 502,
-    "post_code": "15016",
     "name": "Beni Zmenzer",
     "wilaya_id": 15,
     "ar_name": "أيت زمنزر"
   },
   {
     "id": 503,
-    "post_code": "15017",
     "name": "Iferhounène",
     "wilaya_id": 15,
     "ar_name": "إيفرحونن"
   },
   {
     "id": 504,
-    "post_code": "15018",
     "name": "Azazga",
     "wilaya_id": 15,
     "ar_name": "عزازقة"
   },
   {
     "id": 505,
-    "post_code": "15019",
     "name": "Illoula Oumalou",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 506,
-    "post_code": "15020",
     "name": "Yakouren",
     "wilaya_id": 15,
     "ar_name": "اعكورن"
   },
   {
     "id": 507,
-    "post_code": "15021",
     "name": "Larbaâ Nath Irathen",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 508,
-    "post_code": "15022",
     "name": "Tizi Rached",
     "wilaya_id": 15,
     "ar_name": "تيزي راشد"
   },
   {
     "id": 509,
-    "post_code": "15023",
     "name": "Zekri",
     "wilaya_id": 15,
     "ar_name": "زكري"
   },
   {
     "id": 510,
-    "post_code": "15024",
     "name": "Ouaguenoun",
     "wilaya_id": 15,
     "ar_name": "واقنون"
   },
   {
     "id": 511,
-    "post_code": "15025",
     "name": "Aïn Zaouia",
     "wilaya_id": 15,
     "ar_name": "عين الزاوية"
   },
   {
     "id": 512,
-    "post_code": "15026",
     "name": "M'Kira",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 513,
-    "post_code": "15027",
     "name": "Aït Yahia",
     "wilaya_id": 15,
     "ar_name": "أيت يحي"
   },
   {
     "id": 514,
-    "post_code": "15028",
     "name": "Aït Mahmoud",
     "wilaya_id": 15,
     "ar_name": "أيت محمود"
   },
   {
     "id": 515,
-    "post_code": "15029",
     "name": "Mâatkas",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 516,
-    "post_code": "15030",
     "name": "Aït Boumahdi",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 517,
-    "post_code": "15031",
     "name": "Abi Youcef",
     "wilaya_id": 15,
     "ar_name": "أبي يوسف"
   },
   {
     "id": 518,
-    "post_code": "15032",
     "name": "Beni Douala",
     "wilaya_id": 15,
     "ar_name": "بني دوالة"
   },
   {
     "id": 519,
-    "post_code": "15033",
     "name": "Illilten",
     "wilaya_id": 15,
     "ar_name": "إليلتن"
   },
   {
     "id": 520,
-    "post_code": "15034",
     "name": "Bouzguen",
     "wilaya_id": 15,
     "ar_name": "بوزقن"
   },
   {
     "id": 521,
-    "post_code": "15035",
     "name": "Aït Aggouacha",
     "wilaya_id": 15,
     "ar_name": "أيت أقواشة"
   },
   {
     "id": 522,
-    "post_code": "15036",
     "name": "Ouadhia",
     "wilaya_id": 15,
     "ar_name": "واضية"
   },
   {
     "id": 523,
-    "post_code": "15037",
     "name": "Azeffoun",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 524,
-    "post_code": "15038",
     "name": "Tigzirt",
     "wilaya_id": 15,
     "ar_name": "تقزيرت"
   },
   {
     "id": 525,
-    "post_code": "15039",
     "name": "Aït Aïssa Mimoun",
     "wilaya_id": 15,
     "ar_name": "آيت عيسى ميمون"
   },
   {
     "id": 526,
-    "post_code": "15040",
     "name": "Boghni",
     "wilaya_id": 15,
     "ar_name": "بوغني"
   },
   {
     "id": 527,
-    "post_code": "15041",
     "name": "Ifigha",
     "wilaya_id": 15,
     "ar_name": "ايفيغاء"
   },
   {
     "id": 528,
-    "post_code": "15042",
     "name": "Aït Oumalou",
     "wilaya_id": 15,
     "ar_name": "آيت أومالو"
   },
   {
     "id": 529,
-    "post_code": "15043",
     "name": "Tirmitine",
     "wilaya_id": 15,
     "ar_name": "ترمتين"
   },
   {
     "id": 530,
-    "post_code": "15044",
     "name": "Akerrou",
     "wilaya_id": 15,
     "ar_name": "أقرو"
   },
   {
     "id": 531,
-    "post_code": "15045",
     "name": "Yatafen",
     "wilaya_id": 15,
     "ar_name": "يطافن"
   },
   {
     "id": 532,
-    "post_code": "15046",
     "name": "Ath Zikki",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 533,
-    "post_code": "15047",
     "name": "Draâ Ben Khedda",
     "wilaya_id": 15,
     "ar_name": "ذراع بن خدة"
   },
   {
     "id": 534,
-    "post_code": "15048",
     "name": "Ouacif",
     "wilaya_id": 15,
     "ar_name": "واسيف"
   },
   {
     "id": 535,
-    "post_code": "15049",
     "name": "Idjeur",
     "wilaya_id": 15,
     "ar_name": "آجر"
   },
   {
     "id": 536,
-    "post_code": "15050",
     "name": "Mekla",
     "wilaya_id": 15,
     "ar_name": "مقلع"
   },
   {
     "id": 537,
-    "post_code": "15051",
     "name": "Tizi N'Tleta",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 538,
-    "post_code": "15052",
     "name": "Aït Yenni",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 539,
-    "post_code": "15053",
     "name": "Aghribs",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 540,
-    "post_code": "15054",
     "name": "Iflissen",
     "wilaya_id": 15,
     "ar_name": "إفليسن"
   },
   {
     "id": 541,
-    "post_code": "15055",
     "name": "Boudjima",
     "wilaya_id": 15,
     "ar_name": "بوجيمة"
   },
   {
     "id": 542,
-    "post_code": "15056",
     "name": "Aït Yahia Moussa",
     "wilaya_id": 15,
     "ar_name": "أيت يحي موسى"
   },
   {
     "id": 543,
-    "post_code": "15057",
     "name": "Souk El Thenine",
     "wilaya_id": 15,
     "ar_name": "سوق الإثنين"
   },
   {
     "id": 544,
-    "post_code": "15058",
     "name": "Aït Khellili",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 545,
-    "post_code": "15059",
     "name": "Sidi Namane",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 546,
-    "post_code": "15060",
     "name": "Iboudraren",
     "wilaya_id": 15,
     "ar_name": "أبودرارن"
   },
   {
     "id": 547,
-    "post_code": "15061",
     "name": "Agouni Gueghrane",
     "wilaya_id": 15,
     "ar_name": "آقنى قغران"
   },
   {
     "id": 548,
-    "post_code": "15062",
     "name": "Mizrana",
     "wilaya_id": 15,
     "ar_name": "مزرانة"
   },
   {
     "id": 549,
-    "post_code": "15063",
     "name": "Imsouhel",
     "wilaya_id": 15,
     "ar_name": null
   },
   {
     "id": 550,
-    "post_code": "15064",
     "name": "Tadmaït",
     "wilaya_id": 15,
     "ar_name": "تادمايت"
   },
   {
     "id": 551,
-    "post_code": "15065",
     "name": "Aït Bouadou",
     "wilaya_id": 15,
     "ar_name": "أيت بوعدو"
   },
   {
     "id": 552,
-    "post_code": "15066",
     "name": "Assi Youcef",
     "wilaya_id": 15,
     "ar_name": "أسي يوسف"
   },
   {
     "id": 553,
-    "post_code": "15067",
     "name": "Aït Toudert",
     "wilaya_id": 15,
     "ar_name": "أيت تودرت"
   },
   {
     "id": 554,
-    "post_code": "16001",
     "name": "Alger Centre",
     "wilaya_id": 16,
     "ar_name": "الجزائر الوسطى"
   },
   {
     "id": 555,
-    "post_code": "16002",
     "name": "Sidi M'Hamed",
     "wilaya_id": 16,
     "ar_name": null
   },
   {
     "id": 556,
-    "post_code": "16003",
     "name": "El Madania",
     "wilaya_id": 16,
     "ar_name": "المدنية"
   },
   {
     "id": 557,
-    "post_code": "16004",
     "name": "Belouizdad",
     "wilaya_id": 16,
     "ar_name": "بلوزداد"
   },
   {
     "id": 558,
-    "post_code": "16005",
     "name": "Bab El Oued",
     "wilaya_id": 16,
     "ar_name": "باب الواد"
   },
   {
     "id": 559,
-    "post_code": "16006",
     "name": "Bologhine",
     "wilaya_id": 16,
     "ar_name": "بولوغين"
   },
   {
     "id": 560,
-    "post_code": "16007",
     "name": "Casbah",
     "wilaya_id": 16,
     "ar_name": "القصبة"
   },
   {
     "id": 561,
-    "post_code": "16008",
     "name": "Oued Koriche",
     "wilaya_id": 16,
     "ar_name": "وادي قريش"
   },
   {
     "id": 562,
-    "post_code": "16009",
     "name": "Bir Mourad Raïs",
     "wilaya_id": 16,
     "ar_name": "بير مراد رايس"
   },
   {
     "id": 563,
-    "post_code": "16010",
     "name": "El Biar",
     "wilaya_id": 16,
     "ar_name": "الآبيار"
   },
   {
     "id": 564,
-    "post_code": "16011",
     "name": "Bouzareah",
     "wilaya_id": 16,
     "ar_name": "بوزريعة"
   },
   {
     "id": 565,
-    "post_code": "16012",
     "name": "Birkhadem",
     "wilaya_id": 16,
     "ar_name": "بئر خادم"
   },
   {
     "id": 566,
-    "post_code": "16013",
     "name": "El Harrach",
     "wilaya_id": 16,
     "ar_name": "الحراش"
   },
   {
     "id": 567,
-    "post_code": "16014",
     "name": "Baraki",
     "wilaya_id": 16,
     "ar_name": "براقي"
   },
   {
     "id": 568,
-    "post_code": "16015",
     "name": "Oued Smar",
     "wilaya_id": 16,
     "ar_name": "وادي سمار"
   },
   {
     "id": 569,
-    "post_code": "16016",
     "name": "Bourouba",
     "wilaya_id": 16,
     "ar_name": "بوروبة"
   },
   {
     "id": 570,
-    "post_code": "16017",
     "name": "Hussein Dey",
     "wilaya_id": 16,
     "ar_name": "حسين داي"
   },
   {
     "id": 571,
-    "post_code": "16018",
     "name": "Kouba",
     "wilaya_id": 16,
     "ar_name": "القبة"
   },
   {
     "id": 572,
-    "post_code": "16019",
     "name": "Bachdjerrah",
     "wilaya_id": 16,
     "ar_name": null
   },
   {
     "id": 573,
-    "post_code": "16020",
     "name": "Dar El Beïda",
     "wilaya_id": 16,
     "ar_name": "الدار البيضاء"
   },
   {
     "id": 574,
-    "post_code": "16021",
     "name": "Bab Ezzouar",
     "wilaya_id": 16,
     "ar_name": null
   },
   {
     "id": 575,
-    "post_code": "16022",
     "name": "Ben Aknoun",
     "wilaya_id": 16,
     "ar_name": "بن عكنون"
   },
   {
     "id": 576,
-    "post_code": "16023",
     "name": "Dely Ibrahim",
     "wilaya_id": 16,
     "ar_name": "دالي ابراهيم"
   },
   {
     "id": 577,
-    "post_code": "16024",
     "name": "El Hammamet",
     "wilaya_id": 16,
     "ar_name": "الحمامات"
   },
   {
     "id": 578,
-    "post_code": "16025",
     "name": "Raïs Hamidou",
     "wilaya_id": 16,
     "ar_name": "الرايس حميدو"
   },
   {
     "id": 579,
-    "post_code": "16026",
     "name": "Djasr Kasentina",
     "wilaya_id": 16,
     "ar_name": "جسر قسنطينة"
   },
   {
     "id": 580,
-    "post_code": "16027",
     "name": "El Mouradia",
     "wilaya_id": 16,
     "ar_name": "المرادية"
   },
   {
     "id": 581,
-    "post_code": "16028",
     "name": "Hydra",
     "wilaya_id": 16,
     "ar_name": "حيدرة"
   },
   {
     "id": 582,
-    "post_code": "16029",
     "name": "Mohammadia",
     "wilaya_id": 16,
     "ar_name": "المحمدية"
   },
   {
     "id": 583,
-    "post_code": "16030",
     "name": "Bordj El Kiffan",
     "wilaya_id": 16,
     "ar_name": "برج الكيفان"
   },
   {
     "id": 584,
-    "post_code": "16031",
     "name": "El Magharia",
     "wilaya_id": 16,
     "ar_name": "المقرية"
   },
   {
     "id": 585,
-    "post_code": "16032",
     "name": "Beni Messous",
     "wilaya_id": 16,
     "ar_name": "بني مسوس"
   },
   {
     "id": 586,
-    "post_code": "16033",
     "name": "Les Eucalyptus",
     "wilaya_id": 16,
     "ar_name": "الكليتوس"
   },
   {
     "id": 587,
-    "post_code": "16034",
     "name": "Birtouta",
     "wilaya_id": 16,
     "ar_name": "بئر توتة"
   },
   {
     "id": 588,
-    "post_code": "16035",
     "name": "Tessala El Merdja",
     "wilaya_id": 16,
     "ar_name": null
   },
   {
     "id": 589,
-    "post_code": "16036",
     "name": "Ouled Chebel",
     "wilaya_id": 16,
     "ar_name": "أولاد الشبل"
   },
   {
     "id": 590,
-    "post_code": "16037",
     "name": "Sidi Moussa",
     "wilaya_id": 16,
     "ar_name": "سيدي موسى"
   },
   {
     "id": 591,
-    "post_code": "16038",
     "name": "Aïn Taya",
     "wilaya_id": 16,
     "ar_name": "عين طاية"
   },
   {
     "id": 592,
-    "post_code": "16039",
     "name": "Bordj El Bahri",
     "wilaya_id": 16,
     "ar_name": "برج البحري"
   },
   {
     "id": 593,
-    "post_code": "16040",
     "name": "El Marsa",
     "wilaya_id": 16,
     "ar_name": null
   },
   {
     "id": 594,
-    "post_code": "16041",
     "name": "H'raoua",
     "wilaya_id": 16,
     "ar_name": null
   },
   {
     "id": 595,
-    "post_code": "16042",
     "name": "Rouïba",
     "wilaya_id": 16,
     "ar_name": "رويبة"
   },
   {
     "id": 596,
-    "post_code": "16043",
     "name": "Reghaïa",
     "wilaya_id": 16,
     "ar_name": "الرغاية"
   },
   {
     "id": 597,
-    "post_code": "16044",
     "name": "Aïn Benian",
     "wilaya_id": 16,
     "ar_name": "عين بنيان"
   },
   {
     "id": 598,
-    "post_code": "16045",
     "name": "Staoueli",
     "wilaya_id": 16,
     "ar_name": "سطاوالي"
   },
   {
     "id": 599,
-    "post_code": "16046",
     "name": "Zeralda",
     "wilaya_id": 16,
     "ar_name": "زرالدة"
   },
   {
     "id": 600,
-    "post_code": "16047",
     "name": "Mahelma",
     "wilaya_id": 16,
     "ar_name": "محالمة"
   },
   {
     "id": 601,
-    "post_code": "16048",
     "name": "Rahmania",
     "wilaya_id": 16,
     "ar_name": "رحمانية"
   },
   {
     "id": 602,
-    "post_code": "16049",
     "name": "Souidania",
     "wilaya_id": 16,
     "ar_name": "سويدانية"
   },
   {
     "id": 603,
-    "post_code": "16050",
     "name": "Cheraga",
     "wilaya_id": 16,
     "ar_name": "شراقة"
   },
   {
     "id": 604,
-    "post_code": "16051",
     "name": "Ouled Fayet",
     "wilaya_id": 16,
     "ar_name": "أولاد فايت"
   },
   {
     "id": 605,
-    "post_code": "16052",
     "name": "El Achour",
     "wilaya_id": 16,
     "ar_name": "العاشور"
   },
   {
     "id": 606,
-    "post_code": "16053",
     "name": "Draria",
     "wilaya_id": 16,
     "ar_name": "درارية"
   },
   {
     "id": 607,
-    "post_code": "16054",
     "name": "Douera",
     "wilaya_id": 16,
     "ar_name": "دويرة"
   },
   {
     "id": 608,
-    "post_code": "16055",
     "name": "Baba Hassen",
     "wilaya_id": 16,
     "ar_name": "بابا حسن"
   },
   {
     "id": 609,
-    "post_code": "16056",
     "name": "Khraicia",
     "wilaya_id": 16,
     "ar_name": null
   },
   {
     "id": 610,
-    "post_code": "16057",
     "name": "Saoula",
     "wilaya_id": 16,
     "ar_name": "السحاولة"
   },
   {
     "id": 611,
-    "post_code": "17001",
     "name": "Djelfa",
     "wilaya_id": 17,
     "ar_name": "الجلفة"
   },
   {
     "id": 612,
-    "post_code": "17002",
     "name": "Moudjebara",
     "wilaya_id": 17,
     "ar_name": "مجبرة"
   },
   {
     "id": 613,
-    "post_code": "17003",
     "name": "El Guedid",
     "wilaya_id": 17,
     "ar_name": "القديد"
   },
   {
     "id": 614,
-    "post_code": "17004",
     "name": "Hassi Bahbah",
     "wilaya_id": 17,
     "ar_name": "حاسي بحبح"
   },
   {
     "id": 615,
-    "post_code": "17005",
     "name": "Aïn Maabed",
     "wilaya_id": 17,
     "ar_name": "عين معبد"
   },
   {
     "id": 616,
-    "post_code": "17006",
     "name": "Sed Rahal",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 617,
-    "post_code": "17007",
     "name": "Faidh El Botma",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 618,
-    "post_code": "17008",
     "name": "Birine",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 619,
-    "post_code": "17009",
     "name": "Bouira Lahdab",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 620,
-    "post_code": "17010",
     "name": "Zaccar",
     "wilaya_id": 17,
     "ar_name": "زكار"
   },
   {
     "id": 621,
-    "post_code": "17011",
     "name": "El Khemis",
     "wilaya_id": 17,
     "ar_name": "الخميس"
   },
   {
     "id": 622,
-    "post_code": "17012",
     "name": "Sidi Baizid",
     "wilaya_id": 17,
     "ar_name": "سيدي بايزيد"
   },
   {
     "id": 623,
-    "post_code": "17013",
     "name": "M'Liliha",
     "wilaya_id": 17,
     "ar_name": "المليليحة"
   },
   {
     "id": 624,
-    "post_code": "17014",
     "name": "El Idrissia",
     "wilaya_id": 17,
     "ar_name": "الإدريسية"
   },
   {
     "id": 625,
-    "post_code": "17015",
     "name": "Douis",
     "wilaya_id": 17,
     "ar_name": "الدويس"
   },
   {
     "id": 626,
-    "post_code": "17016",
     "name": "Hassi El Euch",
     "wilaya_id": 17,
     "ar_name": "حاسي العش"
   },
   {
     "id": 627,
-    "post_code": "17017",
     "name": "Messaad",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 628,
-    "post_code": "17018",
     "name": "Guettara",
     "wilaya_id": 17,
     "ar_name": "قتارة"
   },
   {
     "id": 629,
-    "post_code": "17019",
     "name": "Sidi Ladjel",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 630,
-    "post_code": "17020",
     "name": "Had Sahary",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 631,
-    "post_code": "17021",
     "name": "Guernini",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 632,
-    "post_code": "17022",
     "name": "Selmana",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 633,
-    "post_code": "17023",
     "name": "Aïn Chouhada",
     "wilaya_id": 17,
     "ar_name": "عين الشهداء"
   },
   {
     "id": 634,
-    "post_code": "17024",
     "name": "Oum Laadham",
     "wilaya_id": 17,
     "ar_name": "ام العظام"
   },
   {
     "id": 635,
-    "post_code": "17025",
     "name": "Dar Chioukh",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 636,
-    "post_code": "17026",
     "name": "Charef",
     "wilaya_id": 17,
     "ar_name": "الشارف"
   },
   {
     "id": 637,
-    "post_code": "17027",
     "name": "Beni Yagoub",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 638,
-    "post_code": "17028",
     "name": "Zaafrane",
     "wilaya_id": 17,
     "ar_name": "الزعفران"
   },
   {
     "id": 639,
-    "post_code": "17029",
     "name": "Deldoul",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 640,
-    "post_code": "17030",
     "name": "Aïn El Ibel",
     "wilaya_id": 17,
     "ar_name": "عين الابل"
   },
   {
     "id": 641,
-    "post_code": "17031",
     "name": "Aïn Oussara",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 642,
-    "post_code": "17032",
     "name": "Benhar",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 643,
-    "post_code": "17033",
     "name": "Hassi Fedoul",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 644,
-    "post_code": "17034",
     "name": "Amourah",
     "wilaya_id": 17,
     "ar_name": "عمورة"
   },
   {
     "id": 645,
-    "post_code": "17035",
     "name": "Aïn Feka",
     "wilaya_id": 17,
     "ar_name": null
   },
   {
     "id": 646,
-    "post_code": "17036",
     "name": "Tadmit",
     "wilaya_id": 17,
     "ar_name": "تعضميت"
   },
   {
     "id": 647,
-    "post_code": "18001",
     "name": "Jijel",
     "wilaya_id": 18,
     "ar_name": "جيجل"
   },
   {
     "id": 648,
-    "post_code": "18002",
     "name": "Eraguene",
     "wilaya_id": 18,
     "ar_name": null
   },
   {
     "id": 649,
-    "post_code": "18003",
     "name": "El Aouana",
     "wilaya_id": 18,
     "ar_name": "العوانة"
   },
   {
     "id": 650,
-    "post_code": "18004",
     "name": "Ziama Mansouriah",
     "wilaya_id": 18,
     "ar_name": null
   },
   {
     "id": 651,
-    "post_code": "18005",
     "name": "Taher",
     "wilaya_id": 18,
     "ar_name": "الطاهير"
   },
   {
     "id": 652,
-    "post_code": "18006",
     "name": "Emir Abdelkader",
     "wilaya_id": 18,
     "ar_name": "الامير عبد القادر"
   },
   {
     "id": 653,
-    "post_code": "18007",
     "name": "Chekfa",
     "wilaya_id": 18,
     "ar_name": "الشقفة"
   },
   {
     "id": 654,
-    "post_code": "18008",
     "name": "Chahna",
     "wilaya_id": 18,
     "ar_name": "الشحنة"
   },
   {
     "id": 655,
-    "post_code": "18009",
     "name": "El Milia",
     "wilaya_id": 18,
     "ar_name": "الميلية"
   },
   {
     "id": 656,
-    "post_code": "18010",
     "name": "Sidi Maarouf",
     "wilaya_id": 18,
     "ar_name": "سيدي معروف"
   },
   {
     "id": 657,
-    "post_code": "18011",
     "name": "Settara",
     "wilaya_id": 18,
     "ar_name": "السطارة"
   },
   {
     "id": 658,
-    "post_code": "18012",
     "name": "El Ancer",
     "wilaya_id": 18,
     "ar_name": "العنصر"
   },
   {
     "id": 659,
-    "post_code": "18013",
     "name": "Sidi Abdelaziz",
     "wilaya_id": 18,
     "ar_name": "سيدي عبد العزيز"
   },
   {
     "id": 660,
-    "post_code": "18014",
     "name": "Kaous",
     "wilaya_id": 18,
     "ar_name": "قاوس"
   },
   {
     "id": 661,
-    "post_code": "18015",
     "name": "Ghebala",
     "wilaya_id": 18,
     "ar_name": "غبالة"
   },
   {
     "id": 662,
-    "post_code": "18016",
     "name": "Bouraoui Belhadef",
     "wilaya_id": 18,
     "ar_name": "بوراوي بلهادف"
   },
   {
     "id": 663,
-    "post_code": "18017",
     "name": "Djimla",
     "wilaya_id": 18,
     "ar_name": null
   },
   {
     "id": 664,
-    "post_code": "18018",
     "name": "Selma Benziada",
     "wilaya_id": 18,
     "ar_name": "سلمى بن زيادة"
   },
   {
     "id": 665,
-    "post_code": "18019",
     "name": "Boucif Ouled Askeur",
     "wilaya_id": 18,
     "ar_name": null
   },
   {
     "id": 666,
-    "post_code": "18020",
     "name": "El Kennar Nouchfi",
     "wilaya_id": 18,
     "ar_name": "القنار"
   },
   {
     "id": 667,
-    "post_code": "18021",
     "name": "Ouled Yahia Khedrouche",
     "wilaya_id": 18,
     "ar_name": null
   },
   {
     "id": 668,
-    "post_code": "18022",
     "name": "Boudriaa Ben Yadjis",
     "wilaya_id": 18,
     "ar_name": null
   },
   {
     "id": 669,
-    "post_code": "18023",
     "name": "Kheïri Oued Adjoul",
     "wilaya_id": 18,
     "ar_name": null
   },
   {
     "id": 670,
-    "post_code": "18024",
     "name": "Texenna",
     "wilaya_id": 18,
     "ar_name": null
   },
   {
     "id": 671,
-    "post_code": "18025",
     "name": "Djemaa Beni Habibi",
     "wilaya_id": 18,
     "ar_name": "الجمعة بني حبيبي"
   },
   {
     "id": 672,
-    "post_code": "18026",
     "name": "Bordj Tahar",
     "wilaya_id": 18,
     "ar_name": null
   },
   {
     "id": 673,
-    "post_code": "18027",
     "name": "Ouled Rabah",
     "wilaya_id": 18,
     "ar_name": "ولاد رابح"
   },
   {
     "id": 674,
-    "post_code": "18028",
     "name": "Ouadjana",
     "wilaya_id": 18,
     "ar_name": "وجانة"
   },
   {
     "id": 675,
-    "post_code": "19001",
     "name": "Sétif",
     "wilaya_id": 19,
     "ar_name": "سطيف‎"
   },
   {
     "id": 676,
-    "post_code": "19002",
     "name": "Aïn El Kebira",
     "wilaya_id": 19,
     "ar_name": "عين الكبيرة"
   },
   {
     "id": 677,
-    "post_code": "19003",
     "name": "Beni Aziz",
     "wilaya_id": 19,
     "ar_name": "بني عزيز"
   },
   {
     "id": 678,
-    "post_code": "19004",
     "name": "Ouled Si Ahmed",
     "wilaya_id": 19,
     "ar_name": null
   },
   {
     "id": 679,
-    "post_code": "19005",
     "name": "Boutaleb",
     "wilaya_id": 19,
     "ar_name": "بوطالب"
   },
   {
     "id": 680,
-    "post_code": "19006",
     "name": "Aïn Roua",
     "wilaya_id": 19,
     "ar_name": "عين الروى"
   },
   {
     "id": 681,
-    "post_code": "19007",
     "name": "Draa Kebila",
     "wilaya_id": 19,
     "ar_name": "ذراع قبيلة"
   },
   {
     "id": 682,
-    "post_code": "19008",
     "name": "Bir El Arch",
     "wilaya_id": 19,
     "ar_name": "بئر العرش"
   },
   {
     "id": 683,
-    "post_code": "19009",
     "name": "Beni Chebana",
     "wilaya_id": 19,
     "ar_name": "بني شبانة"
   },
   {
     "id": 684,
-    "post_code": "19010",
     "name": "Ouled Tebben",
     "wilaya_id": 19,
     "ar_name": "أولاد تبــان"
   },
   {
     "id": 685,
-    "post_code": "19011",
     "name": "Hamma",
     "wilaya_id": 19,
     "ar_name": "حــامة"
   },
   {
     "id": 686,
-    "post_code": "19012",
     "name": "Maaouia",
     "wilaya_id": 19,
     "ar_name": "معـاويـة"
   },
   {
     "id": 687,
-    "post_code": "19013",
     "name": "Aïn Legradj",
     "wilaya_id": 19,
     "ar_name": null
   },
   {
     "id": 688,
-    "post_code": "19014",
     "name": "Aïn Abessa",
     "wilaya_id": 19,
     "ar_name": "عين عباسـة"
   },
   {
     "id": 689,
-    "post_code": "19015",
     "name": "Dehamcha",
     "wilaya_id": 19,
     "ar_name": "الدهامشة"
   },
   {
     "id": 690,
-    "post_code": "19016",
     "name": "Babor",
     "wilaya_id": 19,
     "ar_name": "بابور"
   },
   {
     "id": 691,
-    "post_code": "19017",
     "name": "Guidjel",
     "wilaya_id": 19,
     "ar_name": "قجــال"
   },
   {
     "id": 692,
-    "post_code": "19018",
     "name": "Aïn Lahdjar",
     "wilaya_id": 19,
     "ar_name": "عين لحجـر"
   },
   {
     "id": 693,
-    "post_code": "19019",
     "name": "Bousselam",
     "wilaya_id": 19,
     "ar_name": "بوسلام"
   },
   {
     "id": 694,
-    "post_code": "19020",
     "name": "El Eulma",
     "wilaya_id": 19,
     "ar_name": "العلمة"
   },
   {
     "id": 695,
-    "post_code": "19021",
     "name": "Djemila",
     "wilaya_id": 19,
     "ar_name": "جميلـة"
   },
   {
     "id": 696,
-    "post_code": "19022",
     "name": "Aït Wertilan",
     "wilaya_id": 19,
     "ar_name": null
   },
   {
     "id": 697,
-    "post_code": "19023",
     "name": "Rasfa",
     "wilaya_id": 19,
     "ar_name": null
   },
   {
     "id": 698,
-    "post_code": "19024",
     "name": "Ouled Addouane",
     "wilaya_id": 19,
     "ar_name": "أولاد عدوان"
   },
   {
     "id": 699,
-    "post_code": "19025",
     "name": "Belaa",
     "wilaya_id": 19,
     "ar_name": "البلاعة"
   },
   {
     "id": 700,
-    "post_code": "19026",
     "name": "Aïn Arnat",
     "wilaya_id": 19,
     "ar_name": "عين أرنـات"
   },
   {
     "id": 701,
-    "post_code": "19027",
     "name": "Amoucha",
     "wilaya_id": 19,
     "ar_name": "عموشة"
   },
   {
     "id": 702,
-    "post_code": "19028",
     "name": "Aïn Oulmene",
     "wilaya_id": 19,
     "ar_name": null
   },
   {
     "id": 703,
-    "post_code": "19029",
     "name": "Beidha Bordj",
     "wilaya_id": 19,
     "ar_name": "بيضاء برج"
   },
   {
     "id": 704,
-    "post_code": "19030",
     "name": "Bouandas",
     "wilaya_id": 19,
     "ar_name": "بوعنداس"
   },
   {
     "id": 705,
-    "post_code": "19031",
     "name": "Bazer Sakhra",
     "wilaya_id": 19,
     "ar_name": "بازر الصخرة"
   },
   {
     "id": 706,
-    "post_code": "19032",
     "name": "Hammam Guergour",
     "wilaya_id": 19,
     "ar_name": "حمام قرقور"
   },
   {
     "id": 707,
-    "post_code": "19033",
     "name": "Mezloug",
     "wilaya_id": 19,
     "ar_name": "مزلوق"
   },
   {
     "id": 708,
-    "post_code": "19034",
     "name": "Bir Haddada",
     "wilaya_id": 19,
     "ar_name": "بئر حدادة"
   },
   {
     "id": 709,
-    "post_code": "19035",
     "name": "Serdj El Ghoul",
     "wilaya_id": 19,
     "ar_name": "سرج الغول"
   },
   {
     "id": 710,
-    "post_code": "19036",
     "name": "Harbil",
     "wilaya_id": 19,
     "ar_name": "حربيل"
   },
   {
     "id": 711,
-    "post_code": "19037",
     "name": "El Ouricia",
     "wilaya_id": 19,
     "ar_name": "الأورسية"
   },
   {
     "id": 712,
-    "post_code": "19038",
     "name": "Tizi N'Bechar",
     "wilaya_id": 19,
     "ar_name": null
   },
   {
     "id": 713,
-    "post_code": "19039",
     "name": "Salah Bey",
     "wilaya_id": 19,
     "ar_name": "صـالح باي"
   },
   {
     "id": 714,
-    "post_code": "19040",
     "name": "Aïn Azel",
     "wilaya_id": 19,
     "ar_name": null
   },
   {
     "id": 715,
-    "post_code": "19041",
     "name": "Guenzet",
     "wilaya_id": 19,
     "ar_name": "ڨنزات"
   },
   {
     "id": 716,
-    "post_code": "19042",
     "name": "Talaifacene",
     "wilaya_id": 19,
     "ar_name": "تالة إيفاسن"
   },
   {
     "id": 717,
-    "post_code": "19043",
     "name": "Bougaa",
     "wilaya_id": 19,
     "ar_name": "بوقاعـة"
   },
   {
     "id": 718,
-    "post_code": "19044",
     "name": "Beni Fouda",
     "wilaya_id": 19,
     "ar_name": "بني فودة"
   },
   {
     "id": 719,
-    "post_code": "19045",
     "name": "Tachouda",
     "wilaya_id": 19,
     "ar_name": "تاشودة"
   },
   {
     "id": 720,
-    "post_code": "19046",
     "name": "Beni Mouhli",
     "wilaya_id": 19,
     "ar_name": "إيث موحلي"
   },
   {
     "id": 721,
-    "post_code": "19047",
     "name": "Ouled Sabor",
     "wilaya_id": 19,
     "ar_name": "أولاد صـابر"
   },
   {
     "id": 722,
-    "post_code": "19048",
     "name": "Guellal",
     "wilaya_id": 19,
     "ar_name": "قلال"
   },
   {
     "id": 723,
-    "post_code": "19049",
     "name": "Aïn Sebt",
     "wilaya_id": 19,
     "ar_name": "عين السبت"
   },
   {
     "id": 724,
-    "post_code": "19050",
     "name": "Hammam Soukhna",
     "wilaya_id": 19,
     "ar_name": null
   },
   {
     "id": 725,
-    "post_code": "19051",
     "name": "Aït Naoual Mezada",
     "wilaya_id": 19,
     "ar_name": "آيت نوال مزادة"
   },
   {
     "id": 726,
-    "post_code": "19052",
     "name": "Ksar El Abtal",
     "wilaya_id": 19,
     "ar_name": "قصرالأبطال"
   },
   {
     "id": 727,
-    "post_code": "19053",
     "name": "Beni Hocine",
     "wilaya_id": 19,
     "ar_name": "بني حسين"
   },
   {
     "id": 728,
-    "post_code": "19054",
     "name": "Aït Tizi",
     "wilaya_id": 19,
     "ar_name": "آيت تيزي"
   },
   {
     "id": 729,
-    "post_code": "19055",
     "name": "Maoklane",
     "wilaya_id": 19,
     "ar_name": null
   },
   {
     "id": 730,
-    "post_code": "19056",
     "name": "Guelta Zerka",
     "wilaya_id": 19,
     "ar_name": "القلتة الزرقاء"
   },
   {
     "id": 731,
-    "post_code": "19057",
     "name": "Oued El Barad",
     "wilaya_id": 19,
     "ar_name": "واد البارد"
   },
   {
     "id": 732,
-    "post_code": "19058",
     "name": "Taya",
     "wilaya_id": 19,
     "ar_name": "طاية"
   },
   {
     "id": 733,
-    "post_code": "19059",
     "name": "El Ouldja",
     "wilaya_id": 19,
     "ar_name": "الولجـة"
   },
   {
     "id": 734,
-    "post_code": "19060",
     "name": "Tella",
     "wilaya_id": 19,
     "ar_name": "التلة"
   },
   {
     "id": 735,
-    "post_code": "20001",
     "name": "Saïda",
     "wilaya_id": 20,
     "ar_name": "سعيدة"
   },
   {
     "id": 736,
-    "post_code": "20002",
     "name": "Doui Thabet",
     "wilaya_id": 20,
     "ar_name": "دوى ثابت"
   },
   {
     "id": 737,
-    "post_code": "20003",
     "name": "Ain El Hadjar",
     "wilaya_id": 20,
     "ar_name": "عين الحجر"
   },
   {
     "id": 738,
-    "post_code": "20004",
     "name": "Ouled Khaled",
     "wilaya_id": 20,
     "ar_name": "أولاد خالد"
   },
   {
     "id": 739,
-    "post_code": "20005",
     "name": "Moulay Larbi",
     "wilaya_id": 20,
     "ar_name": "موالي العربي"
   },
   {
     "id": 740,
-    "post_code": "20006",
     "name": "Youb",
     "wilaya_id": 20,
     "ar_name": "يوب"
   },
   {
     "id": 741,
-    "post_code": "20007",
     "name": "Hounet",
     "wilaya_id": 20,
     "ar_name": "هونت"
   },
   {
     "id": 742,
-    "post_code": "20008",
     "name": "Sidi Amar",
     "wilaya_id": 20,
     "ar_name": "يدي عمر"
   },
   {
     "id": 743,
-    "post_code": "20009",
     "name": "Sidi Boubekeur",
     "wilaya_id": 20,
     "ar_name": "سيدي بوبكر"
   },
   {
     "id": 744,
-    "post_code": "20010",
     "name": "El Hassasna",
     "wilaya_id": 20,
     "ar_name": "حساسنة"
   },
   {
     "id": 745,
-    "post_code": "20011",
     "name": "Maamora",
     "wilaya_id": 20,
     "ar_name": "معمورة"
   },
   {
     "id": 746,
-    "post_code": "20012",
     "name": "Sidi Ahmed",
     "wilaya_id": 20,
     "ar_name": "سيدي أحمد"
   },
   {
     "id": 747,
-    "post_code": "20013",
     "name": "Aïn Sekhouna",
     "wilaya_id": 20,
     "ar_name": "العين السخونة"
   },
   {
     "id": 748,
-    "post_code": "20014",
     "name": "Ouled Brahim",
     "wilaya_id": 20,
     "ar_name": "أولاد ابراھيم"
   },
   {
     "id": 749,
-    "post_code": "20015",
     "name": "Tircine",
     "wilaya_id": 20,
     "ar_name": "تيرسين"
   },
   {
     "id": 750,
-    "post_code": "20016",
     "name": "Aïn Soltane",
     "wilaya_id": 20,
     "ar_name": "عين السلطان"
   },
   {
     "id": 751,
-    "post_code": "21001",
     "name": "Skikda",
     "wilaya_id": 21,
     "ar_name": "سكيكدة"
   },
   {
     "id": 752,
-    "post_code": "21002",
     "name": "Aïn Zouit",
     "wilaya_id": 21,
     "ar_name": "عين زويت"
   },
   {
     "id": 753,
-    "post_code": "21003",
     "name": "El Hadaiek",
     "wilaya_id": 21,
     "ar_name": null
   },
   {
     "id": 754,
-    "post_code": "21004",
     "name": "Azzaba",
     "wilaya_id": 21,
     "ar_name": "عزابة"
   },
   {
     "id": 755,
-    "post_code": "21005",
     "name": "Djendel Saadi Mohamed",
     "wilaya_id": 21,
     "ar_name": null
   },
   {
     "id": 756,
-    "post_code": "21006",
     "name": "Aïn Charchar",
     "wilaya_id": 21,
     "ar_name": null
   },
   {
     "id": 757,
-    "post_code": "21007",
     "name": "Bekkouche Lakhdar",
     "wilaya_id": 21,
     "ar_name": "بكوش لخضر"
   },
   {
     "id": 758,
-    "post_code": "21008",
     "name": "Ben Azzouz",
     "wilaya_id": 21,
     "ar_name": "بن عزوز"
   },
   {
     "id": 759,
-    "post_code": "21009",
     "name": "Es Sebt",
     "wilaya_id": 21,
     "ar_name": "السبت"
   },
   {
     "id": 760,
-    "post_code": "21010",
     "name": "Collo",
     "wilaya_id": 21,
     "ar_name": "القل"
   },
   {
     "id": 761,
-    "post_code": "21011",
     "name": "Beni Zid",
     "wilaya_id": 21,
     "ar_name": "بنى زيد"
   },
   {
     "id": 762,
-    "post_code": "21012",
     "name": "Kerkera",
     "wilaya_id": 21,
     "ar_name": "كركرة"
   },
   {
     "id": 763,
-    "post_code": "21013",
     "name": "Ouled Attia",
     "wilaya_id": 21,
     "ar_name": "أولاد عطية"
   },
   {
     "id": 764,
-    "post_code": "21014",
     "name": "Oued Zehour",
     "wilaya_id": 21,
     "ar_name": "وادي الزهور"
   },
   {
     "id": 765,
-    "post_code": "21015",
     "name": "Zitouna",
     "wilaya_id": 21,
     "ar_name": "الزيتونة"
   },
   {
     "id": 766,
-    "post_code": "21016",
     "name": "El Harrouch",
     "wilaya_id": 21,
     "ar_name": "الحروش"
   },
   {
     "id": 767,
-    "post_code": "21017",
     "name": "Zerdaza",
     "wilaya_id": 21,
     "ar_name": null
   },
   {
     "id": 768,
-    "post_code": "21018",
     "name": "Ouled Hbaba",
     "wilaya_id": 21,
     "ar_name": null
   },
   {
     "id": 769,
-    "post_code": "21019",
     "name": "Sidi Mezghiche",
     "wilaya_id": 21,
     "ar_name": "سيدي مزغيش"
   },
   {
     "id": 770,
-    "post_code": "21020",
     "name": "Emdjez Edchich",
     "wilaya_id": 21,
     "ar_name": "مجاز الدشيش"
   },
   {
     "id": 771,
-    "post_code": "21021",
     "name": "Beni Oulbane",
     "wilaya_id": 21,
     "ar_name": "بني والبان"
   },
   {
     "id": 772,
-    "post_code": "21022",
     "name": "Aïn Bouziane",
     "wilaya_id": 21,
     "ar_name": "عين بوزيان"
   },
   {
     "id": 773,
-    "post_code": "21023",
     "name": "Ramdane Djamel",
     "wilaya_id": 21,
     "ar_name": "رمضان جمال"
   },
   {
     "id": 774,
-    "post_code": "21024",
     "name": "Beni Bechir",
     "wilaya_id": 21,
     "ar_name": null
   },
   {
     "id": 775,
-    "post_code": "21025",
     "name": "Salah Bouchaour",
     "wilaya_id": 21,
     "ar_name": "صالح بوالشعور"
   },
   {
     "id": 776,
-    "post_code": "21026",
     "name": "Tamalous",
     "wilaya_id": 21,
     "ar_name": "تمالوس"
   },
   {
     "id": 777,
-    "post_code": "21027",
     "name": "Aïn Kechra",
     "wilaya_id": 21,
     "ar_name": "عين قشرة"
   },
   {
     "id": 778,
-    "post_code": "21028",
     "name": "Oum Toub",
     "wilaya_id": 21,
     "ar_name": "أم الطوب"
   },
   {
     "id": 779,
-    "post_code": "21029",
     "name": "Bin El Ouiden",
     "wilaya_id": 21,
     "ar_name": null
   },
   {
     "id": 780,
-    "post_code": "21030",
     "name": "Filfila",
     "wilaya_id": 21,
     "ar_name": "فلفلة"
   },
   {
     "id": 781,
-    "post_code": "21031",
     "name": "Cheraia",
     "wilaya_id": 21,
     "ar_name": "الشرايع"
   },
   {
     "id": 782,
-    "post_code": "21032",
     "name": "Kanoua",
     "wilaya_id": 21,
     "ar_name": "قنواع"
   },
   {
     "id": 783,
-    "post_code": "21033",
     "name": "El Ghedir",
     "wilaya_id": 21,
     "ar_name": "الغدير"
   },
   {
     "id": 784,
-    "post_code": "21034",
     "name": "Bouchtata",
     "wilaya_id": 21,
     "ar_name": "بوشطاطة"
   },
   {
     "id": 785,
-    "post_code": "21035",
     "name": "Ouldja Boulballout",
     "wilaya_id": 21,
     "ar_name": null
   },
   {
     "id": 786,
-    "post_code": "21036",
     "name": "Kheneg Mayoum",
     "wilaya_id": 21,
     "ar_name": "خنق مايوم"
   },
   {
     "id": 787,
-    "post_code": "21037",
     "name": "Hamadi Krouma",
     "wilaya_id": 21,
     "ar_name": "حمادي كرومة"
   },
   {
     "id": 788,
-    "post_code": "21038",
     "name": "El Marsa",
     "wilaya_id": 21,
     "ar_name": "المرسى"
   },
   {
     "id": 789,
-    "post_code": "22001",
     "name": "Sidi Bel Abbes",
     "wilaya_id": 22,
     "ar_name": "سيدي بلعباس"
   },
   {
     "id": 790,
-    "post_code": "22002",
     "name": "Tessala",
     "wilaya_id": 22,
     "ar_name": "تسالة"
   },
   {
     "id": 791,
-    "post_code": "22003",
     "name": "Sidi Brahim",
     "wilaya_id": 22,
     "ar_name": "سيدي ابراهيم"
   },
   {
     "id": 792,
-    "post_code": "22004",
     "name": "Mostefa Ben Brahim",
     "wilaya_id": 22,
     "ar_name": "مصطفى بن ابراهيم"
   },
   {
     "id": 793,
-    "post_code": "22005",
     "name": "Telagh",
     "wilaya_id": 22,
     "ar_name": "تلاغ"
   },
   {
     "id": 794,
-    "post_code": "22006",
     "name": "Mezaourou",
     "wilaya_id": 22,
     "ar_name": "مزاورو"
   },
   {
     "id": 795,
-    "post_code": "22007",
     "name": "Boukhanafis",
     "wilaya_id": 22,
     "ar_name": "بوخنفيس"
   },
   {
     "id": 796,
-    "post_code": "22008",
     "name": "Sidi Ali Boussidi",
     "wilaya_id": 22,
     "ar_name": "سيدي علي بوسيدي"
   },
   {
     "id": 797,
-    "post_code": "22009",
     "name": "Badredine El Mokrani",
     "wilaya_id": 22,
     "ar_name": "بدر الدين المقراني"
   },
   {
     "id": 798,
-    "post_code": "22010",
     "name": "Marhoum",
     "wilaya_id": 22,
     "ar_name": "مرحوم"
   },
   {
     "id": 799,
-    "post_code": "22011",
     "name": "Tafissour",
     "wilaya_id": 22,
     "ar_name": "تفسور"
   },
   {
     "id": 800,
-    "post_code": "22012",
     "name": "Amarnas",
     "wilaya_id": 22,
     "ar_name": "العمارنة"
   },
   {
     "id": 801,
-    "post_code": "22013",
     "name": "Tilmouni",
     "wilaya_id": 22,
     "ar_name": "تلموني"
   },
   {
     "id": 802,
-    "post_code": "22014",
     "name": "Sidi Lahcene",
     "wilaya_id": 22,
     "ar_name": "سيدي لحسن"
   },
   {
     "id": 803,
-    "post_code": "22015",
     "name": "Aïn Thrid",
     "wilaya_id": 22,
     "ar_name": "عين التريد"
   },
   {
     "id": 804,
-    "post_code": "22016",
     "name": "Makedra",
     "wilaya_id": 22,
     "ar_name": "مكدرة"
   },
   {
     "id": 805,
-    "post_code": "22017",
     "name": "Tenira",
     "wilaya_id": 22,
     "ar_name": "تنيرة"
   },
   {
     "id": 806,
-    "post_code": "22018",
     "name": "Moulay Slissen",
     "wilaya_id": 22,
     "ar_name": "مولاي سليسن"
   },
   {
     "id": 807,
-    "post_code": "22019",
     "name": "El Haçaiba",
     "wilaya_id": 22,
     "ar_name": "الحصيبة"
   },
   {
     "id": 808,
-    "post_code": "22020",
     "name": "Hassi Zehana",
     "wilaya_id": 22,
     "ar_name": "حاسي زهانة"
   },
   {
     "id": 809,
-    "post_code": "22021",
     "name": "Tabia",
     "wilaya_id": 22,
     "ar_name": "طابية"
   },
   {
     "id": 810,
-    "post_code": "22022",
     "name": "Merine",
     "wilaya_id": 22,
     "ar_name": "مرين"
   },
   {
     "id": 811,
-    "post_code": "22023",
     "name": "Ras El Ma",
     "wilaya_id": 22,
     "ar_name": "رأس الماء"
   },
   {
     "id": 812,
-    "post_code": "22024",
     "name": "Aïn Tindamine",
     "wilaya_id": 22,
     "ar_name": "عين تندامين"
   },
   {
     "id": 813,
-    "post_code": "22025",
     "name": "Aïn Kada",
     "wilaya_id": 22,
     "ar_name": "عين قادة"
   },
   {
     "id": 814,
-    "post_code": "22026",
     "name": "M'Cid",
     "wilaya_id": 22,
     "ar_name": null
   },
   {
     "id": 815,
-    "post_code": "22027",
     "name": "Sidi Khaled",
     "wilaya_id": 22,
     "ar_name": "سيدي خالد"
   },
   {
     "id": 816,
-    "post_code": "22028",
     "name": "Aïn El Berd",
     "wilaya_id": 22,
     "ar_name": "عين البرد"
   },
   {
     "id": 817,
-    "post_code": "22029",
     "name": "Sfisef",
     "wilaya_id": 22,
     "ar_name": null
   },
   {
     "id": 818,
-    "post_code": "22030",
     "name": "Aïn Adden",
     "wilaya_id": 22,
     "ar_name": "عين عدان"
   },
   {
     "id": 819,
-    "post_code": "22031",
     "name": "Oued Taourira",
     "wilaya_id": 22,
     "ar_name": "واد تاوريرة"
   },
   {
     "id": 820,
-    "post_code": "22032",
     "name": "Dhaya",
     "wilaya_id": 22,
     "ar_name": "الظاية"
   },
   {
     "id": 821,
-    "post_code": "22033",
     "name": "Zerouala",
     "wilaya_id": 22,
     "ar_name": "زروالة"
   },
   {
     "id": 822,
-    "post_code": "22034",
     "name": "Lamtar",
     "wilaya_id": 22,
     "ar_name": "لمطار"
   },
   {
     "id": 823,
-    "post_code": "22035",
     "name": "Sidi Chaib",
     "wilaya_id": 22,
     "ar_name": "سيدي شعيب"
   },
   {
     "id": 824,
-    "post_code": "22036",
     "name": "Sidi Daho des Zairs",
     "wilaya_id": 22,
     "ar_name": null
   },
   {
     "id": 825,
-    "post_code": "22037",
     "name": "Oued Sebaa",
     "wilaya_id": 22,
     "ar_name": null
   },
   {
     "id": 826,
-    "post_code": "22038",
     "name": "Boudjebaa El Bordj",
     "wilaya_id": 22,
     "ar_name": "بوجبهة البرج"
   },
   {
     "id": 827,
-    "post_code": "22039",
     "name": "Sehala Thaoura",
     "wilaya_id": 22,
     "ar_name": "سهالة الثورة"
   },
   {
     "id": 828,
-    "post_code": "22040",
     "name": "Sidi Yacoub",
     "wilaya_id": 22,
     "ar_name": "سيدي يعقوب"
   },
   {
     "id": 829,
-    "post_code": "22041",
     "name": "Sidi Hamadouche",
     "wilaya_id": 22,
     "ar_name": "سيدي حمادوش"
   },
   {
     "id": 830,
-    "post_code": "22042",
     "name": "Belarbi",
     "wilaya_id": 22,
     "ar_name": "بلعربي"
   },
   {
     "id": 831,
-    "post_code": "22043",
     "name": "Oued Sefioun",
     "wilaya_id": 22,
     "ar_name": "واد سفيون"
   },
   {
     "id": 832,
-    "post_code": "22044",
     "name": "Teghalimet",
     "wilaya_id": 22,
     "ar_name": "تغاليمت"
   },
   {
     "id": 833,
-    "post_code": "22045",
     "name": "Ben Badis",
     "wilaya_id": 22,
     "ar_name": "ابن باديس"
   },
   {
     "id": 834,
-    "post_code": "22046",
     "name": "Sidi Ali Benyoub",
     "wilaya_id": 22,
     "ar_name": "سيدي علي بن يوب"
   },
   {
     "id": 835,
-    "post_code": "22047",
     "name": "Chettouane Belaila",
     "wilaya_id": 22,
     "ar_name": null
   },
   {
     "id": 836,
-    "post_code": "22048",
     "name": "Bir El Hammam",
     "wilaya_id": 22,
     "ar_name": "بئر الحمام"
   },
   {
     "id": 837,
-    "post_code": "22049",
     "name": "Taoudmout",
     "wilaya_id": 22,
     "ar_name": "تاودموت"
   },
   {
     "id": 838,
-    "post_code": "22050",
     "name": "Redjem Demouche",
     "wilaya_id": 22,
     "ar_name": "رجم دموش"
   },
   {
     "id": 839,
-    "post_code": "22051",
     "name": "Benachiba Chelia",
     "wilaya_id": 22,
     "ar_name": "بن عشيبة شلية"
   },
   {
     "id": 840,
-    "post_code": "22052",
     "name": "Hassi Dahou",
     "wilaya_id": 22,
     "ar_name": "حاسي دحو"
   },
   {
     "id": 841,
-    "post_code": "23001",
     "name": "Annaba",
     "wilaya_id": 23,
     "ar_name": "عنابة"
   },
   {
     "id": 842,
-    "post_code": "23002",
     "name": "Berrahal",
     "wilaya_id": 23,
     "ar_name": null
   },
   {
     "id": 843,
-    "post_code": "23003",
     "name": "El Hadjar",
     "wilaya_id": 23,
     "ar_name": "الحجار"
   },
   {
     "id": 844,
-    "post_code": "23004",
     "name": "Eulma",
     "wilaya_id": 23,
     "ar_name": "العلمة"
   },
   {
     "id": 845,
-    "post_code": "23005",
     "name": "El Bouni",
     "wilaya_id": 23,
     "ar_name": "البوني"
   },
   {
     "id": 846,
-    "post_code": "23006",
     "name": "Oued El Aneb",
     "wilaya_id": 23,
     "ar_name": "وادي العنب"
   },
   {
     "id": 847,
-    "post_code": "23007",
     "name": "Cheurfa",
     "wilaya_id": 23,
     "ar_name": "الشرفة"
   },
   {
     "id": 848,
-    "post_code": "23008",
     "name": "Seraïdi",
     "wilaya_id": 23,
     "ar_name": "سرايدي"
   },
   {
     "id": 849,
-    "post_code": "23009",
     "name": "Aïn Berda",
     "wilaya_id": 23,
     "ar_name": "عين الباردة"
   },
   {
     "id": 850,
-    "post_code": "23010",
     "name": "Chetaïbi",
     "wilaya_id": 23,
     "ar_name": "شطايبي"
   },
   {
     "id": 851,
-    "post_code": "23011",
     "name": "Sidi Amar",
     "wilaya_id": 23,
     "ar_name": null
   },
   {
     "id": 852,
-    "post_code": "23012",
     "name": "Treat",
     "wilaya_id": 23,
     "ar_name": "التريعات"
   },
   {
     "id": 853,
-    "post_code": "24001",
     "name": "Guelma",
     "wilaya_id": 24,
     "ar_name": "قالمة"
   },
   {
     "id": 854,
-    "post_code": "24002",
     "name": "Nechmaya",
     "wilaya_id": 24,
     "ar_name": "نشماية"
   },
   {
     "id": 855,
-    "post_code": "24003",
     "name": "Bouati Mahmoud",
     "wilaya_id": 24,
     "ar_name": "بوعاتي محمود"
   },
   {
     "id": 856,
-    "post_code": "24004",
     "name": "Oued Zenati",
     "wilaya_id": 24,
     "ar_name": "وادي الزناتي"
   },
   {
     "id": 857,
-    "post_code": "24005",
     "name": "Tamlouka",
     "wilaya_id": 24,
     "ar_name": "تاملوكة"
   },
   {
     "id": 858,
-    "post_code": "24006",
     "name": "Oued Fragha",
     "wilaya_id": 24,
     "ar_name": "وادي فراغة"
   },
   {
     "id": 859,
-    "post_code": "24007",
     "name": "Aïn Sandel",
     "wilaya_id": 24,
     "ar_name": "عين صندل"
   },
   {
     "id": 860,
-    "post_code": "24008",
     "name": "Ras El Agba",
     "wilaya_id": 24,
     "ar_name": "راس العقبة"
   },
   {
     "id": 861,
-    "post_code": "24009",
     "name": "Dahouara",
     "wilaya_id": 24,
     "ar_name": "الدهوارة"
   },
   {
     "id": 862,
-    "post_code": "24010",
     "name": "Belkheir",
     "wilaya_id": 24,
     "ar_name": null
   },
   {
     "id": 863,
-    "post_code": "24011",
     "name": "Ben Djerrah",
     "wilaya_id": 24,
     "ar_name": null
   },
   {
     "id": 864,
-    "post_code": "24012",
     "name": "Bouhamdane",
     "wilaya_id": 24,
     "ar_name": null
   },
   {
     "id": 865,
-    "post_code": "24013",
     "name": "Aïn Makhlouf",
     "wilaya_id": 24,
     "ar_name": "عين مخلوف"
   },
   {
     "id": 866,
-    "post_code": "24014",
     "name": "Aïn Ben Beida",
     "wilaya_id": 24,
     "ar_name": "عين بن بيضاء"
   },
   {
     "id": 867,
-    "post_code": "24015",
     "name": "Khezarra",
     "wilaya_id": 24,
     "ar_name": null
   },
   {
     "id": 868,
-    "post_code": "24016",
     "name": "Beni Mezline",
     "wilaya_id": 24,
     "ar_name": "بني مزلين"
   },
   {
     "id": 869,
-    "post_code": "24017",
     "name": "Bouhachana",
     "wilaya_id": 24,
     "ar_name": null
   },
   {
     "id": 870,
-    "post_code": "24018",
     "name": "Guellat Bou Sbaa",
     "wilaya_id": 24,
     "ar_name": null
   },
   {
     "id": 871,
-    "post_code": "24019",
     "name": "Hammam Debagh",
     "wilaya_id": 24,
     "ar_name": null
   },
   {
     "id": 872,
-    "post_code": "24020",
     "name": "El Fedjoudj",
     "wilaya_id": 24,
     "ar_name": "الفجوج"
   },
   {
     "id": 873,
-    "post_code": "24021",
     "name": "Bordj Sabath",
     "wilaya_id": 24,
     "ar_name": null
   },
   {
     "id": 874,
-    "post_code": "24022",
     "name": "Hammam N'Bail",
     "wilaya_id": 24,
     "ar_name": null
   },
   {
     "id": 875,
-    "post_code": "24023",
     "name": "Aïn Larbi",
     "wilaya_id": 24,
     "ar_name": "عين العربى"
   },
   {
     "id": 876,
-    "post_code": "24024",
     "name": "Medjez Amar",
     "wilaya_id": 24,
     "ar_name": "مجاز عمار"
   },
   {
     "id": 877,
-    "post_code": "24025",
     "name": "Bouchegouf",
     "wilaya_id": 24,
     "ar_name": "بوشقوف"
   },
   {
     "id": 878,
-    "post_code": "24026",
     "name": "Héliopolis",
     "wilaya_id": 24,
     "ar_name": "ھيليوبوليس"
   },
   {
     "id": 879,
-    "post_code": "24027",
     "name": "Houari Boumédiène",
     "wilaya_id": 24,
     "ar_name": "هواري بومدين"
   },
   {
     "id": 880,
-    "post_code": "24028",
     "name": "Roknia",
     "wilaya_id": 24,
     "ar_name": "الركنية"
   },
   {
     "id": 881,
-    "post_code": "24029",
     "name": "Sellaoua Announa",
     "wilaya_id": 24,
     "ar_name": null
   },
   {
     "id": 882,
-    "post_code": "24030",
     "name": "Medjez Sfa",
     "wilaya_id": 24,
     "ar_name": "مجاز الصفاء"
   },
   {
     "id": 883,
-    "post_code": "24031",
     "name": "Boumahra Ahmed",
     "wilaya_id": 24,
     "ar_name": "بومهرة أحمد"
   },
   {
     "id": 884,
-    "post_code": "24032",
     "name": "Aïn Reggada",
     "wilaya_id": 24,
     "ar_name": "عين رقادة"
   },
   {
     "id": 885,
-    "post_code": "24033",
     "name": "Oued Cheham",
     "wilaya_id": 24,
     "ar_name": "وادي الشحم"
   },
   {
     "id": 886,
-    "post_code": "24034",
     "name": "Djeballah Khemissi",
     "wilaya_id": 24,
     "ar_name": "جبالة لخميسي"
   },
   {
     "id": 887,
-    "post_code": "25001",
     "name": "Constantine",
     "wilaya_id": 25,
     "ar_name": "قسنطينة"
   },
   {
     "id": 888,
-    "post_code": "25002",
     "name": "Hamma Bouziane",
     "wilaya_id": 25,
     "ar_name": "حامة بوزيان"
   },
   {
     "id": 889,
-    "post_code": "25003",
     "name": "Ibn Badis",
     "wilaya_id": 25,
     "ar_name": "إبن باديس"
   },
   {
     "id": 890,
-    "post_code": "25004",
     "name": "Zighoud Youcef",
     "wilaya_id": 25,
     "ar_name": "زيغود يوسف"
   },
   {
     "id": 891,
-    "post_code": "25005",
     "name": "Didouche Mourad",
     "wilaya_id": 25,
     "ar_name": "ديدوش مراد"
   },
   {
     "id": 892,
-    "post_code": "25006",
     "name": "El Khroub",
     "wilaya_id": 25,
     "ar_name": "الخروب"
   },
   {
     "id": 893,
-    "post_code": "25007",
     "name": "Aïn Abid",
     "wilaya_id": 25,
     "ar_name": "عين عبيد"
   },
   {
     "id": 894,
-    "post_code": "25008",
     "name": "Beni Hamiden",
     "wilaya_id": 25,
     "ar_name": "بني حميدان"
   },
   {
     "id": 895,
-    "post_code": "25009",
     "name": "Ouled Rahmoune",
     "wilaya_id": 25,
     "ar_name": "أولاد رحمون"
   },
   {
     "id": 896,
-    "post_code": "25010",
     "name": "Aïn Smara",
     "wilaya_id": 25,
     "ar_name": "عين سمارة"
   },
   {
     "id": 897,
-    "post_code": "25011",
     "name": "Messaoud Boudjriou",
     "wilaya_id": 25,
     "ar_name": null
   },
   {
     "id": 898,
-    "post_code": "25012",
     "name": "Ibn Ziad",
     "wilaya_id": 25,
     "ar_name": "ابن زياد"
   },
   {
     "id": 899,
-    "post_code": "26001",
     "name": "Médéa",
     "wilaya_id": 26,
     "ar_name": "المدية"
   },
   {
     "id": 900,
-    "post_code": "26002",
     "name": "Ouzera",
     "wilaya_id": 26,
     "ar_name": "وزرة"
   },
   {
     "id": 901,
-    "post_code": "26003",
     "name": "Ouled Maaref",
     "wilaya_id": 26,
     "ar_name": "أولاد معرف"
   },
   {
     "id": 902,
-    "post_code": "26004",
     "name": "Aïn Boucif",
     "wilaya_id": 26,
     "ar_name": "عين بوسيف"
   },
   {
     "id": 903,
-    "post_code": "26005",
     "name": "Aissaouia",
     "wilaya_id": 26,
     "ar_name": "العيساوية"
   },
   {
     "id": 904,
-    "post_code": "26006",
     "name": "Ouled Deide",
     "wilaya_id": 26,
     "ar_name": "أولاد دايد"
   },
   {
     "id": 905,
-    "post_code": "26007",
     "name": "El Omaria",
     "wilaya_id": 26,
     "ar_name": null
   },
   {
     "id": 906,
-    "post_code": "26008",
     "name": "Derrag",
     "wilaya_id": 26,
     "ar_name": "دراڨ"
   },
   {
     "id": 907,
-    "post_code": "26009",
     "name": "El Guelb El Kebir",
     "wilaya_id": 26,
     "ar_name": null
   },
   {
     "id": 908,
-    "post_code": "26010",
     "name": "Bou Aiche",
     "wilaya_id": 26,
     "ar_name": null
   },
   {
     "id": 909,
-    "post_code": "26011",
     "name": "Mezerana",
     "wilaya_id": 26,
     "ar_name": null
   },
   {
     "id": 910,
-    "post_code": "26012",
     "name": "Ouled Brahim",
     "wilaya_id": 26,
     "ar_name": "أولاد إبراهيم"
   },
   {
     "id": 911,
-    "post_code": "26013",
     "name": "Moudjbar",
     "wilaya_id": 26,
     "ar_name": null
   },
   {
     "id": 912,
-    "post_code": "26014",
     "name": "Sidi Ziane",
     "wilaya_id": 26,
     "ar_name": "سيدي زيان"
   },
   {
     "id": 913,
-    "post_code": "26015",
     "name": "Tamesguida",
     "wilaya_id": 26,
     "ar_name": "تمزڨيدة"
   },
   {
     "id": 914,
-    "post_code": "26016",
     "name": "El Hamdania",
     "wilaya_id": 26,
     "ar_name": "الحمدانية"
   },
   {
     "id": 915,
-    "post_code": "26017",
     "name": "Kef Lakhdar",
     "wilaya_id": 26,
     "ar_name": "الكاف الأخضر"
   },
   {
     "id": 916,
-    "post_code": "26018",
     "name": "Chellalet El Adhaoura",
     "wilaya_id": 26,
     "ar_name": null
   },
   {
     "id": 917,
-    "post_code": "26019",
     "name": "Bouskene",
     "wilaya_id": 26,
     "ar_name": "بوسكن"
   },
   {
     "id": 918,
-    "post_code": "26020",
     "name": "Rebaia",
     "wilaya_id": 26,
     "ar_name": "الربعية"
   },
   {
     "id": 919,
-    "post_code": "26021",
     "name": "Bouchrahil",
     "wilaya_id": 26,
     "ar_name": "بوشراحيل"
   },
   {
     "id": 920,
-    "post_code": "26022",
     "name": "Ouled Hellal",
     "wilaya_id": 26,
     "ar_name": "أولاد هلال"
   },
   {
     "id": 921,
-    "post_code": "26023",
     "name": "Tafraout",
     "wilaya_id": 26,
     "ar_name": "تافراوت"
   },
   {
     "id": 922,
-    "post_code": "26024",
     "name": "Baata",
     "wilaya_id": 26,
     "ar_name": "بعطة"
   },
   {
     "id": 923,
-    "post_code": "26025",
     "name": "Boghar",
     "wilaya_id": 26,
     "ar_name": "بوغار"
   },
   {
     "id": 924,
-    "post_code": "26026",
     "name": "Sidi Naamane",
     "wilaya_id": 26,
     "ar_name": "سيدي نعمان"
   },
   {
     "id": 925,
-    "post_code": "26027",
     "name": "Ouled Bouachra",
     "wilaya_id": 26,
     "ar_name": "أولاد بوعشرة"
   },
   {
     "id": 926,
-    "post_code": "26028",
     "name": "Sidi Zahar",
     "wilaya_id": 26,
     "ar_name": "سيدي زهار"
   },
   {
     "id": 927,
-    "post_code": "26029",
     "name": "Oued Harbil",
     "wilaya_id": 26,
     "ar_name": "وادي حربيل"
   },
   {
     "id": 928,
-    "post_code": "26030",
     "name": "Benchicao",
     "wilaya_id": 26,
     "ar_name": "بن شكاو"
   },
   {
     "id": 929,
-    "post_code": "26031",
     "name": "Sidi Damed",
     "wilaya_id": 26,
     "ar_name": "سيدي دامد"
   },
   {
     "id": 930,
-    "post_code": "26032",
     "name": "Aziz",
     "wilaya_id": 26,
     "ar_name": null
   },
   {
     "id": 931,
-    "post_code": "26033",
     "name": "Souagui",
     "wilaya_id": 26,
     "ar_name": "السواڨي"
   },
   {
     "id": 932,
-    "post_code": "26034",
     "name": "Zoubiria",
     "wilaya_id": 26,
     "ar_name": "الزبيرية"
   },
   {
     "id": 933,
-    "post_code": "26035",
     "name": "Ksar Boukhari",
     "wilaya_id": 26,
     "ar_name": null
   },
   {
     "id": 934,
-    "post_code": "26036",
     "name": "El Azizia",
     "wilaya_id": 26,
     "ar_name": "العزيزية"
   },
   {
     "id": 935,
-    "post_code": "26037",
     "name": "Djouab",
     "wilaya_id": 26,
     "ar_name": "جواب"
   },
   {
     "id": 936,
-    "post_code": "26038",
     "name": "Chahbounia",
     "wilaya_id": 26,
     "ar_name": null
   },
   {
     "id": 937,
-    "post_code": "26039",
     "name": "Tizi Mahdi",
     "wilaya_id": 26,
     "ar_name": "تيزي المهدي"
   },
   {
     "id": 938,
-    "post_code": "26040",
     "name": "Cheniguel",
     "wilaya_id": 26,
     "ar_name": "شنيڨل"
   },
   {
     "id": 939,
-    "post_code": "26041",
     "name": "Aïn Ouksir",
     "wilaya_id": 26,
     "ar_name": "عين القصير"
   },
   {
     "id": 940,
-    "post_code": "26042",
     "name": "Oum El Djalil",
     "wilaya_id": 26,
     "ar_name": "أم الجليل"
   },
   {
     "id": 941,
-    "post_code": "26043",
     "name": "Ouamri",
     "wilaya_id": 26,
     "ar_name": "عوامري"
   },
   {
     "id": 942,
-    "post_code": "26044",
     "name": "Si Mahdjoub",
     "wilaya_id": 26,
     "ar_name": "سى المحجوب"
   },
   {
     "id": 943,
-    "post_code": "26045",
     "name": "Tlatet Eddouar",
     "wilaya_id": 26,
     "ar_name": null
   },
   {
     "id": 944,
-    "post_code": "26046",
     "name": "Beni Slimane",
     "wilaya_id": 26,
     "ar_name": "بني سليمان"
   },
   {
     "id": 945,
-    "post_code": "26047",
     "name": "Berrouaghia",
     "wilaya_id": 26,
     "ar_name": "البرواڨية"
   },
   {
     "id": 946,
-    "post_code": "26048",
     "name": "Seghouane",
     "wilaya_id": 26,
     "ar_name": "سغوان"
   },
   {
     "id": 947,
-    "post_code": "26049",
     "name": "Meftaha",
     "wilaya_id": 26,
     "ar_name": "المفاتحة"
   },
   {
     "id": 948,
-    "post_code": "26050",
     "name": "Mihoub",
     "wilaya_id": 26,
     "ar_name": "ميهوب"
   },
   {
     "id": 949,
-    "post_code": "26051",
     "name": "Boughezoul",
     "wilaya_id": 26,
     "ar_name": "بوغزول"
   },
   {
     "id": 950,
-    "post_code": "26052",
     "name": "Tablat",
     "wilaya_id": 26,
     "ar_name": "تابلاط"
   },
   {
     "id": 951,
-    "post_code": "26053",
     "name": "Deux Bassins",
     "wilaya_id": 26,
     "ar_name": "فج الحوضين"
   },
   {
     "id": 952,
-    "post_code": "26054",
     "name": "Draa Essamar",
     "wilaya_id": 26,
     "ar_name": "ذراع السمار"
   },
   {
     "id": 953,
-    "post_code": "26055",
     "name": "Sidi Errabia",
     "wilaya_id": 26,
     "ar_name": "سيدي الربيع"
   },
   {
     "id": 954,
-    "post_code": "26056",
     "name": "Bir Ben Laabed",
     "wilaya_id": 26,
     "ar_name": "بئر بن العابد"
   },
   {
     "id": 955,
-    "post_code": "26057",
     "name": "El Ouinet",
     "wilaya_id": 26,
     "ar_name": "العوينات"
   },
   {
     "id": 956,
-    "post_code": "26058",
     "name": "Ouled Antar",
     "wilaya_id": 26,
     "ar_name": null
   },
   {
     "id": 957,
-    "post_code": "26059",
     "name": "Bouaichoune",
     "wilaya_id": 26,
     "ar_name": "بوعيشون"
   },
   {
     "id": 958,
-    "post_code": "26060",
     "name": "Hannacha",
     "wilaya_id": 26,
     "ar_name": "حناشة"
   },
   {
     "id": 959,
-    "post_code": "26061",
     "name": "Sedraia",
     "wilaya_id": 26,
     "ar_name": "سدراية"
   },
   {
     "id": 960,
-    "post_code": "26062",
     "name": "Meghraoua",
     "wilaya_id": 26,
     "ar_name": "مغراوة"
   },
   {
     "id": 961,
-    "post_code": "26063",
     "name": "Khams Djouamaa",
     "wilaya_id": 26,
     "ar_name": "خمس جوامع"
   },
   {
     "id": 962,
-    "post_code": "26064",
     "name": "Saneg",
     "wilaya_id": 26,
     "ar_name": null
   },
   {
     "id": 963,
-    "post_code": "27001",
     "name": "Mostaganem",
     "wilaya_id": 27,
     "ar_name": "مستغانم"
   },
   {
     "id": 964,
-    "post_code": "27002",
     "name": "Sayada",
     "wilaya_id": 27,
     "ar_name": "صيادة"
   },
   {
     "id": 965,
-    "post_code": "27003",
     "name": "Fornaka",
     "wilaya_id": 27,
     "ar_name": "فرناكة"
   },
   {
     "id": 966,
-    "post_code": "27004",
     "name": "Stidia",
     "wilaya_id": 27,
     "ar_name": "ستيدية"
   },
   {
     "id": 967,
-    "post_code": "27005",
     "name": "Aïn Nouissy",
     "wilaya_id": 27,
     "ar_name": "عين نويسي"
   },
   {
     "id": 968,
-    "post_code": "27006",
     "name": "Hassi Mameche",
     "wilaya_id": 27,
     "ar_name": null
   },
   {
     "id": 969,
-    "post_code": "27007",
     "name": "Aïn Tedles",
     "wilaya_id": 27,
     "ar_name": null
   },
   {
     "id": 970,
-    "post_code": "27008",
     "name": "Sour",
     "wilaya_id": 27,
     "ar_name": "صور"
   },
   {
     "id": 971,
-    "post_code": "27009",
     "name": "Oued El Kheir",
     "wilaya_id": 27,
     "ar_name": "واد الخير"
   },
   {
     "id": 972,
-    "post_code": "27010",
     "name": "Sidi Belattar",
     "wilaya_id": 27,
     "ar_name": null
   },
   {
     "id": 973,
-    "post_code": "27011",
     "name": "Kheiredine",
     "wilaya_id": 27,
     "ar_name": "خير الدين"
   },
   {
     "id": 974,
-    "post_code": "27012",
     "name": "Sidi Ali",
     "wilaya_id": 27,
     "ar_name": "سيدي علي"
   },
   {
     "id": 975,
-    "post_code": "27013",
     "name": "Abdelmalek Ramdane",
     "wilaya_id": 27,
     "ar_name": "عبد المالك رمضان"
   },
   {
     "id": 976,
-    "post_code": "27014",
     "name": "Hadjadj",
     "wilaya_id": 27,
     "ar_name": "حجاج"
   },
   {
     "id": 977,
-    "post_code": "27015",
     "name": "Nekmaria",
     "wilaya_id": 27,
     "ar_name": "نقمارية"
   },
   {
     "id": 978,
-    "post_code": "27016",
     "name": "Sidi Lakhdar",
     "wilaya_id": 27,
     "ar_name": "سيدي لخضر"
   },
   {
     "id": 979,
-    "post_code": "27017",
     "name": "Achaacha",
     "wilaya_id": 27,
     "ar_name": "عشعاشة"
   },
   {
     "id": 980,
-    "post_code": "27018",
     "name": "Khadra",
     "wilaya_id": 27,
     "ar_name": "خضراء"
   },
   {
     "id": 981,
-    "post_code": "27019",
     "name": "Bouguirat",
     "wilaya_id": 27,
     "ar_name": "بوقيراط"
   },
   {
     "id": 982,
-    "post_code": "27020",
     "name": "Sirat",
     "wilaya_id": 27,
     "ar_name": "سيرات"
   },
   {
     "id": 983,
-    "post_code": "27021",
     "name": "Aïn Sidi Cherif",
     "wilaya_id": 27,
     "ar_name": "عين سيدي شريف"
   },
   {
     "id": 984,
-    "post_code": "27022",
     "name": "Mesra",
     "wilaya_id": 27,
     "ar_name": "ماسرة"
   },
   {
     "id": 985,
-    "post_code": "27023",
     "name": "Mansourah",
     "wilaya_id": 27,
     "ar_name": "منصورة"
   },
   {
     "id": 986,
-    "post_code": "27024",
     "name": "Souaflia",
     "wilaya_id": 27,
     "ar_name": "سوافلية"
   },
   {
     "id": 987,
-    "post_code": "27025",
     "name": "Ouled Boughalem",
     "wilaya_id": 27,
     "ar_name": "أوالد بوغالم"
   },
   {
     "id": 988,
-    "post_code": "27026",
     "name": "Ouled Maallah",
     "wilaya_id": 27,
     "ar_name": "أولاد مع اللّه"
   },
   {
     "id": 989,
-    "post_code": "27027",
     "name": "Mazagran",
     "wilaya_id": 27,
     "ar_name": null
   },
   {
     "id": 990,
-    "post_code": "27028",
     "name": "Aïn Boudinar",
     "wilaya_id": 27,
     "ar_name": "عين بودينار"
   },
   {
     "id": 991,
-    "post_code": "27029",
     "name": "Tazgait",
     "wilaya_id": 27,
     "ar_name": "تزقايت"
   },
   {
     "id": 992,
-    "post_code": "27030",
     "name": "Safsaf",
     "wilaya_id": 27,
     "ar_name": "صفصاف"
   },
   {
     "id": 993,
-    "post_code": "27031",
     "name": "Blad Touahria",
     "wilaya_id": 27,
     "ar_name": null
   },
   {
     "id": 994,
-    "post_code": "27032",
     "name": "El Hassaine",
     "wilaya_id": 27,
     "ar_name": null
   },
   {
     "id": 995,
-    "post_code": "28001",
     "name": "M'Sila",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 996,
-    "post_code": "28002",
     "name": "Maadid",
     "wilaya_id": 28,
     "ar_name": "المعاضيد"
   },
   {
     "id": 997,
-    "post_code": "28003",
     "name": "Hammam Dhalaa",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 998,
-    "post_code": "28004",
     "name": "Ouled Derradj",
     "wilaya_id": 28,
     "ar_name": "أولاد دراج"
   },
   {
     "id": 999,
-    "post_code": "28005",
     "name": "Tarmount",
     "wilaya_id": 28,
     "ar_name": "تارمونت"
   },
   {
     "id": 1000,
-    "post_code": "28006",
     "name": "M'Tarfa",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1001,
-    "post_code": "28007",
     "name": "Khoubana",
     "wilaya_id": 28,
     "ar_name": "خبانة"
   },
   {
     "id": 1002,
-    "post_code": "28008",
     "name": "M'Cif",
     "wilaya_id": 28,
     "ar_name": "مسيف"
   },
   {
     "id": 1003,
-    "post_code": "28009",
     "name": "Chellal",
     "wilaya_id": 28,
     "ar_name": "شلال"
   },
   {
     "id": 1004,
-    "post_code": "28010",
     "name": "Ouled Madhi",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1005,
-    "post_code": "28011",
     "name": "Magra",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1006,
-    "post_code": "28012",
     "name": "Berhoum",
     "wilaya_id": 28,
     "ar_name": "برهوم"
   },
   {
     "id": 1007,
-    "post_code": "28013",
     "name": "Aïn Khadra",
     "wilaya_id": 28,
     "ar_name": "عين الخضراء"
   },
   {
     "id": 1008,
-    "post_code": "28014",
     "name": "Ouled Addi Guebala",
     "wilaya_id": 28,
     "ar_name": "اولاد عدي لقبالة"
   },
   {
     "id": 1009,
-    "post_code": "28015",
     "name": "Belaiba",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1010,
-    "post_code": "28016",
     "name": "Sidi Aïssa",
     "wilaya_id": 28,
     "ar_name": "سيدي عيسى"
   },
   {
     "id": 1011,
-    "post_code": "28017",
     "name": "Aïn El Hadjel",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1012,
-    "post_code": "28018",
     "name": "Sidi Hadjeres",
     "wilaya_id": 28,
     "ar_name": "سيدي ھجرس"
   },
   {
     "id": 1013,
-    "post_code": "28019",
     "name": "Ouanougha",
     "wilaya_id": 28,
     "ar_name": "ونوغة"
   },
   {
     "id": 1014,
-    "post_code": "28020",
     "name": "Bou Saâda",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1015,
-    "post_code": "28021",
     "name": "Ouled Sidi Brahim",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1016,
-    "post_code": "28022",
     "name": "Sidi Ameur",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1017,
-    "post_code": "28023",
     "name": "Tamsa",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1018,
-    "post_code": "28024",
     "name": "Ben Srour",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1019,
-    "post_code": "28025",
     "name": "Ouled Slimane",
     "wilaya_id": 28,
     "ar_name": "أولاد سليمان"
   },
   {
     "id": 1020,
-    "post_code": "28026",
     "name": "El Houamed",
     "wilaya_id": 28,
     "ar_name": "الحوامد"
   },
   {
     "id": 1021,
-    "post_code": "28027",
     "name": "El Hamel",
     "wilaya_id": 28,
     "ar_name": "الهامل"
   },
   {
     "id": 1022,
-    "post_code": "28028",
     "name": "Ouled Mansour",
     "wilaya_id": 28,
     "ar_name": "أولاد منصور"
   },
   {
     "id": 1023,
-    "post_code": "28029",
     "name": "Maarif",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1024,
-    "post_code": "28030",
     "name": "Dehahna",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1025,
-    "post_code": "28031",
     "name": "Bouti Sayah",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1026,
-    "post_code": "28032",
     "name": "Khettouti Sed El Djir",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1027,
-    "post_code": "28033",
     "name": "Zarzour",
     "wilaya_id": 28,
     "ar_name": "الزرزور"
   },
   {
     "id": 1028,
-    "post_code": "28034",
     "name": "Mohammed Boudiaf",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1029,
-    "post_code": "28035",
     "name": "Benzouh",
     "wilaya_id": 28,
     "ar_name": "بن الزوه"
   },
   {
     "id": 1030,
-    "post_code": "28036",
     "name": "Bir Foda",
     "wilaya_id": 28,
     "ar_name": "بير الفضة"
   },
   {
     "id": 1031,
-    "post_code": "28037",
     "name": "Aïn Fares",
     "wilaya_id": 28,
     "ar_name": "عين فارس"
   },
   {
     "id": 1032,
-    "post_code": "28038",
     "name": "Sidi Mhamed",
     "wilaya_id": 28,
     "ar_name": "سيدي محمد"
   },
   {
     "id": 1033,
-    "post_code": "28039",
     "name": "Ouled Atia",
     "wilaya_id": 28,
     "ar_name": "منعة"
   },
   {
     "id": 1034,
-    "post_code": "28040",
     "name": "Souamaa",
     "wilaya_id": 28,
     "ar_name": "الصوامع"
   },
   {
     "id": 1035,
-    "post_code": "28041",
     "name": "Aïn El Melh",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1036,
-    "post_code": "28042",
     "name": "Medjedel",
     "wilaya_id": 28,
     "ar_name": "مجدل"
   },
   {
     "id": 1037,
-    "post_code": "28043",
     "name": "Slim",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1038,
-    "post_code": "28044",
     "name": "Aïn Errich",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1039,
-    "post_code": "28045",
     "name": "Beni Ilmane",
     "wilaya_id": 28,
     "ar_name": "بنى يلمان"
   },
   {
     "id": 1040,
-    "post_code": "28046",
     "name": "Oultem",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1041,
-    "post_code": "28047",
     "name": "Djebel Messaad",
     "wilaya_id": 28,
     "ar_name": null
   },
   {
     "id": 1042,
-    "post_code": "29001",
     "name": "Mascara",
     "wilaya_id": 29,
     "ar_name": "مـعـسـكـر"
   },
   {
     "id": 1043,
-    "post_code": "29002",
     "name": "Bou Hanifia",
     "wilaya_id": 29,
     "ar_name": "بوحنيفية"
   },
   {
     "id": 1044,
-    "post_code": "29003",
     "name": "Tizi",
     "wilaya_id": 29,
     "ar_name": "تيزي"
   },
   {
     "id": 1045,
-    "post_code": "29004",
     "name": "Hacine",
     "wilaya_id": 29,
     "ar_name": "حسين"
   },
   {
     "id": 1046,
-    "post_code": "29005",
     "name": "Maoussa",
     "wilaya_id": 29,
     "ar_name": "ماوسة"
   },
   {
     "id": 1047,
-    "post_code": "29006",
     "name": "Tighennif",
     "wilaya_id": 29,
     "ar_name": null
   },
   {
     "id": 1048,
-    "post_code": "29007",
     "name": "El Guettana",
     "wilaya_id": 29,
     "ar_name": null
   },
   {
     "id": 1049,
-    "post_code": "29008",
     "name": "Sidi Kada",
     "wilaya_id": 29,
     "ar_name": "سيدي قادة"
   },
   {
     "id": 1050,
-    "post_code": "29009",
     "name": "Zelmata",
     "wilaya_id": 29,
     "ar_name": "زلماطة"
   },
   {
     "id": 1051,
-    "post_code": "29010",
     "name": "Oued El Abtal",
     "wilaya_id": 29,
     "ar_name": "واد الأبطال"
   },
   {
     "id": 1052,
-    "post_code": "29011",
     "name": "Aïn Ferah",
     "wilaya_id": 29,
     "ar_name": "عين فراح"
   },
   {
     "id": 1053,
-    "post_code": "29012",
     "name": "Ghriss",
     "wilaya_id": 29,
     "ar_name": "غريس"
   },
   {
     "id": 1054,
-    "post_code": "29013",
     "name": "Froha",
     "wilaya_id": 29,
     "ar_name": "فروحة"
   },
   {
     "id": 1055,
-    "post_code": "29014",
     "name": "Matemore",
     "wilaya_id": 29,
     "ar_name": "مطمور"
   },
   {
     "id": 1056,
-    "post_code": "29015",
     "name": "Makdha",
     "wilaya_id": 29,
     "ar_name": "ماقضة"
   },
   {
     "id": 1057,
-    "post_code": "29016",
     "name": "Sidi Boussaid",
     "wilaya_id": 29,
     "ar_name": "سيدي بوسعيد"
   },
   {
     "id": 1058,
-    "post_code": "29017",
     "name": "El Bordj",
     "wilaya_id": 29,
     "ar_name": "البرج"
   },
   {
     "id": 1059,
-    "post_code": "29018",
     "name": "Aïn Fekan",
     "wilaya_id": 29,
     "ar_name": "عين فكان"
   },
   {
     "id": 1060,
-    "post_code": "29019",
     "name": "Beniane",
     "wilaya_id": 29,
     "ar_name": null
   },
   {
     "id": 1061,
-    "post_code": "29020",
     "name": "Khalouia",
     "wilaya_id": 29,
     "ar_name": "خلوية"
   },
   {
     "id": 1062,
-    "post_code": "29021",
     "name": "El Menaouer",
     "wilaya_id": 29,
     "ar_name": "المناور"
   },
   {
     "id": 1063,
-    "post_code": "29022",
     "name": "Oued Taria",
     "wilaya_id": 29,
     "ar_name": "واد التاغية"
   },
   {
     "id": 1064,
-    "post_code": "29023",
     "name": "Aouf",
     "wilaya_id": 29,
     "ar_name": "عوف"
   },
   {
     "id": 1065,
-    "post_code": "29024",
     "name": "Ain Fares",
     "wilaya_id": 29,
     "ar_name": "عين فارس"
   },
   {
     "id": 1066,
-    "post_code": "29025",
     "name": "Aïn Fras",
     "wilaya_id": 29,
     "ar_name": null
   },
   {
     "id": 1067,
-    "post_code": "29026",
     "name": "Sig",
     "wilaya_id": 29,
     "ar_name": "سيڨ"
   },
   {
     "id": 1068,
-    "post_code": "29027",
     "name": "Oggaz",
     "wilaya_id": 29,
     "ar_name": "عقاز"
   },
   {
     "id": 1069,
-    "post_code": "29028",
     "name": "Alaïmia",
     "wilaya_id": 29,
     "ar_name": "العلايمية"
   },
   {
     "id": 1070,
-    "post_code": "29029",
     "name": "El Gaada",
     "wilaya_id": 29,
     "ar_name": "القعدة"
   },
   {
     "id": 1071,
-    "post_code": "29030",
     "name": "Zahana",
     "wilaya_id": 29,
     "ar_name": "زھانة"
   },
   {
     "id": 1072,
-    "post_code": "29031",
     "name": "Mohammadia",
     "wilaya_id": 29,
     "ar_name": "المحمدية"
   },
   {
     "id": 1073,
-    "post_code": "29032",
     "name": "Sidi Abdelmoumen",
     "wilaya_id": 29,
     "ar_name": null
   },
   {
     "id": 1074,
-    "post_code": "29033",
     "name": "Ferraguig",
     "wilaya_id": 29,
     "ar_name": "فرقيق"
   },
   {
     "id": 1075,
-    "post_code": "29034",
     "name": "El Ghomri",
     "wilaya_id": 29,
     "ar_name": "الغمري"
   },
   {
     "id": 1076,
-    "post_code": "29035",
     "name": "Sedjerara",
     "wilaya_id": 29,
     "ar_name": "سجرارة"
   },
   {
     "id": 1077,
-    "post_code": "29036",
     "name": "Mocta Douz",
     "wilaya_id": 29,
     "ar_name": null
   },
   {
     "id": 1078,
-    "post_code": "29037",
     "name": "Bou Henni",
     "wilaya_id": 29,
     "ar_name": "بوهني"
   },
   {
     "id": 1079,
-    "post_code": "29038",
     "name": "Hachem",
     "wilaya_id": 29,
     "ar_name": null
   },
   {
     "id": 1080,
-    "post_code": "29039",
     "name": "Mamounia",
     "wilaya_id": 29,
     "ar_name": null
   },
   {
     "id": 1081,
-    "post_code": "29040",
     "name": "El Keurt",
     "wilaya_id": 29,
     "ar_name": "الكرط"
   },
   {
     "id": 1082,
-    "post_code": "29041",
     "name": "Gharrous",
     "wilaya_id": 29,
     "ar_name": "غروس"
   },
   {
     "id": 1083,
-    "post_code": "29042",
     "name": "Guerdjoum",
     "wilaya_id": 29,
     "ar_name": null
   },
   {
     "id": 1084,
-    "post_code": "29043",
     "name": "Chorfa",
     "wilaya_id": 29,
     "ar_name": "الشرفة"
   },
   {
     "id": 1085,
-    "post_code": "29044",
     "name": "Ras El Aïn Amirouche",
     "wilaya_id": 29,
     "ar_name": null
   },
   {
     "id": 1086,
-    "post_code": "29045",
     "name": "Nesmoth",
     "wilaya_id": 29,
     "ar_name": null
   },
   {
     "id": 1087,
-    "post_code": "29046",
     "name": "Sidi Abdeldjebar",
     "wilaya_id": 29,
     "ar_name": "سيدي عبد الجبار"
   },
   {
     "id": 1088,
-    "post_code": "29047",
     "name": "Sehailia",
     "wilaya_id": 29,
     "ar_name": "سحايلية"
   },
   {
     "id": 1089,
-    "post_code": "30001",
     "name": "Ouargla",
     "wilaya_id": 30,
     "ar_name": "ورڨلة"
   },
   {
     "id": 1090,
-    "post_code": "30002",
     "name": "Ain Beida",
     "wilaya_id": 30,
     "ar_name": "عين البيضاء"
   },
   {
     "id": 1091,
-    "post_code": "30003",
     "name": "N'Goussa",
     "wilaya_id": 30,
     "ar_name": null
   },
   {
     "id": 1092,
-    "post_code": "30004",
     "name": "Hassi Messaoud",
     "wilaya_id": 30,
     "ar_name": "حاسي مسعود"
   },
   {
     "id": 1093,
-    "post_code": "30005",
     "name": "Rouissat",
     "wilaya_id": 30,
     "ar_name": "الرويسات"
   },
   {
     "id": 1094,
-    "post_code": "30006",
     "name": "Blidet Amor",
     "wilaya_id": 55,
     "ar_name": "بلدة عمر"
   },
   {
     "id": 1095,
-    "post_code": "30007",
     "name": "Tebesbest",
     "wilaya_id": 55,
     "ar_name": "تبسبست"
   },
   {
     "id": 1096,
-    "post_code": "30008",
     "name": "Nezla",
     "wilaya_id": 55,
     "ar_name": "نزلة"
   },
   {
     "id": 1097,
-    "post_code": "30009",
     "name": "Zaouia El Abidia",
     "wilaya_id": 55,
     "ar_name": "الزاوية العابدية"
   },
   {
     "id": 1098,
-    "post_code": "30010",
     "name": "Sidi Slimane",
     "wilaya_id": 55,
     "ar_name": "سيدي سليمان"
   },
   {
     "id": 1099,
-    "post_code": "30011",
     "name": "Sidi Khouiled",
     "wilaya_id": 30,
     "ar_name": "سيدي خويلد"
   },
   {
     "id": 1100,
-    "post_code": "30012",
     "name": "Hassi Ben Abdellah",
     "wilaya_id": 30,
     "ar_name": "حاسي بن عبد ﷲ"
   },
   {
     "id": 1101,
-    "post_code": "30013",
     "name": "Touggourt",
     "wilaya_id": 55,
     "ar_name": "توقرت"
   },
   {
     "id": 1102,
-    "post_code": "30014",
     "name": "El Hadjira",
     "wilaya_id": 55,
     "ar_name": "الحجيرة"
   },
   {
     "id": 1103,
-    "post_code": "30015",
     "name": "Taibet",
     "wilaya_id": 55,
     "ar_name": "الطيبات"
   },
   {
     "id": 1104,
-    "post_code": "30016",
     "name": "Tamacine",
     "wilaya_id": 55,
     "ar_name": "تماسين"
   },
   {
     "id": 1105,
-    "post_code": "30017",
     "name": "Benaceur",
     "wilaya_id": 55,
     "ar_name": "بن ناصر"
   },
   {
     "id": 1106,
-    "post_code": "30018",
     "name": "Megarine",
     "wilaya_id": 55,
     "ar_name": "المقارين"
   },
   {
     "id": 1107,
-    "post_code": "30019",
     "name": "M'Naguer",
     "wilaya_id": 55,
     "ar_name": null
   },
   {
     "id": 1108,
-    "post_code": "30020",
     "name": "El Allia",
     "wilaya_id": 55,
     "ar_name": "العالية"
   },
   {
     "id": 1109,
-    "post_code": "30021",
     "name": "El Borma",
     "wilaya_id": 55,
     "ar_name": null
   },
   {
     "id": 1110,
-    "post_code": "31001",
     "name": "Oran",
     "wilaya_id": 31,
     "ar_name": "وهران"
   },
   {
     "id": 1111,
-    "post_code": "31002",
     "name": "Gdyel",
     "wilaya_id": 31,
     "ar_name": "ڨديل"
   },
   {
     "id": 1112,
-    "post_code": "31003",
     "name": "Bir El Djir",
     "wilaya_id": 31,
     "ar_name": "بئر الجير"
   },
   {
     "id": 1113,
-    "post_code": "31004",
     "name": "Hassi Bounif",
     "wilaya_id": 31,
     "ar_name": "حاسيْ بُونِيف"
   },
   {
     "id": 1114,
-    "post_code": "31005",
     "name": "Es Senia",
     "wilaya_id": 31,
     "ar_name": "السانية"
   },
   {
     "id": 1115,
-    "post_code": "31006",
     "name": "Arzew",
     "wilaya_id": 31,
     "ar_name": "أرزيو"
   },
   {
     "id": 1116,
-    "post_code": "31007",
     "name": "Bethioua",
     "wilaya_id": 31,
     "ar_name": "ﺑﻃﻴﻭة"
   },
   {
     "id": 1117,
-    "post_code": "31008",
     "name": "Marsat El Hadjadj",
     "wilaya_id": 31,
     "ar_name": "مَرس ألحَجَاج"
   },
   {
     "id": 1118,
-    "post_code": "31009",
     "name": "Ain Turk",
     "wilaya_id": 31,
     "ar_name": "عيْن التُرْكْ"
   },
   {
     "id": 1119,
-    "post_code": "31010",
     "name": "El Ançor",
     "wilaya_id": 31,
     "ar_name": null
   },
   {
     "id": 1120,
-    "post_code": "31011",
     "name": "Oued Tlelat",
     "wilaya_id": 31,
     "ar_name": "وادى تليلات"
   },
   {
     "id": 1121,
-    "post_code": "31012",
     "name": "Tafraoui",
     "wilaya_id": 31,
     "ar_name": "طفراوي"
   },
   {
     "id": 1122,
-    "post_code": "31013",
     "name": "Sidi Chami",
     "wilaya_id": 31,
     "ar_name": "سيدي الشحمي"
   },
   {
     "id": 1123,
-    "post_code": "31014",
     "name": "Boufatis",
     "wilaya_id": 31,
     "ar_name": "بوفاطيس"
   },
   {
     "id": 1124,
-    "post_code": "31015",
     "name": "Mers El Kébir",
     "wilaya_id": 31,
     "ar_name": "المرسى الكبير"
   },
   {
     "id": 1125,
-    "post_code": "31016",
     "name": "Bou Sfer",
     "wilaya_id": 31,
     "ar_name": null
   },
   {
     "id": 1126,
-    "post_code": "31017",
     "name": "El Kerma",
     "wilaya_id": 31,
     "ar_name": null
   },
   {
     "id": 1127,
-    "post_code": "31018",
     "name": "El Braya",
     "wilaya_id": 31,
     "ar_name": "ألبْرَيَ"
   },
   {
     "id": 1128,
-    "post_code": "31019",
     "name": "Hassi Ben Okba",
     "wilaya_id": 31,
     "ar_name": "حاسي بن عقبة"
   },
   {
     "id": 1129,
-    "post_code": "31020",
     "name": "Ben Freha",
     "wilaya_id": 31,
     "ar_name": "بن فريحة"
   },
   {
     "id": 1130,
-    "post_code": "31021",
     "name": "Hassi Mefsoukh",
     "wilaya_id": 31,
     "ar_name": "حاسي مفسوخ"
   },
   {
     "id": 1131,
-    "post_code": "31022",
     "name": "Sidi Benyebka",
     "wilaya_id": 31,
     "ar_name": null
   },
   {
     "id": 1132,
-    "post_code": "31023",
     "name": "Misserghin",
     "wilaya_id": 31,
     "ar_name": null
   },
   {
     "id": 1133,
-    "post_code": "31024",
     "name": "Boutlelis",
     "wilaya_id": 31,
     "ar_name": "بوتليليس"
   },
   {
     "id": 1134,
-    "post_code": "31025",
     "name": "Aïn El Kerma",
     "wilaya_id": 31,
     "ar_name": null
   },
   {
     "id": 1135,
-    "post_code": "31026",
     "name": "Aïn El Bia",
     "wilaya_id": 31,
     "ar_name": null
   },
   {
     "id": 1136,
-    "post_code": "32001",
     "name": "El Bayadh",
     "wilaya_id": 32,
     "ar_name": "الـبـيـض"
   },
   {
     "id": 1137,
-    "post_code": "32002",
     "name": "Rogassa",
     "wilaya_id": 32,
     "ar_name": "روقاصة"
   },
   {
     "id": 1138,
-    "post_code": "32003",
     "name": "Stitten",
     "wilaya_id": 32,
     "ar_name": "ستيتين"
   },
   {
     "id": 1139,
-    "post_code": "32004",
     "name": "Brezina",
     "wilaya_id": 32,
     "ar_name": "بريزينة"
   },
   {
     "id": 1140,
-    "post_code": "32005",
     "name": "Ghassoul",
     "wilaya_id": 32,
     "ar_name": "غسول"
   },
   {
     "id": 1141,
-    "post_code": "32006",
     "name": "Boualem",
     "wilaya_id": 32,
     "ar_name": "بوعلام"
   },
   {
     "id": 1142,
-    "post_code": "32007",
     "name": "El Abiodh Sidi Cheikh",
     "wilaya_id": 32,
     "ar_name": null
   },
   {
     "id": 1143,
-    "post_code": "32008",
     "name": "Aïn El Orak",
     "wilaya_id": 32,
     "ar_name": null
   },
   {
     "id": 1144,
-    "post_code": "32009",
     "name": "Arbaouat",
     "wilaya_id": 32,
     "ar_name": null
   },
   {
     "id": 1145,
-    "post_code": "32010",
     "name": "Bougtoub",
     "wilaya_id": 32,
     "ar_name": "بوقطب"
   },
   {
     "id": 1146,
-    "post_code": "32011",
     "name": "El Kheiter",
     "wilaya_id": 32,
     "ar_name": null
   },
   {
     "id": 1147,
-    "post_code": "32012",
     "name": "Kef El Ahmar",
     "wilaya_id": 32,
     "ar_name": "الكاف الاحمر"
   },
   {
     "id": 1148,
-    "post_code": "32013",
     "name": "Boussemghoun",
     "wilaya_id": 32,
     "ar_name": null
   },
   {
     "id": 1149,
-    "post_code": "32014",
     "name": "Chellala",
     "wilaya_id": 32,
     "ar_name": null
   },
   {
     "id": 1150,
-    "post_code": "32015",
     "name": "Kraakda",
     "wilaya_id": 32,
     "ar_name": null
   },
   {
     "id": 1151,
-    "post_code": "32016",
     "name": "El Bnoud",
     "wilaya_id": 32,
     "ar_name": "البنود"
   },
   {
     "id": 1152,
-    "post_code": "32017",
     "name": "Cheguig",
     "wilaya_id": 32,
     "ar_name": "الشقيق"
   },
   {
     "id": 1153,
-    "post_code": "32018",
     "name": "Sidi Ameur",
     "wilaya_id": 32,
     "ar_name": "سيدي عامر"
   },
   {
     "id": 1154,
-    "post_code": "32019",
     "name": "El Mehara",
     "wilaya_id": 32,
     "ar_name": null
   },
   {
     "id": 1155,
-    "post_code": "32020",
     "name": "Tousmouline",
     "wilaya_id": 32,
     "ar_name": "توسمولين"
   },
   {
     "id": 1156,
-    "post_code": "32021",
     "name": "Sidi Slimane",
     "wilaya_id": 32,
     "ar_name": "سيدي سليمان"
   },
   {
     "id": 1157,
-    "post_code": "32022",
     "name": "Sidi Tifour",
     "wilaya_id": 32,
     "ar_name": "سيدي طيفور"
   },
   {
     "id": 1158,
-    "post_code": "33001",
     "name": "Illizi",
     "wilaya_id": 33,
     "ar_name": "إلـيـزي"
   },
   {
     "id": 1159,
-    "post_code": "33002",
     "name": "Djanet",
     "wilaya_id": 56,
     "ar_name": "جانت"
   },
   {
     "id": 1160,
-    "post_code": "33003",
     "name": "Debdeb",
     "wilaya_id": 33,
     "ar_name": "دبداب"
   },
   {
     "id": 1161,
-    "post_code": "33004",
     "name": "Bordj Omar Driss",
     "wilaya_id": 33,
     "ar_name": "برج عمر ادريس"
   },
   {
     "id": 1162,
-    "post_code": "33005",
     "name": "Bordj El Haouas",
     "wilaya_id": 56,
     "ar_name": "برج الحواس"
   },
   {
     "id": 1163,
-    "post_code": "33006",
     "name": "In Amenas",
     "wilaya_id": 33,
     "ar_name": "إن أميناس"
   },
   {
     "id": 1164,
-    "post_code": "34001",
     "name": "Bordj Bou Arreridj",
     "wilaya_id": 34,
     "ar_name": "برج بوعريريج"
   },
   {
     "id": 1165,
-    "post_code": "34002",
     "name": "Ras El Oued",
     "wilaya_id": 34,
     "ar_name": "رأس الوادي"
   },
   {
     "id": 1166,
-    "post_code": "34003",
     "name": "Bordj Zemoura",
     "wilaya_id": 34,
     "ar_name": "برج زمورة"
   },
   {
     "id": 1167,
-    "post_code": "34004",
     "name": "Mansoura",
     "wilaya_id": 34,
     "ar_name": "منصورة"
   },
   {
     "id": 1168,
-    "post_code": "34005",
     "name": "El M'hir",
     "wilaya_id": 34,
     "ar_name": null
   },
   {
     "id": 1169,
-    "post_code": "34006",
     "name": "Ben Daoud",
     "wilaya_id": 34,
     "ar_name": "بن داود"
   },
   {
     "id": 1170,
-    "post_code": "34007",
     "name": "El Achir",
     "wilaya_id": 34,
     "ar_name": "العشير"
   },
   {
     "id": 1171,
-    "post_code": "34008",
     "name": "Aïn Taghrout",
     "wilaya_id": 34,
     "ar_name": "عين تاغروت"
   },
   {
     "id": 1172,
-    "post_code": "34009",
     "name": "Bordj Ghédir",
     "wilaya_id": 34,
     "ar_name": null
   },
   {
     "id": 1173,
-    "post_code": "34010",
     "name": "Sidi Embarek",
     "wilaya_id": 34,
     "ar_name": "سيدي مبارك"
   },
   {
     "id": 1174,
-    "post_code": "34011",
     "name": "El Hamadia",
     "wilaya_id": 34,
     "ar_name": "الحمادية"
   },
   {
     "id": 1175,
-    "post_code": "34012",
     "name": "Belimour",
     "wilaya_id": 34,
     "ar_name": "بليمور"
   },
   {
     "id": 1176,
-    "post_code": "34013",
     "name": "Medjana",
     "wilaya_id": 34,
     "ar_name": "مجانة"
   },
   {
     "id": 1177,
-    "post_code": "34014",
     "name": "Teniet En Nasr",
     "wilaya_id": 34,
     "ar_name": "ثنية النصر"
   },
   {
     "id": 1178,
-    "post_code": "34015",
     "name": "Djaafra",
     "wilaya_id": 34,
     "ar_name": "جعافرة"
   },
   {
     "id": 1179,
-    "post_code": "34016",
     "name": "El Main",
     "wilaya_id": 34,
     "ar_name": "إلماين"
   },
   {
     "id": 1180,
-    "post_code": "34017",
     "name": "Ouled Brahem",
     "wilaya_id": 34,
     "ar_name": "أولاد ابراھم"
   },
   {
     "id": 1181,
-    "post_code": "34018",
     "name": "Ouled Dahmane",
     "wilaya_id": 34,
     "ar_name": "أولاد دحمان"
   },
   {
     "id": 1182,
-    "post_code": "34019",
     "name": "Hasnaoua",
     "wilaya_id": 34,
     "ar_name": "حسناوة"
   },
   {
     "id": 1183,
-    "post_code": "34020",
     "name": "Khelil",
     "wilaya_id": 34,
     "ar_name": "خليل"
   },
   {
     "id": 1184,
-    "post_code": "34021",
     "name": "Taglait",
     "wilaya_id": 34,
     "ar_name": "تاقلعيت"
   },
   {
     "id": 1185,
-    "post_code": "34022",
     "name": "Ksour",
     "wilaya_id": 34,
     "ar_name": "القصور"
   },
   {
     "id": 1186,
-    "post_code": "34023",
     "name": "Ouled Sidi Brahim",
     "wilaya_id": 34,
     "ar_name": "آث سيذى پراهم."
   },
   {
     "id": 1187,
-    "post_code": "34024",
     "name": "Tefreg",
     "wilaya_id": 34,
     "ar_name": null
   },
   {
     "id": 1188,
-    "post_code": "34025",
     "name": "Colla",
     "wilaya_id": 34,
     "ar_name": "القلة"
   },
   {
     "id": 1189,
-    "post_code": "34026",
     "name": "Tixter",
     "wilaya_id": 34,
     "ar_name": "تقصطر"
   },
   {
     "id": 1190,
-    "post_code": "34027",
     "name": "El Ach",
     "wilaya_id": 34,
     "ar_name": "العش"
   },
   {
     "id": 1191,
-    "post_code": "34028",
     "name": "El Anseur",
     "wilaya_id": 34,
     "ar_name": "العناصر"
   },
   {
     "id": 1192,
-    "post_code": "34029",
     "name": "Tassameurt",
     "wilaya_id": 34,
     "ar_name": null
   },
   {
     "id": 1193,
-    "post_code": "34030",
     "name": "Aïn Tesra",
     "wilaya_id": 34,
     "ar_name": "عين تسرة"
   },
   {
     "id": 1194,
-    "post_code": "34031",
     "name": "Bir Kasdali",
     "wilaya_id": 34,
     "ar_name": "بئر قصد علي"
   },
   {
     "id": 1195,
-    "post_code": "34032",
     "name": "Ghilassa",
     "wilaya_id": 34,
     "ar_name": "غيلاسة"
   },
   {
     "id": 1196,
-    "post_code": "34033",
     "name": "Rabta",
     "wilaya_id": 34,
     "ar_name": "الرابطة"
   },
   {
     "id": 1197,
-    "post_code": "34034",
     "name": "Haraza",
     "wilaya_id": 34,
     "ar_name": "الحرازة"
   },
   {
     "id": 1198,
-    "post_code": "35001",
     "name": "Boumerdes",
     "wilaya_id": 35,
     "ar_name": "بومرداس"
   },
   {
     "id": 1199,
-    "post_code": "35002",
     "name": "Boudouaou",
     "wilaya_id": 35,
     "ar_name": "بودواو"
   },
   {
     "id": 1200,
-    "post_code": "35004",
     "name": "Afir",
     "wilaya_id": 35,
     "ar_name": "أفير"
   },
   {
     "id": 1201,
-    "post_code": "35005",
     "name": "Bordj Menaiel",
     "wilaya_id": 35,
     "ar_name": "برج منايل"
   },
   {
     "id": 1202,
-    "post_code": "35006",
     "name": "Baghlia",
     "wilaya_id": 35,
     "ar_name": "بغلية"
   },
   {
     "id": 1203,
-    "post_code": "35007",
     "name": "Sidi Daoud",
     "wilaya_id": 35,
     "ar_name": "سيدي داود"
   },
   {
     "id": 1204,
-    "post_code": "35008",
     "name": "Naciria",
     "wilaya_id": 35,
     "ar_name": "الناصرية"
   },
   {
     "id": 1205,
-    "post_code": "35009",
     "name": "Djinet",
     "wilaya_id": 35,
     "ar_name": "جنات"
   },
   {
     "id": 1206,
-    "post_code": "35010",
     "name": "Issers",
     "wilaya_id": 35,
     "ar_name": null
   },
   {
     "id": 1207,
-    "post_code": "35011",
     "name": "Zemmouri",
     "wilaya_id": 35,
     "ar_name": "زموري"
   },
   {
     "id": 1208,
-    "post_code": "35012",
     "name": "Si Mustapha",
     "wilaya_id": 35,
     "ar_name": "سي مصطفى"
   },
   {
     "id": 1209,
-    "post_code": "35013",
     "name": "Tidjelabine",
     "wilaya_id": 35,
     "ar_name": "تيجلابين"
   },
   {
     "id": 1210,
-    "post_code": "35014",
     "name": "Chabet El Ameur",
     "wilaya_id": 35,
     "ar_name": "شعبة العامر"
   },
   {
     "id": 1211,
-    "post_code": "35015",
     "name": "Thenia",
     "wilaya_id": 35,
     "ar_name": "الثنية"
   },
   {
     "id": 1212,
-    "post_code": "35018",
     "name": "Timezrit",
     "wilaya_id": 35,
     "ar_name": "تمزريت"
   },
   {
     "id": 1213,
-    "post_code": "35019",
     "name": "Corso",
     "wilaya_id": 35,
     "ar_name": "قورصو"
   },
   {
     "id": 1214,
-    "post_code": "35020",
     "name": "Ouled Moussa",
     "wilaya_id": 35,
     "ar_name": "أولاد موسى"
   },
   {
     "id": 1215,
-    "post_code": "35021",
     "name": "Leghata",
     "wilaya_id": 35,
     "ar_name": null
   },
   {
     "id": 1216,
-    "post_code": "35022",
     "name": "Bouzegza Keddara",
     "wilaya_id": 35,
     "ar_name": "بوزقزة قدارة"
   },
   {
     "id": 1217,
-    "post_code": "35025",
     "name": "Taourga",
     "wilaya_id": 35,
     "ar_name": "تورقة"
   },
   {
     "id": 1218,
-    "post_code": "35026",
     "name": "Ouled Aissa",
     "wilaya_id": 35,
     "ar_name": "أولاد عيسى"
   },
   {
     "id": 1219,
-    "post_code": "35027",
     "name": "Ben Choud",
     "wilaya_id": 35,
     "ar_name": "بن شود"
   },
   {
     "id": 1220,
-    "post_code": "35028",
     "name": "Dellys",
     "wilaya_id": 35,
     "ar_name": "دلس"
   },
   {
     "id": 1221,
-    "post_code": "35029",
     "name": "Ammal",
     "wilaya_id": 35,
     "ar_name": "عمال"
   },
   {
     "id": 1222,
-    "post_code": "35030",
     "name": "Beni Amrane",
     "wilaya_id": 35,
     "ar_name": "بنى عمران"
   },
   {
     "id": 1223,
-    "post_code": "35031",
     "name": "Souk El Had",
     "wilaya_id": 35,
     "ar_name": "سوق الحد"
   },
   {
     "id": 1224,
-    "post_code": "35032",
     "name": "Boudouaou El Bahri",
     "wilaya_id": 35,
     "ar_name": "بودواو البحرى"
   },
   {
     "id": 1225,
-    "post_code": "35033",
     "name": "Ouled Hedadj",
     "wilaya_id": 35,
     "ar_name": "أولاد ھداج"
   },
   {
     "id": 1226,
-    "post_code": "35035",
     "name": "Larbatache",
     "wilaya_id": 35,
     "ar_name": "الأربعطاش"
   },
   {
     "id": 1227,
-    "post_code": "35036",
     "name": "Hammedi",
     "wilaya_id": 35,
     "ar_name": "حمادى"
   },
   {
     "id": 1228,
-    "post_code": "35037",
     "name": "Khemis El Khechna",
     "wilaya_id": 35,
     "ar_name": "خميس الخشنة"
   },
   {
     "id": 1229,
-    "post_code": "35038",
     "name": "El Kharrouba",
     "wilaya_id": 35,
     "ar_name": "الخروبة"
   },
   {
     "id": 1230,
-    "post_code": "36001",
     "name": "El Tarf",
     "wilaya_id": 36,
     "ar_name": "الطارف"
   },
   {
     "id": 1231,
-    "post_code": "36002",
     "name": "Bouhadjar",
     "wilaya_id": 36,
     "ar_name": "بوحجار"
   },
   {
     "id": 1232,
-    "post_code": "36003",
     "name": "Ben Mehidi",
     "wilaya_id": 36,
     "ar_name": null
   },
   {
     "id": 1233,
-    "post_code": "36004",
     "name": "Bougous",
     "wilaya_id": 36,
     "ar_name": "بوقوس"
   },
   {
     "id": 1234,
-    "post_code": "36005",
     "name": "El Kala",
     "wilaya_id": 36,
     "ar_name": "القالة"
   },
   {
     "id": 1235,
-    "post_code": "36006",
     "name": "Aïn El Assel",
     "wilaya_id": 36,
     "ar_name": "عين العسل"
   },
   {
     "id": 1236,
-    "post_code": "36007",
     "name": "El Aioun",
     "wilaya_id": 36,
     "ar_name": "العيون"
   },
   {
     "id": 1237,
-    "post_code": "36008",
     "name": "Bouteldja",
     "wilaya_id": 36,
     "ar_name": "بوثلجة"
   },
   {
     "id": 1238,
-    "post_code": "36009",
     "name": "Souarekh",
     "wilaya_id": 36,
     "ar_name": "السوارخ"
   },
   {
     "id": 1239,
-    "post_code": "36010",
     "name": "Berrihane",
     "wilaya_id": 36,
     "ar_name": "برحان"
   },
   {
     "id": 1240,
-    "post_code": "36011",
     "name": "Lac Des Oiseaux",
     "wilaya_id": 36,
     "ar_name": "بحيرة الطيور"
   },
   {
     "id": 1241,
-    "post_code": "36012",
     "name": "Chefia",
     "wilaya_id": 36,
     "ar_name": "الشافية"
   },
   {
     "id": 1242,
-    "post_code": "36013",
     "name": "Dréan",
     "wilaya_id": 36,
     "ar_name": "الذرعان"
   },
   {
     "id": 1243,
-    "post_code": "36014",
     "name": "Chihani",
     "wilaya_id": 36,
     "ar_name": "شهانى"
   },
   {
     "id": 1244,
-    "post_code": "36015",
     "name": "Chebaita Mokhtar",
     "wilaya_id": 36,
     "ar_name": "شبيطة مختار"
   },
   {
     "id": 1245,
-    "post_code": "36016",
     "name": "Besbes",
     "wilaya_id": 36,
     "ar_name": "البسباس"
   },
   {
     "id": 1246,
-    "post_code": "36017",
     "name": "Asfour",
     "wilaya_id": 36,
     "ar_name": "عصفور"
   },
   {
     "id": 1247,
-    "post_code": "36018",
     "name": "Echatt",
     "wilaya_id": 36,
     "ar_name": "الشط"
   },
   {
     "id": 1248,
-    "post_code": "36019",
     "name": "Zerizer",
     "wilaya_id": 36,
     "ar_name": "زريزر"
   },
   {
     "id": 1249,
-    "post_code": "36020",
     "name": "Zitouna",
     "wilaya_id": 36,
     "ar_name": "الزيتونة"
   },
   {
     "id": 1250,
-    "post_code": "36021",
     "name": "Ain Kerma",
     "wilaya_id": 36,
     "ar_name": "عين الكرمة"
   },
   {
     "id": 1251,
-    "post_code": "36022",
     "name": "Oued Zitoun",
     "wilaya_id": 36,
     "ar_name": "وادى الزيتون"
   },
   {
     "id": 1252,
-    "post_code": "36023",
     "name": "Hammam Beni Salah",
     "wilaya_id": 36,
     "ar_name": "حمام بنى صالح"
   },
   {
     "id": 1253,
-    "post_code": "36024",
     "name": "Raml Souk",
     "wilaya_id": 36,
     "ar_name": "رمل سوق"
   },
   {
     "id": 1254,
-    "post_code": "37001",
     "name": "Tindouf",
     "wilaya_id": 37,
     "ar_name": "تندوف"
   },
   {
     "id": 1255,
-    "post_code": "37002",
     "name": "Oum El Assel",
     "wilaya_id": 37,
     "ar_name": "أم العسل"
   },
   {
     "id": 1256,
-    "post_code": "38001",
     "name": "Tissemsilt",
     "wilaya_id": 38,
     "ar_name": "تـيـسـمـسـيـلـت"
   },
   {
     "id": 1257,
-    "post_code": "38002",
     "name": "Bordj Bou Naama",
     "wilaya_id": 38,
     "ar_name": "برج بونعامة"
   },
   {
     "id": 1258,
-    "post_code": "38003",
     "name": "Theniet El Had",
     "wilaya_id": 38,
     "ar_name": "ثنية الاحد"
   },
   {
     "id": 1259,
-    "post_code": "38004",
     "name": "Lazharia",
     "wilaya_id": 38,
     "ar_name": "الازھرية"
   },
   {
     "id": 1260,
-    "post_code": "38005",
     "name": "Beni Chaib",
     "wilaya_id": 38,
     "ar_name": "بنى شعيب"
   },
   {
     "id": 1261,
-    "post_code": "38006",
     "name": "Lardjem",
     "wilaya_id": 38,
     "ar_name": "لارجم"
   },
   {
     "id": 1262,
-    "post_code": "38007",
     "name": "Melaab",
     "wilaya_id": 38,
     "ar_name": "ملعب"
   },
   {
     "id": 1263,
-    "post_code": "38008",
     "name": "Sidi Lantri",
     "wilaya_id": 38,
     "ar_name": "سيدي العنترى"
   },
   {
     "id": 1264,
-    "post_code": "38009",
     "name": "Bordj El Emir Abdelkader",
     "wilaya_id": 38,
     "ar_name": "برج الامير عبد القادر"
   },
   {
     "id": 1265,
-    "post_code": "38010",
     "name": "Layoune",
     "wilaya_id": 38,
     "ar_name": "العيون"
   },
   {
     "id": 1266,
-    "post_code": "38011",
     "name": "Khemisti",
     "wilaya_id": 38,
     "ar_name": "خميستى"
   },
   {
     "id": 1267,
-    "post_code": "38012",
     "name": "Ouled Bessem",
     "wilaya_id": 38,
     "ar_name": "أولاد بسام"
   },
   {
     "id": 1268,
-    "post_code": "38013",
     "name": "Ammari",
     "wilaya_id": 38,
     "ar_name": "عمارى"
   },
   {
     "id": 1269,
-    "post_code": "38014",
     "name": "Youssoufia",
     "wilaya_id": 38,
     "ar_name": "اليوسفية"
   },
   {
     "id": 1270,
-    "post_code": "38015",
     "name": "Sidi Boutouchent",
     "wilaya_id": 38,
     "ar_name": "سيدي بوتوشنت"
   },
   {
     "id": 1271,
-    "post_code": "38016",
     "name": "Larbaa",
     "wilaya_id": 38,
     "ar_name": "الاربعاء"
   },
   {
     "id": 1272,
-    "post_code": "38017",
     "name": "Maacem",
     "wilaya_id": 38,
     "ar_name": null
   },
   {
     "id": 1273,
-    "post_code": "38018",
     "name": "Sidi Abed",
     "wilaya_id": 38,
     "ar_name": "سيدي عابد"
   },
   {
     "id": 1274,
-    "post_code": "38019",
     "name": "Tamalaht",
     "wilaya_id": 38,
     "ar_name": "تاملاحت"
   },
   {
     "id": 1275,
-    "post_code": "38020",
     "name": "Sidi Slimane",
     "wilaya_id": 38,
     "ar_name": "سيدي سليمان"
   },
   {
     "id": 1276,
-    "post_code": "38021",
     "name": "Boucaid",
     "wilaya_id": 38,
     "ar_name": "بوقايد"
   },
   {
     "id": 1277,
-    "post_code": "38022",
     "name": "Beni Lahcene",
     "wilaya_id": 38,
     "ar_name": "بنى لحسن"
   },
   {
     "id": 1278,
-    "post_code": "39001",
     "name": "El Oued",
     "wilaya_id": 39,
     "ar_name": "الوادي"
   },
   {
     "id": 1279,
-    "post_code": "39002",
     "name": "Robbah",
     "wilaya_id": 39,
     "ar_name": "رباح"
   },
   {
     "id": 1280,
-    "post_code": "39003",
     "name": "Oued El Alenda",
     "wilaya_id": 39,
     "ar_name": "وادى العلندة"
   },
   {
     "id": 1281,
-    "post_code": "39004",
     "name": "Bayadha",
     "wilaya_id": 39,
     "ar_name": "البياضة"
   },
   {
     "id": 1282,
-    "post_code": "39005",
     "name": "Nakhla",
     "wilaya_id": 39,
     "ar_name": "النخلة"
   },
   {
     "id": 1283,
-    "post_code": "39006",
     "name": "Guemar",
     "wilaya_id": 39,
     "ar_name": "ڨمار"
   },
   {
     "id": 1284,
-    "post_code": "39007",
     "name": "Kouinine",
     "wilaya_id": 39,
     "ar_name": "كوينين"
   },
   {
     "id": 1285,
-    "post_code": "39008",
     "name": "Reguiba",
     "wilaya_id": 39,
     "ar_name": "الرڨيبة"
   },
   {
     "id": 1286,
-    "post_code": "39009",
     "name": "Hamraia",
     "wilaya_id": 39,
     "ar_name": "الحمراية"
   },
   {
     "id": 1287,
-    "post_code": "39010",
     "name": "Taghzout",
     "wilaya_id": 39,
     "ar_name": "تغزوت"
   },
   {
     "id": 1288,
-    "post_code": "39011",
     "name": "Debila",
     "wilaya_id": 39,
     "ar_name": "الدبيلة"
   },
   {
     "id": 1289,
-    "post_code": "39012",
     "name": "Hassani Abdelkrim",
     "wilaya_id": 39,
     "ar_name": "بلدية حساني عبد الكريم"
   },
   {
     "id": 1290,
-    "post_code": "39013",
     "name": "Hassi Khalifa",
     "wilaya_id": 39,
     "ar_name": null
   },
   {
     "id": 1291,
-    "post_code": "39014",
     "name": "Taleb Larbi",
     "wilaya_id": 39,
     "ar_name": "طالب العربي"
   },
   {
     "id": 1292,
-    "post_code": "39015",
     "name": "Douar El Ma",
     "wilaya_id": 39,
     "ar_name": "دوار الماء"
   },
   {
     "id": 1293,
-    "post_code": "39016",
     "name": "Sidi Aoun",
     "wilaya_id": 39,
     "ar_name": "سيدي عون"
   },
   {
     "id": 1294,
-    "post_code": "39017",
     "name": "Trifaoui",
     "wilaya_id": 39,
     "ar_name": "تريفاوى"
   },
   {
     "id": 1295,
-    "post_code": "39018",
     "name": "Magrane",
     "wilaya_id": 39,
     "ar_name": "المڨرن"
   },
   {
     "id": 1296,
-    "post_code": "39019",
     "name": "Beni Guecha",
     "wilaya_id": 39,
     "ar_name": "بن ڨشة"
   },
   {
     "id": 1297,
-    "post_code": "39020",
     "name": "Ourmas",
     "wilaya_id": 39,
     "ar_name": "أورماس"
   },
   {
     "id": 1298,
-    "post_code": "39021",
     "name": "Still",
     "wilaya_id": 57,
     "ar_name": "سطيل"
   },
   {
     "id": 1299,
-    "post_code": "39022",
     "name": "M'Rara",
     "wilaya_id": 57,
     "ar_name": "مرارة"
   },
   {
     "id": 1300,
-    "post_code": "39023",
     "name": "Sidi Khellil",
     "wilaya_id": 57,
     "ar_name": null
   },
   {
     "id": 1301,
-    "post_code": "39024",
     "name": "Tendla",
     "wilaya_id": 57,
     "ar_name": "تندلة"
   },
   {
     "id": 1302,
-    "post_code": "39025",
     "name": "El Ogla",
     "wilaya_id": 39,
     "ar_name": "العقلة"
   },
   {
     "id": 1303,
-    "post_code": "39026",
     "name": "Mih Ouansa",
     "wilaya_id": 39,
     "ar_name": "مية ونسة"
   },
   {
     "id": 1304,
-    "post_code": "39027",
     "name": "El M'Ghair",
     "wilaya_id": 57,
     "ar_name": "المغير"
   },
   {
     "id": 1305,
-    "post_code": "39028",
     "name": "Djamaa",
     "wilaya_id": 57,
     "ar_name": "جامعة"
   },
   {
     "id": 1306,
-    "post_code": "39029",
     "name": "Oum Touyour",
     "wilaya_id": 57,
     "ar_name": "أم الطيور"
   },
   {
     "id": 1307,
-    "post_code": "39030",
     "name": "Sidi Amrane",
     "wilaya_id": 57,
     "ar_name": "سيدي عمران"
   },
   {
     "id": 1308,
-    "post_code": "40001",
     "name": "Khenchela",
     "wilaya_id": 40,
     "ar_name": "خنشلة"
   },
   {
     "id": 1309,
-    "post_code": "40002",
     "name": "M'Toussa",
     "wilaya_id": 40,
     "ar_name": null
   },
   {
     "id": 1310,
-    "post_code": "40003",
     "name": "Kais",
     "wilaya_id": 40,
     "ar_name": "قايس"
   },
   {
     "id": 1311,
-    "post_code": "40004",
     "name": "Baghai",
     "wilaya_id": 40,
     "ar_name": "بغاي"
   },
   {
     "id": 1312,
-    "post_code": "40005",
     "name": "El Hamma",
     "wilaya_id": 40,
     "ar_name": "الحامة"
   },
   {
     "id": 1313,
-    "post_code": "40006",
     "name": "Aïn Touila",
     "wilaya_id": 40,
     "ar_name": "عين الطويلة"
   },
   {
     "id": 1314,
-    "post_code": "40007",
     "name": "Taouzient",
     "wilaya_id": 40,
     "ar_name": null
   },
   {
     "id": 1315,
-    "post_code": "40008",
     "name": "Bouhmama",
     "wilaya_id": 40,
     "ar_name": "بوحمامة"
   },
   {
     "id": 1316,
-    "post_code": "40009",
     "name": "El Oueldja",
     "wilaya_id": 40,
     "ar_name": "الولجة"
   },
   {
     "id": 1317,
-    "post_code": "40010",
     "name": "Remila",
     "wilaya_id": 40,
     "ar_name": "الرميلة"
   },
   {
     "id": 1318,
-    "post_code": "40011",
     "name": "Chelia",
     "wilaya_id": 40,
     "ar_name": "شلية"
   },
   {
     "id": 1319,
-    "post_code": "40012",
     "name": "Djellal",
     "wilaya_id": 40,
     "ar_name": "جلال"
   },
   {
     "id": 1320,
-    "post_code": "40013",
     "name": "Babar",
     "wilaya_id": 40,
     "ar_name": "بابار"
   },
   {
     "id": 1321,
-    "post_code": "40014",
     "name": "Tamza",
     "wilaya_id": 40,
     "ar_name": "تامزة"
   },
   {
     "id": 1322,
-    "post_code": "40015",
     "name": "Ensigha",
     "wilaya_id": 40,
     "ar_name": "انسيغة"
   },
   {
     "id": 1323,
-    "post_code": "40016",
     "name": "Ouled Rechache",
     "wilaya_id": 40,
     "ar_name": "أولاد رشاش"
   },
   {
     "id": 1324,
-    "post_code": "40017",
     "name": "El Mahmal",
     "wilaya_id": 40,
     "ar_name": "المحمل"
   },
   {
     "id": 1325,
-    "post_code": "40018",
     "name": "M'Sara",
     "wilaya_id": 40,
     "ar_name": null
   },
   {
     "id": 1326,
-    "post_code": "40019",
     "name": "Yabous",
     "wilaya_id": 40,
     "ar_name": "يابوس"
   },
   {
     "id": 1327,
-    "post_code": "40020",
     "name": "Khirane",
     "wilaya_id": 40,
     "ar_name": "خيران"
   },
   {
     "id": 1328,
-    "post_code": "40021",
     "name": "Chechar",
     "wilaya_id": 40,
     "ar_name": null
   },
   {
     "id": 1329,
-    "post_code": "41001",
     "name": "Souk Ahras",
     "wilaya_id": 41,
     "ar_name": "سوق أهراس"
   },
   {
     "id": 1330,
-    "post_code": "41002",
     "name": "Sedrata",
     "wilaya_id": 41,
     "ar_name": "سدراتة"
   },
   {
     "id": 1331,
-    "post_code": "41003",
     "name": "Heddada",
     "wilaya_id": 41,
     "ar_name": null
   },
   {
     "id": 1332,
-    "post_code": "41004",
     "name": "Mechroha",
     "wilaya_id": 41,
     "ar_name": "المشروحة"
   },
   {
     "id": 1333,
-    "post_code": "41005",
     "name": "Ouled Driss",
     "wilaya_id": 41,
     "ar_name": "أولاد ادريس"
   },
   {
     "id": 1334,
-    "post_code": "41006",
     "name": "Tiffech",
     "wilaya_id": 41,
     "ar_name": "تيفاش"
   },
   {
     "id": 1335,
-    "post_code": "41007",
     "name": "Zaarouria",
     "wilaya_id": 41,
     "ar_name": "الزعرورية"
   },
   {
     "id": 1336,
-    "post_code": "41008",
     "name": "Taoura",
     "wilaya_id": 41,
     "ar_name": "تاورة"
   },
   {
     "id": 1337,
-    "post_code": "41009",
     "name": "Drea",
     "wilaya_id": 41,
     "ar_name": "الدريعة"
   },
   {
     "id": 1338,
-    "post_code": "41010",
     "name": "Hanancha",
     "wilaya_id": 41,
     "ar_name": "الحنانشة"
   },
   {
     "id": 1339,
-    "post_code": "41011",
     "name": "Khedara",
     "wilaya_id": 41,
     "ar_name": "لخضارة"
   },
   {
     "id": 1340,
-    "post_code": "41012",
     "name": "Merahna",
     "wilaya_id": 41,
     "ar_name": "المراهنة"
   },
   {
     "id": 1341,
-    "post_code": "41013",
     "name": "Ouled Moumene",
     "wilaya_id": 41,
     "ar_name": null
   },
   {
     "id": 1342,
-    "post_code": "41014",
     "name": "Bir Bou Haouch",
     "wilaya_id": 41,
     "ar_name": null
   },
   {
     "id": 1343,
-    "post_code": "41015",
     "name": "M'daourouch",
     "wilaya_id": 41,
     "ar_name": null
   },
   {
     "id": 1344,
-    "post_code": "41016",
     "name": "Oum El Adhaim",
     "wilaya_id": 41,
     "ar_name": "أم العظائم"
   },
   {
     "id": 1345,
-    "post_code": "41017",
     "name": "Aïn Zana",
     "wilaya_id": 41,
     "ar_name": "عين الزانة"
   },
   {
     "id": 1346,
-    "post_code": "41018",
     "name": "Ain Soltane",
     "wilaya_id": 41,
     "ar_name": "عين السلطان"
   },
   {
     "id": 1347,
-    "post_code": "41019",
     "name": "Ouillen",
     "wilaya_id": 41,
     "ar_name": null
   },
   {
     "id": 1348,
-    "post_code": "41020",
     "name": "Sidi Fredj",
     "wilaya_id": 41,
     "ar_name": "سيدي فرج"
   },
   {
     "id": 1349,
-    "post_code": "41021",
     "name": "Safel El Ouiden",
     "wilaya_id": 41,
     "ar_name": "سافل الويدان"
   },
   {
     "id": 1350,
-    "post_code": "41022",
     "name": "Ragouba",
     "wilaya_id": 41,
     "ar_name": "الرقوبة"
   },
   {
     "id": 1351,
-    "post_code": "41023",
     "name": "Khemissa",
     "wilaya_id": 41,
     "ar_name": "خميسة"
   },
   {
     "id": 1352,
-    "post_code": "41024",
     "name": "Oued Keberit",
     "wilaya_id": 41,
     "ar_name": "وادى الكبريت"
   },
   {
     "id": 1353,
-    "post_code": "41025",
     "name": "Terraguelt",
     "wilaya_id": 41,
     "ar_name": "ترقالت"
   },
   {
     "id": 1354,
-    "post_code": "41026",
     "name": "Zouabi",
     "wilaya_id": 41,
     "ar_name": "الزوابى"
   },
   {
     "id": 1355,
-    "post_code": "42001",
     "name": "Tipaza",
     "wilaya_id": 42,
     "ar_name": "تيبازة"
   },
   {
     "id": 1356,
-    "post_code": "42002",
     "name": "Menaceur",
     "wilaya_id": 42,
     "ar_name": "مناصر"
   },
   {
     "id": 1357,
-    "post_code": "42003",
     "name": "Larhat",
     "wilaya_id": 42,
     "ar_name": "الأرهاط"
   },
   {
     "id": 1358,
-    "post_code": "42004",
     "name": "Douaouda",
     "wilaya_id": 42,
     "ar_name": "دواودة"
   },
   {
     "id": 1359,
-    "post_code": "42005",
     "name": "Bourkika",
     "wilaya_id": 42,
     "ar_name": "بورقيقة"
   },
   {
     "id": 1360,
-    "post_code": "42006",
     "name": "Khemisti",
     "wilaya_id": 42,
     "ar_name": "خميستي"
   },
   {
     "id": 1361,
-    "post_code": "42010",
     "name": "Aghbal",
     "wilaya_id": 42,
     "ar_name": null
   },
   {
     "id": 1362,
-    "post_code": "42012",
     "name": "Hadjout",
     "wilaya_id": 42,
     "ar_name": "حجوط"
   },
   {
     "id": 1363,
-    "post_code": "42013",
     "name": "Sidi Amar",
     "wilaya_id": 42,
     "ar_name": "سيدي عمر"
   },
   {
     "id": 1364,
-    "post_code": "42014",
     "name": "Gouraya",
     "wilaya_id": 42,
     "ar_name": "ڨورايا"
   },
   {
     "id": 1365,
-    "post_code": "42015",
     "name": "Nador",
     "wilaya_id": 42,
     "ar_name": null
   },
   {
     "id": 1366,
-    "post_code": "42016",
     "name": "Chaiba",
     "wilaya_id": 42,
     "ar_name": "الشعيبة"
   },
   {
     "id": 1367,
-    "post_code": "42017",
     "name": "Aïn Tagourait",
     "wilaya_id": 42,
     "ar_name": "عين تڨورايت"
   },
   {
     "id": 1368,
-    "post_code": "42022",
     "name": "Cherchell",
     "wilaya_id": 42,
     "ar_name": null
   },
   {
     "id": 1369,
-    "post_code": "42023",
     "name": "Damous",
     "wilaya_id": 42,
     "ar_name": "الداموس"
   },
   {
     "id": 1370,
-    "post_code": "42024",
     "name": "Messelmoun",
     "wilaya_id": 42,
     "ar_name": "مسلمون"
   },
   {
     "id": 1371,
-    "post_code": "42025",
     "name": "Fouka",
     "wilaya_id": 42,
     "ar_name": "فوكة"
   },
   {
     "id": 1372,
-    "post_code": "42026",
     "name": "Bou Ismaïl",
     "wilaya_id": 42,
     "ar_name": "بو اسماعيل"
   },
   {
     "id": 1373,
-    "post_code": "42027",
     "name": "Ahmar El Aïn",
     "wilaya_id": 42,
     "ar_name": null
   },
   {
     "id": 1374,
-    "post_code": "42030",
     "name": "Bouharoun",
     "wilaya_id": 42,
     "ar_name": null
   },
   {
     "id": 1375,
-    "post_code": "42032",
     "name": "Sidi Ghiles",
     "wilaya_id": 42,
     "ar_name": "سيدي غيلاس"
   },
   {
     "id": 1376,
-    "post_code": "42033",
     "name": "Merad",
     "wilaya_id": 42,
     "ar_name": null
   },
   {
     "id": 1377,
-    "post_code": "42034",
     "name": "Sidi Rached",
     "wilaya_id": 42,
     "ar_name": "سيدي راشد"
   },
   {
     "id": 1378,
-    "post_code": "42035",
     "name": "Koléa",
     "wilaya_id": 42,
     "ar_name": "القليعة"
   },
   {
     "id": 1379,
-    "post_code": "42036",
     "name": "Attatba",
     "wilaya_id": 42,
     "ar_name": "الحطاطبة"
   },
   {
     "id": 1380,
-    "post_code": "42040",
     "name": "Sidi Semiane",
     "wilaya_id": 42,
     "ar_name": "سيدي سميان"
   },
   {
     "id": 1381,
-    "post_code": "42041",
     "name": "Beni Milleuk",
     "wilaya_id": 42,
     "ar_name": "بني ميلك"
   },
   {
     "id": 1382,
-    "post_code": "42042",
     "name": "Hadjeret Ennous",
     "wilaya_id": 42,
     "ar_name": null
   },
   {
     "id": 1383,
-    "post_code": "43001",
     "name": "Mila",
     "wilaya_id": 43,
     "ar_name": "ميلة"
   },
   {
     "id": 1384,
-    "post_code": "43002",
     "name": "Ferdjioua",
     "wilaya_id": 43,
     "ar_name": "فرجيوة"
   },
   {
     "id": 1385,
-    "post_code": "43003",
     "name": "Chelghoum Laid",
     "wilaya_id": 43,
     "ar_name": "شلغوم العيد"
   },
   {
     "id": 1386,
-    "post_code": "43004",
     "name": "Oued Athmania",
     "wilaya_id": 43,
     "ar_name": null
   },
   {
     "id": 1387,
-    "post_code": "43005",
     "name": "Aïn Mellouk",
     "wilaya_id": 43,
     "ar_name": "عين ملوك"
   },
   {
     "id": 1388,
-    "post_code": "43006",
     "name": "Teleghma",
     "wilaya_id": 43,
     "ar_name": null
   },
   {
     "id": 1389,
-    "post_code": "43007",
     "name": "Oued Seguen",
     "wilaya_id": 43,
     "ar_name": "وادى سقان"
   },
   {
     "id": 1390,
-    "post_code": "43008",
     "name": "Tadjenanet",
     "wilaya_id": 43,
     "ar_name": "تاجنانت"
   },
   {
     "id": 1391,
-    "post_code": "43009",
     "name": "Benyahia Abderrahmane",
     "wilaya_id": 43,
     "ar_name": "بن يحيى عبد الرحمان"
   },
   {
     "id": 1392,
-    "post_code": "43010",
     "name": "Oued Endja",
     "wilaya_id": 43,
     "ar_name": "وادى النجاء"
   },
   {
     "id": 1393,
-    "post_code": "43011",
     "name": "Ahmed Rachedi",
     "wilaya_id": 43,
     "ar_name": "أحمد راشدي"
   },
   {
     "id": 1394,
-    "post_code": "43012",
     "name": "Ouled Khalouf",
     "wilaya_id": 43,
     "ar_name": "أولاد خلوف"
   },
   {
     "id": 1395,
-    "post_code": "43013",
     "name": "Tiberguent",
     "wilaya_id": 43,
     "ar_name": "تيبرقنت"
   },
   {
     "id": 1396,
-    "post_code": "43014",
     "name": "Bouhatem",
     "wilaya_id": 43,
     "ar_name": "بوحاتم"
   },
   {
     "id": 1397,
-    "post_code": "43015",
     "name": "Rouached",
     "wilaya_id": 43,
     "ar_name": "رواشد"
   },
   {
     "id": 1398,
-    "post_code": "43016",
     "name": "Tessala Lemtaï",
     "wilaya_id": 43,
     "ar_name": null
   },
   {
     "id": 1399,
-    "post_code": "43017",
     "name": "Grarem Gouga",
     "wilaya_id": 43,
     "ar_name": "القرارم قوقة"
   },
   {
     "id": 1400,
-    "post_code": "43018",
     "name": "Sidi Merouane",
     "wilaya_id": 43,
     "ar_name": "سيدي مروان"
   },
   {
     "id": 1401,
-    "post_code": "43019",
     "name": "Tassadane Haddada",
     "wilaya_id": 43,
     "ar_name": "تسدان حدادة"
   },
   {
     "id": 1402,
-    "post_code": "43020",
     "name": "Derradji Bousselah",
     "wilaya_id": 43,
     "ar_name": "دراحي بوصلاح"
   },
   {
     "id": 1403,
-    "post_code": "43021",
     "name": "Minar Zarza",
     "wilaya_id": 43,
     "ar_name": "مينار زرزة"
   },
   {
     "id": 1404,
-    "post_code": "43022",
     "name": "Amira Arrès",
     "wilaya_id": 43,
     "ar_name": null
   },
   {
     "id": 1405,
-    "post_code": "43023",
     "name": "Terrai Bainen",
     "wilaya_id": 43,
     "ar_name": "ترعى بينان"
   },
   {
     "id": 1406,
-    "post_code": "43024",
     "name": "Hamala",
     "wilaya_id": 43,
     "ar_name": "حمالة"
   },
   {
     "id": 1407,
-    "post_code": "43025",
     "name": "Aïn Tine",
     "wilaya_id": 43,
     "ar_name": "عين التين"
   },
   {
     "id": 1408,
-    "post_code": "43026",
     "name": "El Mechira",
     "wilaya_id": 43,
     "ar_name": "المشيرة"
   },
   {
     "id": 1409,
-    "post_code": "43027",
     "name": "Sidi Khelifa",
     "wilaya_id": 43,
     "ar_name": "سيدي خليفة"
   },
   {
     "id": 1410,
-    "post_code": "43028",
     "name": "Zeghaia",
     "wilaya_id": 43,
     "ar_name": "زغاية"
   },
   {
     "id": 1411,
-    "post_code": "43029",
     "name": "Elayadi Barbes",
     "wilaya_id": 43,
     "ar_name": "العياضى برباس"
   },
   {
     "id": 1412,
-    "post_code": "43030",
     "name": "Aïn Beida Harriche",
     "wilaya_id": 43,
     "ar_name": "عين البيضاء حريش"
   },
   {
     "id": 1413,
-    "post_code": "43031",
     "name": "Yahia Beni Guecha",
     "wilaya_id": 43,
     "ar_name": null
   },
   {
     "id": 1414,
-    "post_code": "43032",
     "name": "Chigara",
     "wilaya_id": 43,
     "ar_name": "الشيقارة"
   },
   {
     "id": 1415,
-    "post_code": "44001",
     "name": "Aïn Defla",
     "wilaya_id": 44,
     "ar_name": "عين دفلة - عين الدفلى"
   },
   {
     "id": 1416,
-    "post_code": "44002",
     "name": "Miliana",
     "wilaya_id": 44,
     "ar_name": "مليانة"
   },
   {
     "id": 1417,
-    "post_code": "44003",
     "name": "Boumedfaa",
     "wilaya_id": 44,
     "ar_name": "بومدفع"
   },
   {
     "id": 1418,
-    "post_code": "44004",
     "name": "Khemis Miliana",
     "wilaya_id": 44,
     "ar_name": "خميس مليانة"
   },
   {
     "id": 1419,
-    "post_code": "44005",
     "name": "Hammam Righa",
     "wilaya_id": 44,
     "ar_name": "حمام ريغة"
   },
   {
     "id": 1420,
-    "post_code": "44006",
     "name": "Arib",
     "wilaya_id": 44,
     "ar_name": "عريب"
   },
   {
     "id": 1421,
-    "post_code": "44007",
     "name": "Djelida",
     "wilaya_id": 44,
     "ar_name": "جليدة"
   },
   {
     "id": 1422,
-    "post_code": "44008",
     "name": "El Amra",
     "wilaya_id": 44,
     "ar_name": "العامرة"
   },
   {
     "id": 1423,
-    "post_code": "44009",
     "name": "Bourached",
     "wilaya_id": 44,
     "ar_name": "بوراشد"
   },
   {
     "id": 1424,
-    "post_code": "44010",
     "name": "El Attaf",
     "wilaya_id": 44,
     "ar_name": "العطاف"
   },
   {
     "id": 1425,
-    "post_code": "44011",
     "name": "El Abadia",
     "wilaya_id": 44,
     "ar_name": "العبادية"
   },
   {
     "id": 1426,
-    "post_code": "44012",
     "name": "Djendel",
     "wilaya_id": 44,
     "ar_name": "جندل"
   },
   {
     "id": 1427,
-    "post_code": "44013",
     "name": "Oued Chorfa",
     "wilaya_id": 44,
     "ar_name": "وادى الشرفاء"
   },
   {
     "id": 1428,
-    "post_code": "44014",
     "name": "Aïn Lechiekh",
     "wilaya_id": 44,
     "ar_name": null
   },
   {
     "id": 1429,
-    "post_code": "44015",
     "name": "Oued Djemaa",
     "wilaya_id": 44,
     "ar_name": "وادى جمعة"
   },
   {
     "id": 1430,
-    "post_code": "44016",
     "name": "Rouina",
     "wilaya_id": 44,
     "ar_name": "روينة"
   },
   {
     "id": 1431,
-    "post_code": "44017",
     "name": "Zeddine",
     "wilaya_id": 44,
     "ar_name": "زدين"
   },
   {
     "id": 1432,
-    "post_code": "44018",
     "name": "El Hassania",
     "wilaya_id": 44,
     "ar_name": "الحسنية"
   },
   {
     "id": 1433,
-    "post_code": "44019",
     "name": "Bir Ould Khelifa",
     "wilaya_id": 44,
     "ar_name": null
   },
   {
     "id": 1434,
-    "post_code": "44020",
     "name": "Ain Soltane",
     "wilaya_id": 44,
     "ar_name": "عين السلطان"
   },
   {
     "id": 1435,
-    "post_code": "44021",
     "name": "Tarik Ibn Ziad",
     "wilaya_id": 44,
     "ar_name": "طارق بن زياد"
   },
   {
     "id": 1436,
-    "post_code": "44022",
     "name": "Bordj Emir Khaled",
     "wilaya_id": 44,
     "ar_name": "برج الأمير خالد"
   },
   {
     "id": 1437,
-    "post_code": "44023",
     "name": "Aïn Torki",
     "wilaya_id": 44,
     "ar_name": "عين التركى"
   },
   {
     "id": 1438,
-    "post_code": "44024",
     "name": "Sidi Lakhdar",
     "wilaya_id": 44,
     "ar_name": "سيدي لخضر"
   },
   {
     "id": 1439,
-    "post_code": "44025",
     "name": "Ben Allal",
     "wilaya_id": 44,
     "ar_name": "بن علال"
   },
   {
     "id": 1440,
-    "post_code": "44026",
     "name": "Ain Benian",
     "wilaya_id": 44,
     "ar_name": "عين البنيان"
   },
   {
     "id": 1441,
-    "post_code": "44027",
     "name": "Hoceinia",
     "wilaya_id": 44,
     "ar_name": "حسينية"
   },
   {
     "id": 1442,
-    "post_code": "44028",
     "name": "Bathia",
     "wilaya_id": 44,
     "ar_name": "بطحية"
   },
   {
     "id": 1443,
-    "post_code": "44029",
     "name": "Djemaa Ouled Cheikh",
     "wilaya_id": 44,
     "ar_name": null
   },
   {
     "id": 1444,
-    "post_code": "44030",
     "name": "Mekhatria",
     "wilaya_id": 44,
     "ar_name": "المخاطرية"
   },
   {
     "id": 1445,
-    "post_code": "44031",
     "name": "Birbouche",
     "wilaya_id": 44,
     "ar_name": null
   },
   {
     "id": 1446,
-    "post_code": "44032",
     "name": "Tacheta Zougagha",
     "wilaya_id": 44,
     "ar_name": null
   },
   {
     "id": 1447,
-    "post_code": "44033",
     "name": "Aïn Bouyahia",
     "wilaya_id": 44,
     "ar_name": "عين بويحى"
   },
   {
     "id": 1448,
-    "post_code": "44034",
     "name": "El Maine",
     "wilaya_id": 44,
     "ar_name": "الماين"
   },
   {
     "id": 1449,
-    "post_code": "44035",
     "name": "Tiberkanine",
     "wilaya_id": 44,
     "ar_name": "تبركانين"
   },
   {
     "id": 1450,
-    "post_code": "44036",
     "name": "Belaas",
     "wilaya_id": 44,
     "ar_name": "بالعاص"
   },
   {
     "id": 1451,
-    "post_code": "45001",
     "name": "Naâma",
     "wilaya_id": 45,
     "ar_name": "النــعـامـة"
   },
   {
     "id": 1452,
-    "post_code": "45002",
     "name": "Mecheria",
     "wilaya_id": 45,
     "ar_name": null
   },
   {
     "id": 1453,
-    "post_code": "45003",
     "name": "Aïn Sefra",
     "wilaya_id": 45,
     "ar_name": "عين الصفراء"
   },
   {
     "id": 1454,
-    "post_code": "45004",
     "name": "Tiout",
     "wilaya_id": 45,
     "ar_name": "تيوت"
   },
   {
     "id": 1455,
-    "post_code": "45005",
     "name": "Sfissifa",
     "wilaya_id": 45,
     "ar_name": "صفيصيفة"
   },
   {
     "id": 1456,
-    "post_code": "45006",
     "name": "Moghrar",
     "wilaya_id": 45,
     "ar_name": "مغرار"
   },
   {
     "id": 1457,
-    "post_code": "45007",
     "name": "Assela",
     "wilaya_id": 45,
     "ar_name": "عسلة"
   },
   {
     "id": 1458,
-    "post_code": "45008",
     "name": "Djeniene Bourezg",
     "wilaya_id": 45,
     "ar_name": null
   },
   {
     "id": 1459,
-    "post_code": "45009",
     "name": "Aïn Ben Khelil",
     "wilaya_id": 45,
     "ar_name": "عين بن خليل"
   },
   {
     "id": 1460,
-    "post_code": "45010",
     "name": "Makman Ben Amer",
     "wilaya_id": 45,
     "ar_name": "مكمن بن عمر"
   },
   {
     "id": 1461,
-    "post_code": "45011",
     "name": "Kasdir",
     "wilaya_id": 45,
     "ar_name": "قصدير"
   },
   {
     "id": 1462,
-    "post_code": "45012",
     "name": "El Biod",
     "wilaya_id": 45,
     "ar_name": "البيوض"
   },
   {
     "id": 1463,
-    "post_code": "46001",
     "name": "Aïn Témouchent",
     "wilaya_id": 46,
     "ar_name": "عـيـن تـمـوشـنـت"
   },
   {
     "id": 1464,
-    "post_code": "46002",
     "name": "Chaabat El Leham",
     "wilaya_id": 46,
     "ar_name": null
   },
   {
     "id": 1465,
-    "post_code": "46003",
     "name": "Aïn Kihal",
     "wilaya_id": 46,
     "ar_name": "عين الكيحل"
   },
   {
     "id": 1466,
-    "post_code": "46004",
     "name": "Hammam Bouhadjar",
     "wilaya_id": 46,
     "ar_name": "حمام بو حجر"
   },
   {
     "id": 1467,
-    "post_code": "46005",
     "name": "Bouzedjar",
     "wilaya_id": 46,
     "ar_name": null
   },
   {
     "id": 1468,
-    "post_code": "46006",
     "name": "Oued Berkeche",
     "wilaya_id": 46,
     "ar_name": "وادى برقش"
   },
   {
     "id": 1469,
-    "post_code": "46007",
     "name": "Aghlal",
     "wilaya_id": 46,
     "ar_name": "أغلال"
   },
   {
     "id": 1470,
-    "post_code": "46008",
     "name": "Terga",
     "wilaya_id": 46,
     "ar_name": "تارقة"
   },
   {
     "id": 1471,
-    "post_code": "46009",
     "name": "Aïn El Arbaa",
     "wilaya_id": 46,
     "ar_name": "عين الاربعاء"
   },
   {
     "id": 1472,
-    "post_code": "46010",
     "name": "Tamzoura",
     "wilaya_id": 46,
     "ar_name": "تامزوغة"
   },
   {
     "id": 1473,
-    "post_code": "46011",
     "name": "Chentouf",
     "wilaya_id": 46,
     "ar_name": "شنتوف"
   },
   {
     "id": 1474,
-    "post_code": "46012",
     "name": "Sidi Ben Adda",
     "wilaya_id": 46,
     "ar_name": "سيدي بن عدة"
   },
   {
     "id": 1475,
-    "post_code": "46013",
     "name": "Aoubellil",
     "wilaya_id": 46,
     "ar_name": "عقب الليل"
   },
   {
     "id": 1476,
-    "post_code": "46014",
     "name": "El Malah",
     "wilaya_id": 46,
     "ar_name": "المالح"
   },
   {
     "id": 1477,
-    "post_code": "46015",
     "name": "Sidi Boumedienne",
     "wilaya_id": 46,
     "ar_name": null
   },
   {
     "id": 1478,
-    "post_code": "46016",
     "name": "Oued Sabah",
     "wilaya_id": 46,
     "ar_name": "وادى الصباح"
   },
   {
     "id": 1479,
-    "post_code": "46017",
     "name": "Ouled Boudjemaa",
     "wilaya_id": 46,
     "ar_name": "أولاد بوجمعة"
   },
   {
     "id": 1480,
-    "post_code": "46018",
     "name": "Aïn Tolba",
     "wilaya_id": 46,
     "ar_name": "عين الطلبة"
   },
   {
     "id": 1481,
-    "post_code": "46019",
     "name": "El Amria",
     "wilaya_id": 46,
     "ar_name": "العامرية"
   },
   {
     "id": 1482,
-    "post_code": "46020",
     "name": "Hassi El Ghella",
     "wilaya_id": 46,
     "ar_name": "حاسى الغلة"
   },
   {
     "id": 1483,
-    "post_code": "46021",
     "name": "Hassasna",
     "wilaya_id": 46,
     "ar_name": "الحساسنة"
   },
   {
     "id": 1484,
-    "post_code": "46022",
     "name": "Ouled Kihal",
     "wilaya_id": 46,
     "ar_name": "أولاد الكيحل"
   },
   {
     "id": 1485,
-    "post_code": "46023",
     "name": "Beni Saf",
     "wilaya_id": 46,
     "ar_name": "بني صاف"
   },
   {
     "id": 1486,
-    "post_code": "46024",
     "name": "Sidi Safi",
     "wilaya_id": 46,
     "ar_name": "سيدي الصافي"
   },
   {
     "id": 1487,
-    "post_code": "46025",
     "name": "Oulhaça El Gheraba",
     "wilaya_id": 46,
     "ar_name": "ولهاصة الغرابة"
   },
   {
     "id": 1488,
-    "post_code": "46026",
     "name": "Sidi Ouriache",
     "wilaya_id": 46,
     "ar_name": "سيدي وريلش"
   },
   {
     "id": 1489,
-    "post_code": "46027",
     "name": "El Emir Abdelkader",
     "wilaya_id": 46,
     "ar_name": "الأمير عبد القادر"
   },
   {
     "id": 1490,
-    "post_code": "46028",
     "name": "El Messaid",
     "wilaya_id": 46,
     "ar_name": "المساعيد"
   },
   {
     "id": 1491,
-    "post_code": "47001",
     "name": "Ghardaïa",
     "wilaya_id": 47,
     "ar_name": "غرداية"
   },
   {
     "id": 1492,
-    "post_code": "47002",
     "name": "El Menia",
     "wilaya_id": 58,
     "ar_name": null
   },
   {
     "id": 1493,
-    "post_code": "47003",
     "name": "Dhayet Bendhahoua",
     "wilaya_id": 47,
     "ar_name": "ضاية بن ضحوة"
   },
   {
     "id": 1494,
-    "post_code": "47004",
     "name": "Berriane",
     "wilaya_id": 47,
     "ar_name": "بريان"
   },
   {
     "id": 1495,
-    "post_code": "47005",
     "name": "Metlili",
     "wilaya_id": 47,
     "ar_name": "متليلي الشعانبة"
   },
   {
     "id": 1496,
-    "post_code": "47006",
     "name": "El Guerrara",
     "wilaya_id": 47,
     "ar_name": "الڨرارة"
   },
   {
     "id": 1497,
-    "post_code": "47007",
     "name": "El Atteuf",
     "wilaya_id": 47,
     "ar_name": "العطف"
   },
   {
     "id": 1498,
-    "post_code": "47008",
     "name": "Zelfana",
     "wilaya_id": 47,
     "ar_name": "زلفانة"
   },
   {
     "id": 1499,
-    "post_code": "47009",
     "name": "Sebseb",
     "wilaya_id": 47,
     "ar_name": "سبسب"
   },
   {
     "id": 1500,
-    "post_code": "47010",
     "name": "Bounoura",
     "wilaya_id": 47,
     "ar_name": "بونورة"
   },
   {
     "id": 1501,
-    "post_code": "47011",
     "name": "Hassi Fehal",
     "wilaya_id": 58,
     "ar_name": "حاسي الفحل"
   },
   {
     "id": 1502,
-    "post_code": "47012",
     "name": "Hassi Gara",
     "wilaya_id": 58,
     "ar_name": "حاسي قارة"
   },
   {
     "id": 1503,
-    "post_code": "47013",
     "name": "Mansoura",
     "wilaya_id": 47,
     "ar_name": "منصورة"
   },
   {
     "id": 1504,
-    "post_code": "48001",
     "name": "Relizane",
     "wilaya_id": 48,
     "ar_name": "غيليزان"
   },
   {
     "id": 1505,
-    "post_code": "48002",
     "name": "Oued Rhiou",
     "wilaya_id": 48,
     "ar_name": "وادي رهيو"
   },
   {
     "id": 1506,
-    "post_code": "48003",
     "name": "Belassel Bouzegza",
     "wilaya_id": 48,
     "ar_name": null
   },
   {
     "id": 1507,
-    "post_code": "48004",
     "name": "Sidi Saada",
     "wilaya_id": 48,
     "ar_name": "سيدي سعادة"
   },
   {
     "id": 1508,
-    "post_code": "48005",
     "name": "Ouled Aiche",
     "wilaya_id": 48,
     "ar_name": "أولاد يعيش"
   },
   {
     "id": 1509,
-    "post_code": "48006",
     "name": "Sidi Lazreg",
     "wilaya_id": 48,
     "ar_name": "سيدي لزرق"
   },
   {
     "id": 1510,
-    "post_code": "48007",
     "name": "El Hamadna",
     "wilaya_id": 48,
     "ar_name": "الحمادنة"
   },
   {
     "id": 1511,
-    "post_code": "48008",
     "name": "Sidi M'Hamed Ben Ali",
     "wilaya_id": 48,
     "ar_name": null
   },
   {
     "id": 1512,
-    "post_code": "48009",
     "name": "Mediouna",
     "wilaya_id": 48,
     "ar_name": "مديونة"
   },
   {
     "id": 1513,
-    "post_code": "48010",
     "name": "Sidi Khettab",
     "wilaya_id": 48,
     "ar_name": "سيدي خطاب"
   },
   {
     "id": 1514,
-    "post_code": "48011",
     "name": "Ammi Moussa",
     "wilaya_id": 48,
     "ar_name": "عمي موسى"
   },
   {
     "id": 1515,
-    "post_code": "48012",
     "name": "Zemmora",
     "wilaya_id": 48,
     "ar_name": null
   },
   {
     "id": 1516,
-    "post_code": "48013",
     "name": "Beni Dergoun",
     "wilaya_id": 48,
     "ar_name": "بني درقن"
   },
   {
     "id": 1517,
-    "post_code": "48014",
     "name": "Djidioua",
     "wilaya_id": 48,
     "ar_name": null
   },
   {
     "id": 1518,
-    "post_code": "48015",
     "name": "El Guettar",
     "wilaya_id": 48,
     "ar_name": "القطارة"
   },
   {
     "id": 1519,
-    "post_code": "48016",
     "name": "Hamri",
     "wilaya_id": 48,
     "ar_name": "الحمري"
   },
   {
     "id": 1520,
-    "post_code": "48017",
     "name": "El Matmar",
     "wilaya_id": 48,
     "ar_name": "المطمار"
   },
   {
     "id": 1521,
-    "post_code": "48018",
     "name": "Sidi M'Hamed Benaouda",
     "wilaya_id": 48,
     "ar_name": null
   },
   {
     "id": 1522,
-    "post_code": "48019",
     "name": "Aïn Tarek",
     "wilaya_id": 48,
     "ar_name": "عين طارق"
   },
   {
     "id": 1523,
-    "post_code": "48020",
     "name": "Oued Essalem",
     "wilaya_id": 48,
     "ar_name": "وادي السلام"
   },
   {
     "id": 1524,
-    "post_code": "48021",
     "name": "Ouarizane",
     "wilaya_id": 48,
     "ar_name": "ﻭﺍﺭﻳﺯﺍﻥ"
   },
   {
     "id": 1525,
-    "post_code": "48022",
     "name": "Mazouna",
     "wilaya_id": 48,
     "ar_name": "مازونة"
   },
   {
     "id": 1526,
-    "post_code": "48023",
     "name": "Kalaa",
     "wilaya_id": 48,
     "ar_name": "قلعة"
   },
   {
     "id": 1527,
-    "post_code": "48024",
     "name": "Aïn Rahma",
     "wilaya_id": 48,
     "ar_name": "عين الرحمة"
   },
   {
     "id": 1528,
-    "post_code": "48025",
     "name": "Yellel",
     "wilaya_id": 48,
     "ar_name": "يلل"
   },
   {
     "id": 1529,
-    "post_code": "48026",
     "name": "Oued El Djemaa",
     "wilaya_id": 48,
     "ar_name": "وادى الجمعة"
   },
   {
     "id": 1530,
-    "post_code": "48027",
     "name": "Ramka",
     "wilaya_id": 48,
     "ar_name": "رمكة"
   },
   {
     "id": 1531,
-    "post_code": "48028",
     "name": "Mendes",
     "wilaya_id": 48,
     "ar_name": "مندس"
   },
   {
     "id": 1532,
-    "post_code": "48029",
     "name": "Lahlef",
     "wilaya_id": 48,
     "ar_name": "لحلاف"
   },
   {
     "id": 1533,
-    "post_code": "48030",
     "name": "Beni Zentis",
     "wilaya_id": 48,
     "ar_name": "بني زنتيس"
   },
   {
     "id": 1534,
-    "post_code": "48031",
     "name": "Souk El Had",
     "wilaya_id": 48,
     "ar_name": null
   },
   {
     "id": 1535,
-    "post_code": "48032",
     "name": "Dar Ben Abdellah",
     "wilaya_id": 48,
     "ar_name": "دار بن عبد الله"
   },
   {
     "id": 1536,
-    "post_code": "48033",
     "name": "El Hassi",
     "wilaya_id": 48,
     "ar_name": "الحاسى"
   },
   {
     "id": 1537,
-    "post_code": "48034",
     "name": "Had Echkalla",
     "wilaya_id": 48,
     "ar_name": "حد الشقالة"
   },
   {
     "id": 1538,
-    "post_code": "48035",
     "name": "Bendaoud",
     "wilaya_id": 48,
     "ar_name": "بن داود"
   },
   {
     "id": 1539,
-    "post_code": "48036",
     "name": "El Ouldja",
     "wilaya_id": 48,
     "ar_name": "العلجة"
   },
   {
     "id": 1540,
-    "post_code": "48037",
     "name": "Merdja Sidi Abed",
     "wilaya_id": 48,
     "ar_name": "مرجة سيدي عابد"
   },
   {
     "id": 1541,
-    "post_code": "48038",
     "name": "Ouled Sidi Mihoub",
     "wilaya_id": 48,
     "ar_name": "أولاد سيدي ميهوب"

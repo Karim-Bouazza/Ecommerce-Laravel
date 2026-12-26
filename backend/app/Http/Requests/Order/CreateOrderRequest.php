@@ -10,19 +10,12 @@ use Illuminate\Validation\Rule;
 
 class CreateOrderRequest extends FormRequest
 {
-    /**
-     * Determine if the user is authorized to make this request.
-     */
+
     public function authorize(): bool
     {
         return true;
     }
 
-    /**
-     * Get the validation rules that apply to the request.
-     *
-     * @return array<string, \Illuminate\Contracts\Validation\ValidationRule|array<mixed>|string>
-     */
     public function rules(): array
     {
         return [
@@ -54,16 +47,17 @@ class CreateOrderRequest extends FormRequest
 
             'items.*.quantity' => ['required', 'integer', 'min:1'],
 
-            // Untrusted correlation hint from the browser; optional.
             'fingerprint' => ['nullable', 'string', 'max:128'],
         ];
     }
 
     protected function failedValidation(Validator $validator): void
     {
-        // Kept for later analysis only; never counted as an order.
         app(FraudDetectionService::class)->handleValidationFailure($this, $this->only([
-            'phone_number', 'provider_wilaya_id', 'provider_commune_id', 'fingerprint',
+            'phone_number',
+            'provider_wilaya_id',
+            'provider_commune_id',
+            'fingerprint',
         ]));
 
         parent::failedValidation($validator);
