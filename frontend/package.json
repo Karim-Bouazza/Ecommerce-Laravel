@@ -14,7 +14,6 @@
     "@casl/react": "^7.0.1",
     "@fingerprintjs/fingerprintjs": "^5.3.0",
     "@hookform/resolvers": "^5.9.1",
-    "@microsoft/clarity": "^1.0.2",
     "@tanstack/react-query": "^5.103.2",
     "@tanstack/react-table": "^8.21.3",
     "axios": "^1.20.0",

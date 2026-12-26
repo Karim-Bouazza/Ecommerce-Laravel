@@ -46,18 +46,6 @@ function fireInitiateCheckout({
     value,
     currency,
   })
-
-  window.gtag?.("event", "begin_checkout", {
-    currency,
-    value,
-    items: [
-      {
-        item_id: contentId,
-        item_name: name,
-        quantity,
-      },
-    ],
-  })
 }
 
 export type TrackPurchaseParams = {
@@ -108,19 +96,6 @@ function firePurchase({
     },
     { eventID: `order-${transactionId}` }
   )
-
-  window.gtag?.("event", "purchase", {
-    transaction_id: transactionId,
-    currency,
-    value,
-    items: [
-      {
-        item_id: contentId,
-        item_name: productName,
-        quantity,
-      },
-    ],
-  })
 }
 
 export type TrackViewContentParams = {
@@ -141,19 +116,6 @@ function fireViewContent({ id, name, price, category, currency = "DZD" }: TrackV
     content_category: category ?? undefined,
     value: price,
     currency,
-  })
-
-  window.gtag?.("event", "view_item", {
-    currency,
-    value: price,
-    items: [
-      {
-        item_id: contentId,
-        item_name: name,
-        item_category: category ?? undefined,
-        price,
-      },
-    ],
   })
 }
 

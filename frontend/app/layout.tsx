@@ -3,8 +3,6 @@ import { Inter } from "next/font/google";
 import { ThemeProvider } from "@/components/theme-provider";
 import { QueryProvider } from "@/components/query-provider";
 import { Toaster } from "@/components/ui/sonner";
-import ClarityProvider from "@/components/Clarity";
-import GoogleAnalytics from "@/components/google-analytics";
 import { FacebookPixel } from "@/features/pixels/components/facebook-pixel";
 import "./globals.css";
 
@@ -35,8 +33,6 @@ export default function RootLayout({
           disableTransitionOnChange
         >
           <QueryProvider>
-            <ClarityProvider />
-            <GoogleAnalytics />
             <FacebookPixel />
             {children}
             <Toaster />
