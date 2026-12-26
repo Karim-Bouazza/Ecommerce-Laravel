@@ -1,8 +1,12 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { Controller, useForm, useWatch } from "react-hook-form";
-import { zodResolver } from "@hookform/resolvers/zod";
+import {
+  Controller,
+  useForm,
+  useWatch,
+  type Resolver,
+} from "react-hook-form";
 import { useMutation } from "@tanstack/react-query";
 import { toast } from "sonner";
 import { NextIntlClientProvider, useLocale, useTranslations } from "next-intl";
@@ -43,11 +47,17 @@ import type { Wilaya } from "@/features/wilayas/types";
 import { formatPrice } from "@/shared/lib/format-price";
 import type { StorefrontProductDetail } from "@/features/storefront/catalog/api/products-api";
 import { createStorefrontOrder } from "./api/orders-api";
-import { createCodOrderSchema, type CodOrderSchema } from "./cod-order-schema";
+import type { CodOrderSchema } from "./cod-order-schema";
 import { MAX_ORDER_QUANTITY, type DeliveryType } from "./product-data";
 import { useStorefrontLanguage } from "@/features/storefront/components/storefront-locale";
 import frenchMessages from "./messages/fr.json";
 import arabicMessages from "./messages/ar.json";
+
+const loadOrderResolver = () => import("./cod-order-resolver");
+
+function preloadOrderResolver() {
+  loadOrderResolver().catch(() => undefined);
+}
 
 function stopDeskPriceFor(wilaya: Wilaya | undefined): number | null {
   if (!wilaya) return null;
@@ -150,22 +160,34 @@ function CodOrderFormContent({
   }, [confirmed]);
 
   const hasVariants = product.variants.length > 0;
-  const schema = useMemo(
-    () =>
-      createCodOrderSchema(hasVariants, {
-        firstName: t("validation.firstName"),
-        lastName: t("validation.lastName"),
-        phone: t("validation.phone"),
-        wilaya: t("validation.wilaya"),
-        wilayaNotFound: t("validation.wilayaNotFound"),
-        commune: t("validation.commune"),
-        option: t("validation.option"),
-      }),
+  const resolver = useMemo<Resolver<CodOrderSchema>>(
+    () => async (values, context, options) => {
+      try {
+        const { createCodOrderResolver } = await loadOrderResolver();
+        const resolve = createCodOrderResolver(hasVariants, {
+          firstName: t("validation.firstName"),
+          lastName: t("validation.lastName"),
+          phone: t("validation.phone"),
+          wilaya: t("validation.wilaya"),
+          wilayaNotFound: t("validation.wilayaNotFound"),
+          commune: t("validation.commune"),
+          option: t("validation.option"),
+        });
+
+        return await resolve(values, context, options);
+      } catch {
+        toast.error(t("orderFailed"));
+        return {
+          values: {},
+          errors: { root: { type: "load", message: t("orderFailed") } },
+        };
+      }
+    },
     [hasVariants, t],
   );
 
   const form = useForm<CodOrderSchema>({
-    resolver: zodResolver(schema),
+    resolver,
     defaultValues: {
       first_name: "",
       last_name: "",
@@ -329,6 +351,7 @@ function CodOrderFormContent({
   return (
     <form
       onSubmit={onSubmit}
+      onFocus={preloadOrderResolver}
       noValidate
       lang={locale}
       dir={isArabic ? "rtl" : "ltr"}

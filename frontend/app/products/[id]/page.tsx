@@ -12,6 +12,10 @@ type Props = { params: Promise<{ id: string }> }
 
 export const revalidate = 60
 
+export function generateStaticParams(): { id: string }[] {
+  return []
+}
+
 // Only a real 404 means "product not found". Any other failure (429, 5xx,
 // network) is rethrown so it renders the error page instead of a misleading 404.
 const getProduct = cache((id: string) =>

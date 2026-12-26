@@ -51,7 +51,8 @@ export function Navbar() {
             width={144}
             height={48}
             sizes="144px"
-            priority
+            loading="eager"
+            fetchPriority="low"
             className="h-12 w-auto dark:hidden"
           />
           <Image

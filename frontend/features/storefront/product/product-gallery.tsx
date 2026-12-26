@@ -67,8 +67,9 @@ export function ProductGallery({
           src={images[active]}
           alt={`${name} – image ${active + 1} sur ${count}`}
           fill
-          sizes="(min-width: 1024px) 50vw, 100vw"
+          sizes="(min-width: 1280px) 584px, (min-width: 1024px) 50vw, 100vw"
           preload={active === 0}
+          fetchPriority={active === 0 ? "high" : "auto"}
           draggable={false}
           className="object-contain"
         />
