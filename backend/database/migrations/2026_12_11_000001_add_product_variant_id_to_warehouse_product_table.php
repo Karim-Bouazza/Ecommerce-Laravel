@@ -9,27 +9,44 @@ return new class extends Migration
 {
     public function up(): void
     {
-        $generated = DB::getDriverName() === 'sqlite' ? 'virtualAs' : 'storedAs';
+        if (! Schema::hasColumn('warehouse_product', 'product_variant_id')) {
+            Schema::table('warehouse_product', function (Blueprint $table) {
+                $table->unsignedBigInteger('product_variant_id')->nullable()->after('product_id');
+            });
+        }
 
-        Schema::table('warehouse_product', function (Blueprint $table) use ($generated) {
-            $table->foreignId('product_variant_id')
-                ->nullable()
-                ->after('product_id')
-                ->constrained('product_variants')
-                ->cascadeOnDelete();
+        if (! Schema::hasIndex('warehouse_product', 'warehouse_product_warehouse_id_index')) {
+            Schema::table('warehouse_product', function (Blueprint $table) {
+                $table->index('warehouse_id', 'warehouse_product_warehouse_id_index');
+            });
+        }
 
-            $table->unsignedBigInteger('variant_key')
-                ->{$generated}('COALESCE(product_variant_id, 0)')
-                ->after('product_variant_id');
-        });
+        if (Schema::hasIndex('warehouse_product', 'warehouse_product_stock_unique')) {
+            Schema::table('warehouse_product', function (Blueprint $table) {
+                $table->dropUnique('warehouse_product_stock_unique');
+            });
+        }
 
-        Schema::table('warehouse_product', function (Blueprint $table) {
-            $table->unique(['warehouse_id', 'product_id', 'variant_key'], 'warehouse_product_stock_unique');
-        });
+        if (Schema::hasColumn('warehouse_product', 'variant_key')) {
+            Schema::table('warehouse_product', function (Blueprint $table) {
+                $table->dropColumn('variant_key');
+            });
+        }
 
-        Schema::table('warehouse_product', function (Blueprint $table) {
-            $table->dropUnique(['warehouse_id', 'product_id']);
-        });
+        if (! $this->hasVariantForeignKey()) {
+            Schema::table('warehouse_product', function (Blueprint $table) {
+                $table->foreign('product_variant_id')
+                    ->references('id')
+                    ->on('product_variants')
+                    ->cascadeOnDelete();
+            });
+        }
+
+        if (Schema::hasIndex('warehouse_product', 'warehouse_product_warehouse_id_product_id_unique')) {
+            Schema::table('warehouse_product', function (Blueprint $table) {
+                $table->dropUnique(['warehouse_id', 'product_id']);
+            });
+        }
     }
 
     public function down(): void
@@ -41,12 +58,21 @@ return new class extends Migration
         });
 
         Schema::table('warehouse_product', function (Blueprint $table) {
-            $table->dropUnique('warehouse_product_stock_unique');
+            $table->dropIndex('warehouse_product_warehouse_id_index');
         });
 
         Schema::table('warehouse_product', function (Blueprint $table) {
-            $table->dropColumn('variant_key');
-            $table->dropConstrainedForeignId('product_variant_id');
+            $table->dropForeign(['product_variant_id']);
         });
+
+        Schema::table('warehouse_product', function (Blueprint $table) {
+            $table->dropColumn('product_variant_id');
+        });
+    }
+
+    private function hasVariantForeignKey(): bool
+    {
+        return collect(Schema::getForeignKeys('warehouse_product'))
+            ->contains(fn (array $foreignKey) => $foreignKey['columns'] === ['product_variant_id']);
     }
 };
